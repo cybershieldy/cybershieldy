@@ -50,7 +50,7 @@ tags:
   - Savaylov Emin
   - Emin Savaylov
 description: "CASPER AI müəllifi Savaylov Eminin SIM Card Security, Smart Card Reader və LTE/5G laboratoriyası: Azərbaycanda kibertəhlükəsizlik, hacker dərsləri, Red Team, Blue Team, Purple Team və proqramlaşdırma."
-image: /assets/images/sim-card-security.webp
+image: /assets/images/simkart.webp
 permalink: /posts/casper-ai-sim-card-hacking-mobile-security-5g
 canonical: https://cybershieldy.com/posts/casper-ai-sim-card-hacking-mobile-security-5g
 ---
