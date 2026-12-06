@@ -3,7 +3,6 @@ layout: post
 title: "💳 RFID Card Cloning, Chameleon Ultra, Proxmark3 və CASPER AI | Kibertəhlükəsizlik, Hacker Dərsləri və Ethical Hacking Azərbaycan | Savaylov Emin"
 date: 2026-12-06 07:30:00 +0400
 lastmod: 2026-12-06 07:30:00 +0400
-author: "Savaylov Emin"
 categories: [kibertəhlükəsizlik, ethical hacking, hardware hacking, RFID security, süni intellekt, robotexnika, proqramlaşdırma]
 tags:
   - kibertəhlükəsizlik
@@ -146,7 +145,7 @@ tags:
   - Baku
   - Bakı
 description: "CASPER AI layihəsinin müəllifi Savaylov Eminin Chameleon Ultra və Proxmark3 ilə RFID kart təhlükəsizliyi, kart kopyalanması riskləri, giriş-nəzarət sistemləri, ethical hacking, Red Team, Blue Team, proqramlaşdırma, web development, süni intellekt və robotexnika laboratoriyası. Azərbaycanda praktiki kibertəhlükəsizlik dərsləri."
-image: /assets/images/rfid-security.webp
+image: /assets/images/rfid.webp
 permalink: /posts/casper-ai-rfid-card-cloning-chameleon-ultra-security
 canonical: https://cybershieldy.com/posts/casper-ai-rfid-card-cloning-chameleon-ultra-security
 ---
