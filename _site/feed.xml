@@ -1,4 +1,1703 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator><link href="https://cybershieldy.com/feed.xml" rel="self" type="application/atom+xml" /><link href="https://cybershieldy.com/" rel="alternate" type="text/html" /><updated>2026-11-26T18:58:54+04:00</updated><id>https://cybershieldy.com/feed.xml</id><title type="html">Cybershieldy Academy — Cybersecurity &amp;amp; Web Development Training</title><subtitle>Emin Savaylov-un rəsmi kiber təhlükəsizlik bloqu və təlimlər saytı. Red Team, Blue Team, OSCP hazırlığı, real-world pentest nümunələri və daha çoxu.</subtitle><entry><title type="html">📱 SIM Card Hacking, LTE/5G Security və CASPER AI | Kibertəhlükəsizlik və Ethical Hacking | Savaylov Emin</title><link href="https://cybershieldy.com/posts/casper-ai-sim-card-hacking-mobile-security-5g" rel="alternate" type="text/html" title="📱 SIM Card Hacking, LTE/5G Security və CASPER AI | Kibertəhlükəsizlik və Ethical Hacking | Savaylov Emin" /><published>2026-11-26T08:40:00+04:00</published><updated>2026-11-26T08:40:00+04:00</updated><id>https://cybershieldy.com/posts/sim-kart-hacking-casper-ai-mobile-security-5g-kibertehlukesizlik</id><content type="html" xml:base="https://cybershieldy.com/posts/casper-ai-sim-card-hacking-mobile-security-5g"><![CDATA[<h1 id="-sim-card-hacking-lte5g-security-və-casper-ai-mobil-dünyanın-görünməyən-təhlükəsizlik-arxitekturası">📱 SIM Card Hacking, LTE/5G Security və CASPER AI: Mobil dünyanın görünməyən təhlükəsizlik arxitekturası</h1>
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator><link href="https://cybershieldy.com/feed.xml" rel="self" type="application/atom+xml" /><link href="https://cybershieldy.com/" rel="alternate" type="text/html" /><updated>2026-12-06T13:22:43+04:00</updated><id>https://cybershieldy.com/feed.xml</id><title type="html">Cybershieldy Academy — Cybersecurity &amp;amp; Web Development Training</title><subtitle>Emin Savaylov-un rəsmi kiber təhlükəsizlik bloqu və təlimlər saytı. Red Team, Blue Team, OSCP hazırlığı, real-world pentest nümunələri və daha çoxu.</subtitle><entry><title type="html">💳 RFID Card Cloning, Chameleon Ultra, Proxmark3 və CASPER AI | Kibertəhlükəsizlik, Hacker Dərsləri və Ethical Hacking Azərbaycan | Savaylov Emin</title><link href="https://cybershieldy.com/posts/casper-ai-rfid-card-cloning-chameleon-ultra-security" rel="alternate" type="text/html" title="💳 RFID Card Cloning, Chameleon Ultra, Proxmark3 və CASPER AI | Kibertəhlükəsizlik, Hacker Dərsləri və Ethical Hacking Azərbaycan | Savaylov Emin" /><published>2026-12-06T07:30:00+04:00</published><updated>2026-12-06T07:30:00+04:00</updated><id>https://cybershieldy.com/posts/rfid-kart-kopyalama-chameleon-ultra-proxmark3-casper-ai-kibertehlukesizlik</id><content type="html" xml:base="https://cybershieldy.com/posts/casper-ai-rfid-card-cloning-chameleon-ultra-security"><![CDATA[<h1 id="-rfid-card-cloning-chameleon-ultra-proxmark3-və-casper-ai-elektron-giriş-sistemlərinin-görünməyən-təhlükəsizlik-dünyası">💳 RFID Card Cloning, Chameleon Ultra, Proxmark3 və CASPER AI: Elektron giriş sistemlərinin görünməyən təhlükəsizlik dünyası</h1>
+
+<h3 id="-artificial-intelligence---rfid-security---hardware-hacking---red-blue--purple-team">🤖 Artificial Intelligence × 📡 RFID Security × 💻 Hardware Hacking × 🔴🔵🟣 Red, Blue &amp; Purple Team</h3>
+
+<p><strong>Müəllif: Savaylov Emin — CASPER AI layihəsinin müəllifi və developer-i, kibertəhlükəsizlik mütəxəssisi, Red Team, Blue Team və Purple Team istiqamətləri üzrə təlimçi, CyberShieldy Academy.</strong></p>
+
+<p>Hər gün istifadə etdiyimiz elektron giriş kartlarının arxasında mürəkkəb identifikasiya, autentifikasiya, radiofrekans kommunikasiyası və informasiya təhlükəsizliyi mexanizmləri dayanır.</p>
+
+<p>Ofislərə daxil olarkən, yaşayış binalarının qapılarını açarkən, liftlərdən istifadə edərkən, hotellərdə otaqlara daxil olarkən və müəssisələrin giriş-nəzarət sistemlərindən keçərkən RFID texnologiyası ilə qarşılaşa bilərik.</p>
+
+<p>Lakin bu texnologiyaların hamısı eyni təhlükəsizlik səviyyəsinə malik deyil.</p>
+
+<p><strong>Bəs giriş kartınız həqiqətən nə qədər təhlükəsizdir?</strong></p>
+
+<p>Kartın məlumatları kənar cihaz tərəfindən oxuna bilərmi? Kartın oxunması ilə klonlanması arasında hansı fərqlər mövcuddur? Elektron giriş sistemləri emulyasiya olunan kartları müəyyən edə bilirmi? Süni intellekt və avtomatlaşdırılmış kibermüdafiə sistemləri bu risklərin aşkarlanmasında hansı rolu oynaya bilər?</p>
+
+<p>CyberShieldy AI Cyber Labs çərçivəsində hazırladığım CASPER AI layihəsində bu sualları praktiki kibertəhlükəsizlik laboratoriyası vasitəsilə araşdırırıq.</p>
+
+<hr />
+
+<h2 id="-casper-ai--rfid-card-security-və-chameleon-ultra-laboratoriyası">🎥 CASPER AI — RFID Card Security və Chameleon Ultra laboratoriyası</h2>
+
+<table>
+  <tbody>
+    <tr>
+      <td>📲 **[Instagram Reels — Savaylov Emin</td>
+      <td>CASPER AI RFID Security Lab](https://www.instagram.com/reel/Dgh-autRCjK/?gwpx=MTd1N3d5Zzk1eTcwdA==)**</td>
+    </tr>
+  </tbody>
+</table>
+
+<iframe src="https://www.instagram.com/reel/Dgh-autRCjK/embed" width="100%" height="700" style="border:none;overflow:hidden;border-radius:12px;max-width:540px;" loading="lazy" allowfullscreen="" title="Savaylov Emin — CASPER AI RFID Card Security, Chameleon Ultra və Proxmark3 laboratoriyası"></iframe>
+
+<p>Videoda RFID kartlarının oxunması, girişə icazə və girişin rədd edilməsi, kartların kopyalanma riskləri, emulyasiya və CASPER AI sisteminin real vaxtda səsli reaksiyaları nümayiş etdirilir.</p>
+
+<p>Bu laboratoriya sadəcə hazır cihazların istifadəsi deyil. Burada hardware, software, simsiz kommunikasiya, server infrastrukturu və kibertəhlükəsizlik monitorinqi vahid sistemdə birləşdirilir.</p>
+
+<p><strong>Layihənin intellektual mülkiyyətinin qorunması məqsədilə daxili mənbə kodları, xüsusi alqoritmlər, kommunikasiya protokollarının implementasiyası, API açarları, şəbəkə konfiqurasiyaları, kart identifikatorları və CASPER AI inteqrasiya mexanizmləri ictimaiyyətə açıqlanmır.</strong></p>
+
+<hr />
+
+<h2 id="-rfid-nədir-və-necə-işləyir">🧠 RFID nədir və necə işləyir?</h2>
+
+<p>RFID — Radio Frequency Identification — obyektlərin, kartların, cihazların və müxtəlif identifikasiya vasitələrinin radiofrekans texnologiyası üzərindən tanınması üçün istifadə olunan sistemdir.</p>
+
+<p>RFID texnologiyası fiziki təmas olmadan məlumat mübadiləsinə imkan verir.</p>
+
+<p>Sistem əsasən aşağıdakı komponentlərdən ibarətdir:</p>
+
+<ul>
+  <li>RFID kart və ya elektron etiket;</li>
+  <li>Radiofrekans antenası;</li>
+  <li>RFID oxuyucu;</li>
+  <li>Mikroprosessor və ya identifikasiya çipi;</li>
+  <li>Giriş-nəzarət proqramı;</li>
+  <li>Autentifikasiya mexanizmi;</li>
+  <li>Məlumat bazası;</li>
+  <li>Təhlükəsizlik monitorinq sistemi.</li>
+</ul>
+
+<p>Passiv RFID kartları adətən oxuyucunun yaratdığı elektromaqnit sahəsindən enerji alaraq kommunikasiya qurur.</p>
+
+<p>Aktiv RFID cihazları isə öz enerji mənbəyinə malik ola bilər.</p>
+
+<p>RFID sisteminin təhlükəsizliyi yalnız kartdan deyil, oxuyucudan, autentifikasiya protokolundan, idarəetmə proqramından və ümumi sistem arxitekturasından asılıdır.</p>
+
+<hr />
+
+<h2 id="-rfid-tezlikləri-və-texnologiyaları">📡 RFID tezlikləri və texnologiyaları</h2>
+
+<p>RFID vahid bir kart növü deyil. Müxtəlif tezliklərdə işləyən və fərqli kommunikasiya protokollarından istifadə edən geniş texnologiyalar ailəsidir.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Tezlik</th>
+      <th>Kateqoriya</th>
+      <th>İstifadə sahəsi</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>125 kHz</td>
+      <td>LF RFID</td>
+      <td>Bəzi domofonlar, giriş kartları və identifikasiya sistemləri</td>
+    </tr>
+    <tr>
+      <td>134.2 kHz</td>
+      <td>LF RFID</td>
+      <td>Heyvan identifikasiyası və xüsusi tətbiqlər</td>
+    </tr>
+    <tr>
+      <td>13.56 MHz</td>
+      <td>HF RFID</td>
+      <td>Smart card, NFC və elektron giriş sistemləri</td>
+    </tr>
+    <tr>
+      <td>860–960 MHz</td>
+      <td>UHF RFID</td>
+      <td>Logistika, inventar və sənaye sistemləri</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>Hər RFID oxuyucusu bütün tezlikləri və protokolları dəstəkləmir.</p>
+
+<p>Müasir təhlükəsizlik laboratoriyalarında buna görə müxtəlif avadanlıqlar və fərqli test metodologiyalarından istifadə olunur.</p>
+
+<hr />
+
+<h2 id="-nfc-və-rfid-arasındakı-fərq-nədir">💳 NFC və RFID arasındakı fərq nədir?</h2>
+
+<p>NFC — Near Field Communication — 13.56 MHz tezliyində işləyən, yaxın məsafəli simsiz kommunikasiya texnologiyasıdır.</p>
+
+<p>RFID isə daha geniş anlayışdır və müxtəlif tezliklərdə işləyən identifikasiya sistemlərini əhatə edir.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Xüsusiyyət</th>
+      <th>RFID</th>
+      <th>NFC</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Tezlik</td>
+      <td>Müxtəlif tezlik diapazonları</td>
+      <td>13.56 MHz</td>
+    </tr>
+    <tr>
+      <td>İstifadə sahəsi</td>
+      <td>Giriş, identifikasiya, logistika</td>
+      <td>Mobil kommunikasiya, ödəniş və identifikasiya</td>
+    </tr>
+    <tr>
+      <td>Telefon dəstəyi</td>
+      <td>Bütün RFID növləri deyil</td>
+      <td>Uyğun NFC protokolları</td>
+    </tr>
+    <tr>
+      <td>Təhlükəsizlik</td>
+      <td>Kart və sistem arxitekturasından asılıdır</td>
+      <td>Tətbiq və protokoldan asılıdır</td>
+    </tr>
+    <tr>
+      <td>Kart emulyasiyası</td>
+      <td>Xüsusi avadanlıq və protokoldan asılıdır</td>
+      <td>Telefonun hardware və proqram imkanlarından asılıdır</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>Telefonda NFC funksiyasının olması həmin telefonun bütün RFID kartlarını oxuya, yaza və ya emulyasiya edə bilməsi demək deyil.</p>
+
+<p>Xüsusilə 125 kHz LF RFID texnologiyası standart telefon NFC interfeysindən fərqlənir.</p>
+
+<hr />
+
+<h2 id="-rfid-kartlarının-texniki-identifikasiya-məlumatları">🔬 RFID kartlarının texniki identifikasiya məlumatları</h2>
+
+<p>RFID təhlükəsizlik tədqiqatlarında kartın tipi, kommunikasiya davranışı və identifikasiya məlumatları araşdırılır.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Termin</th>
+      <th>İzahı</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>UID</td>
+      <td>Kart identifikatoru</td>
+    </tr>
+    <tr>
+      <td>ATQA</td>
+      <td>ISO14443-A ilkin sorğusuna cavab</td>
+    </tr>
+    <tr>
+      <td>SAK</td>
+      <td>Kart seçimi mərhələsində qaytarılan cavab</td>
+    </tr>
+    <tr>
+      <td>ISO14443</td>
+      <td>Kontaktsız smart card standartları ailəsi</td>
+    </tr>
+    <tr>
+      <td>ISO15693</td>
+      <td>Kontaktsız identifikasiya standartı</td>
+    </tr>
+    <tr>
+      <td>Authentication</td>
+      <td>Kimliyin və ya giriş hüququnun təsdiqlənməsi</td>
+    </tr>
+    <tr>
+      <td>Encryption</td>
+      <td>Məlumatların kriptoqrafik qorunması</td>
+    </tr>
+    <tr>
+      <td>Emulation</td>
+      <td>Uyğun kart davranışının simulyasiyası</td>
+    </tr>
+    <tr>
+      <td>Access Control</td>
+      <td>Giriş hüquqlarının idarə olunması</td>
+    </tr>
+    <tr>
+      <td>Event Logging</td>
+      <td>Təhlükəsizlik hadisələrinin qeydiyyatı</td>
+    </tr>
+  </tbody>
+</table>
+
+<p><strong>Kartın UID məlumatının oxunması həmin kartın tam məzmununun, qorunan kriptoqrafik açarlarının və giriş səlahiyyətlərinin əldə edilməsi demək deyil.</strong></p>
+
+<p>Bu fərq RFID təhlükəsizliyi sahəsində olduqca vacibdir.</p>
+
+<hr />
+
+<h2 id="️-chameleon-ultra-nədir">⚙️ Chameleon Ultra nədir?</h2>
+
+<p>Chameleon Ultra RFID və NFC texnologiyalarının tədqiqi, kartların identifikasiyası və dəstəklənən kart profillərinin emulyasiyası üçün istifadə edilən kompakt hardware təhlükəsizlik cihazıdır.</p>
+
+<p>Cihaz hardware hacking, embedded security, RFID security və ethical hacking laboratoriyalarında istifadə oluna bilər.</p>
+
+<h3 id="chameleon-ultra-nun-ümumi-imkanları">Chameleon Ultra-nun ümumi imkanları</h3>
+
+<ul>
+  <li>Dəstəklənən LF və HF RFID kartlarının aşkarlanması;</li>
+  <li>RFID kart identifikasiya məlumatlarının oxunması;</li>
+  <li>Uyğun kart profillərinin emulyasiyası;</li>
+  <li>Daxili yaddaş slotlarının idarə olunması;</li>
+  <li>USB kommunikasiya;</li>
+  <li>Bluetooth Low Energy kommunikasiya;</li>
+  <li>Portativ laboratoriya testləri;</li>
+  <li>Proqramlaşdırılmış təhlükəsizlik sistemlərinə inteqrasiya.</li>
+</ul>
+
+<p>Chameleon Ultra-nun imkanları kartın tipindən, protokoldan, firmware versiyasından və təhlükəsizlik mexanizmlərindən asılıdır.</p>
+
+<p>Bütün RFID və NFC kartlarının kopyalanması və ya emulyasiya olunması mümkün deyil.</p>
+
+<p>CASPER AI laboratoriyasında Chameleon Ultra simsiz RFID sensoru və nəzarət olunan emulyasiya test cihazı kimi istifadə olunur.</p>
+
+<hr />
+
+<h2 id="-proxmark3-nədir">💻 Proxmark3 nədir?</h2>
+
+<p>Proxmark3 RFID təhlükəsizlik tədqiqatlarında istifadə olunan hardware və software platformasıdır.</p>
+
+<p>Radiofrekans kommunikasiya sistemlərinin, smart card texnologiyalarının və müxtəlif RFID protokollarının analizində geniş istifadə olunur.</p>
+
+<h3 id="proxmark3-ilə-aparılan-tədqiqat-istiqamətləri">Proxmark3 ilə aparılan tədqiqat istiqamətləri</h3>
+
+<ul>
+  <li>LF və HF RFID texnologiyalarının analizi;</li>
+  <li>Antenaların texniki diaqnostikası;</li>
+  <li>Kartların identifikasiya edilməsi;</li>
+  <li>RFID protokollarının öyrənilməsi;</li>
+  <li>Kart təhlükəsizliyinin qiymətləndirilməsi;</li>
+  <li>Emulyasiya olunan laboratoriya profillərinin yoxlanılması;</li>
+  <li>Elektron giriş sistemlərinin təhlükəsizlik analizi.</li>
+</ul>
+
+<p>CASPER AI laboratoriyasında Proxmark3 giriş-nəzarət ssenarisinin fiziki RFID oxuyucusu kimi istifadə edilir.</p>
+
+<p>Girişə icazə və girişin rədd edilməsi qərarları isə tərəfimdən hazırlanmış laboratoriya proqramının qaydalarına əsaslanır.</p>
+
+<hr />
+
+<h2 id="-chameleon-ultra-və-proxmark3-müqayisəsi">🔍 Chameleon Ultra və Proxmark3 müqayisəsi</h2>
+
+<table>
+  <thead>
+    <tr>
+      <th>Xüsusiyyət</th>
+      <th>Chameleon Ultra</th>
+      <th>Proxmark3</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>HF RFID</td>
+      <td>Dəstəklənir</td>
+      <td>Dəstəklənir</td>
+    </tr>
+    <tr>
+      <td>LF RFID</td>
+      <td>Dəstəklənir</td>
+      <td>Dəstəklənir</td>
+    </tr>
+    <tr>
+      <td>Kart analizi</td>
+      <td>Dəstəklənən kart növləri</td>
+      <td>Geniş protokol analiz imkanları</td>
+    </tr>
+    <tr>
+      <td>Emulyasiya</td>
+      <td>Əsas istifadə istiqamətlərindən biridir</td>
+      <td>Model və firmware-dən asılıdır</td>
+    </tr>
+    <tr>
+      <td>Bluetooth</td>
+      <td>BLE dəstəyi</td>
+      <td>Model və əlavələrdən asılıdır</td>
+    </tr>
+    <tr>
+      <td>Portativlik</td>
+      <td>Kompakt və batareyalı</td>
+      <td>Modeldən asılıdır</td>
+    </tr>
+    <tr>
+      <td>Təhlükəsizlik laboratoriyası</td>
+      <td>Simsiz kart tədqiqatları</td>
+      <td>RFID protokol analizi</td>
+    </tr>
+    <tr>
+      <td>CASPER AI inteqrasiyası</td>
+      <td>RFID sensoru və emulyasiya testi</td>
+      <td>Giriş-nəzarət və yoxlama</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>Bu iki cihaz bir-birinin tam alternativi deyil.</p>
+
+<p>Onların birlikdə istifadəsi RFID texnologiyalarını müxtəlif səviyyələrdə tədqiq etməyə imkan verir.</p>
+
+<hr />
+
+<h2 id="️-rfid-card-cloning--kartların-kopyalanması-nədir">⚠️ RFID Card Cloning — kartların kopyalanması nədir?</h2>
+
+<p>RFID Card Cloning elektron kartın müəyyən məlumatlarının və ya davranışının başqa fiziki karta və yaxud emulyasiya cihazına təkrarlanması ilə əlaqəli təhlükəsizlik anlayışıdır.</p>
+
+<p>Bu prosesin mümkünlüyü kart texnologiyasından, autentifikasiya mexanizmindən, məlumatların qorunmasından və sistemin identifikasiya qaydalarından asılıdır.</p>
+
+<p>Köhnə və zəif təhlükəsizlik arxitekturasına malik bəzi giriş sistemlərində yalnız kart identifikatorunun yoxlanılması ciddi təhlükəsizlik riskləri yarada bilər.</p>
+
+<p>Müasir kriptoqrafik sistemlər isə əlavə autentifikasiya mexanizmlərindən istifadə edə bilər.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Anlayış</th>
+      <th>İzahı</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Card Reading</td>
+      <td>Kartın dəstəklənən məlumatlarının oxunması</td>
+    </tr>
+    <tr>
+      <td>UID Reading</td>
+      <td>Kart identifikatorunun müəyyən edilməsi</td>
+    </tr>
+    <tr>
+      <td>Card Cloning</td>
+      <td>Kartın məlumatlarının və ya davranışının təkrarlanması</td>
+    </tr>
+    <tr>
+      <td>Card Emulation</td>
+      <td>Elektron kartın davranışının simulyasiyası</td>
+    </tr>
+    <tr>
+      <td>Authentication</td>
+      <td>Kartın və giriş hüququnun təsdiqlənməsi</td>
+    </tr>
+    <tr>
+      <td>Access Decision</td>
+      <td>Girişə icazə və ya girişin rədd edilməsi</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>Bu anlayışlar bir-birindən fərqlənir.</p>
+
+<p>Kartın oxunması klonlanmanın baş verdiyini sübut etmir. Eyni identifikatorun görünməsi də tam kriptoqrafik ekvivalentlik demək deyil.</p>
+
+<hr />
+
+<h2 id="-rfid-təhlükəsizlik-riskləri">🚨 RFID təhlükəsizlik riskləri</h2>
+
+<h3 id="1-uid-əsaslı-autentifikasiya">1. UID əsaslı autentifikasiya</h3>
+
+<p>Bəzi elektron giriş sistemləri kart identifikatorunu əsas autentifikasiya vasitəsi kimi qəbul edir.</p>
+
+<p>UID məxfi kriptoqrafik açar deyil.</p>
+
+<p>Sistem yalnız identifikatora etibar etdikdə kartın həqiqiliyini yoxlamaq üçün kifayət qədər güclü mexanizmə malik olmaya bilər.</p>
+
+<h3 id="2-köhnə-kart-texnologiyaları">2. Köhnə kart texnologiyaları</h3>
+
+<p>Bəzi əvvəlki nəsil RFID kartları müasir təhlükəsizlik tələblərinə cavab verməyən autentifikasiya və kriptoqrafiya mexanizmlərindən istifadə edir.</p>
+
+<p>Köhnə infrastrukturların təhlükəsizlik baxımından mütəmadi qiymətləndirilməsi vacibdir.</p>
+
+<h3 id="3-i̇cazəsiz-məlumat-oxunması">3. İcazəsiz məlumat oxunması</h3>
+
+<p>Kartın protokolundan və giriş hüquqlarından asılı olaraq müəyyən identifikasiya məlumatları xarici cihaz tərəfindən oxuna bilər.</p>
+
+<p>Bu səbəbdən fiziki kartların qorunması da informasiya təhlükəsizliyinin bir hissəsidir.</p>
+
+<h3 id="4-kart-emulyasiyası">4. Kart emulyasiyası</h3>
+
+<p>Emulyasiya texnologiyası uyğun RFID kart davranışının elektron cihaz vasitəsilə simulyasiya edilməsinə imkan verir.</p>
+
+<p>Bu texnologiya təhlükəsizlik tədqiqatları üçün faydalıdır, lakin zəif giriş sistemlərində risklərin qiymətləndirilməsini də zəruri edir.</p>
+
+<h3 id="5-zəif-giriş-nəzarət-konfiqurasiyası">5. Zəif giriş-nəzarət konfiqurasiyası</h3>
+
+<p>Kartların təhlükəsiz olması bütün sistemin təhlükəsiz olması demək deyil.</p>
+
+<p>Oxuyucu ilə idarəetmə sistemi arasındakı kommunikasiya, server təhlükəsizliyi, giriş hüquqları və hadisə qeydiyyatı da qorunmalıdır.</p>
+
+<h3 id="6-hadisə-monitorinqinin-olmaması">6. Hadisə monitorinqinin olmaması</h3>
+
+<p>Elektron giriş sistemində hadisələr qeydə alınmırsa, şübhəli fəaliyyətin araşdırılması çətinləşir.</p>
+
+<p>Bu səbəbdən fiziki təhlükəsizlik sistemləri ilə kibertəhlükəsizlik monitorinqinin inteqrasiyası mühüm əhəmiyyət daşıyır.</p>
+
+<hr />
+
+<h2 id="-casper-ai-rfid-security-lab">🤖 CASPER AI RFID Security Lab</h2>
+
+<p><strong>CASPER AI mənim — Savaylov Eminin — müəllifi və developer-i olduğum eksperimental kibertəhlükəsizlik, süni intellekt, proqramlaşdırma, elektronika və robotexnika layihəsidir.</strong></p>
+
+<p>CASPER AI müxtəlif hardware cihazlarının, proqram təminatının, server infrastrukturunun və təhlükəsizlik monitorinq mexanizmlərinin vahid ekosistemdə birləşdirilməsi konseptinə əsaslanır.</p>
+
+<p>Bu layihədə hazır RFID avadanlıqları müstəqil şəkildə işləyən cihazlar kimi deyil, tərəfimdən hazırlanmış proqram təminatı vasitəsilə inteqrasiya olunan laboratoriya komponentləri kimi istifadə edilir.</p>
+
+<p>Layihənin RFID istiqamətində aşağıdakı funksiyalar sınaqdan keçirilib:</p>
+
+<ul>
+  <li>Fiziki RFID kartlarının aşkarlanması;</li>
+  <li>Kart identifikasiya məlumatlarının oxunması;</li>
+  <li>Simsiz RFID monitorinqi;</li>
+  <li>Bluetooth vasitəsilə cihaz kommunikasiyası;</li>
+  <li>Serverə hadisə məlumatlarının ötürülməsi;</li>
+  <li>Məlumat bazasında hadisələrin saxlanılması;</li>
+  <li>Giriş-nəzarət qərarlarının verilməsi;</li>
+  <li>Real vaxtda səsli təhlükəsizlik xəbərdarlıqları;</li>
+  <li>Sintetik laboratoriya profillərinin emulyasiya testi;</li>
+  <li>RFID hadisələrinin mərkəzləşdirilmiş müşahidəsi.</li>
+</ul>
+
+<p>Məqsəd yalnız kart oxumaq deyil.</p>
+
+<p>Əsas məqsəd fiziki təhlükəsizlik hadisəsini rəqəmsal təhlükəsizlik məlumatına çevirmək, onu analiz etmək və uyğun reaksiyanın yaradılmasıdır.</p>
+
+<hr />
+
+<h2 id="-casper-ai-sisteminin-konseptual-arxitekturası">🧬 CASPER AI sisteminin konseptual arxitekturası</h2>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+</pre></td><td class="rouge-code"><pre>            CASPER AI RFID SECURITY LAB
+                       |
+              Physical RFID Layer
+                /             \
+          Proxmark3       Chameleon Ultra
+                \             /
+             Security Event Layer
+                       |
+              Communication Layer
+                       |
+             CASPER AI Integration
+                       |
+              Security Processing
+                 /           \
+          Access Control    Event Logging
+                 \           /
+               Security Response
+                       |
+               Voice Notification
+                       |
+             Future SOC Integration
+</pre></td></tr></tbody></table></code></pre></div></div>
+
+<p>Bu sxem layihənin ümumi konseptual arxitekturasını göstərir.</p>
+
+<p>Sistemin daxili proqramlaşdırma mexanizmləri, xüsusi kommunikasiya metodları, API strukturları, cihaz idarəetmə funksiyaları və təhlükəsizlik konfiqurasiyaları açıqlanmır.</p>
+
+<hr />
+
+<h2 id="️-casper-ai-laboratoriyasının-komponentləri">🖥️ CASPER AI laboratoriyasının komponentləri</h2>
+
+<table>
+  <thead>
+    <tr>
+      <th>Komponent</th>
+      <th>Funksiyası</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Proxmark3</td>
+      <td>RFID kartlarının oxunması və laboratoriya yoxlaması</td>
+    </tr>
+    <tr>
+      <td>Chameleon Ultra</td>
+      <td>Simsiz RFID sensoru və emulyasiya tədqiqatı</td>
+    </tr>
+    <tr>
+      <td>Bluetooth BLE</td>
+      <td>Simsiz cihaz kommunikasiyası</td>
+    </tr>
+    <tr>
+      <td>Python</td>
+      <td>Təhlükəsizlik avtomatlaşdırması</td>
+    </tr>
+    <tr>
+      <td>Linux</td>
+      <td>Server infrastrukturu</td>
+    </tr>
+    <tr>
+      <td>Windows</td>
+      <td>Hardware və Bluetooth inteqrasiyası</td>
+    </tr>
+    <tr>
+      <td>Verilənlər bazası</td>
+      <td>RFID hadisələrinin saxlanılması</td>
+    </tr>
+    <tr>
+      <td>Event Logging</td>
+      <td>Təhlükəsizlik hadisələrinin qeydiyyatı</td>
+    </tr>
+    <tr>
+      <td>Android</td>
+      <td>Səsli xəbərdarlıq interfeysi</td>
+    </tr>
+    <tr>
+      <td>CASPER AI</td>
+      <td>Mərkəzləşdirilmiş proqram inteqrasiyası</td>
+    </tr>
+    <tr>
+      <td>Wazuh və Splunk</td>
+      <td>Gələcək genişləndirilmiş SIEM inteqrasiyası</td>
+    </tr>
+    <tr>
+      <td>SOAR</td>
+      <td>Gələcək avtomatlaşdırılmış cavab konsepti</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>CASPER AI layihəsində RFID hadisələrinin səsli reaksiyalarla əlaqələndirilməsi işlək laboratoriya funksiyasıdır.</p>
+
+<p>Genişləndirilmiş maşın öyrənməsi, davranış analizi və bütün RFID hadisələrinin SIEM/SOAR sistemlərinə inteqrasiyası isə gələcək inkişaf istiqamətləridir.</p>
+
+<hr />
+
+<h2 id="-real-rfid-təhlükəsizlik-laboratoriyasının-ssenarisi">🎬 Real RFID təhlükəsizlik laboratoriyasının ssenarisi</h2>
+
+<p>CyberShieldy AI Cyber Labs çərçivəsində hazırlanan sınaq mühitində RFID kartları üçün müxtəlif giriş-nəzarət hadisələri modelləşdirilir.</p>
+
+<h3 id="-ssenari-1--access-granted">🟢 Ssenari 1 — Access Granted</h3>
+
+<p>Laboratoriya sistemində icazəli kimi qeyd edilmiş test kartı RFID oxuyucuya yaxınlaşdırılır.</p>
+
+<p>Sistem kartın identifikasiya məlumatını qəbul edir və giriş qaydalarına əsasən qərar verir.</p>
+
+<p>CASPER AI səsli xəbərdarlıq təqdim edir:</p>
+
+<p><strong>“Girişə icazə verildi.”</strong></p>
+
+<p>Bu hadisə elektron giriş-nəzarət sisteminin normal işləmə ssenarisini nümayiş etdirir.</p>
+
+<h3 id="-ssenari-2--access-denied">🔴 Ssenari 2 — Access Denied</h3>
+
+<p>İcazəsiz kimi təyin olunmuş test kartı oxuyucuya yaxınlaşdırılır.</p>
+
+<p>Sistem giriş hüququnu təsdiqləmir.</p>
+
+<p>CASPER AI xəbərdarlıq edir:</p>
+
+<p><strong>“Diqqət! Giriş rədd edildi.”</strong></p>
+
+<p>Bu ssenari naməlum və ya icazəsiz kartlara qarşı giriş-nəzarət mexanizminin işləməsini göstərir.</p>
+
+<h3 id="-ssenari-3--rfid-card-cloning-risk">🟠 Ssenari 3 — RFID Card Cloning Risk</h3>
+
+<p>Chameleon Ultra vasitəsilə laboratoriya kartının identifikasiya məlumatları oxunur.</p>
+
+<p>Hadisə CASPER AI sisteminə ötürülür və səsli təhlükəsizlik xəbərdarlığı yaradılır:</p>
+
+<p><strong>“Diqqət! RFID kart məlumatları oxundu. Kopyalanma riski aşkarlanıb.”</strong></p>
+
+<p>Bu xəbərdarlıq laboratoriya daxilində müşahidə olunan kart oxunuşuna əsaslanır.</p>
+
+<p>Xəbərdarlıq kartın tam klonlandığını və ya real giriş sisteminin komprometasiya edildiyini təsdiqləmir.</p>
+
+<h3 id="-ssenari-4--rfid-card-emulation">🟣 Ssenari 4 — RFID Card Emulation</h3>
+
+<p>Əvvəlcədən hazırlanmış sintetik test profili Chameleon Ultra vasitəsilə emulyasiya edilir.</p>
+
+<p>Proxmark3 həmin profili oxuyur və CASPER AI laboratoriya qaydalarına uyğun nəticə təqdim edir.</p>
+
+<p>Bu sınaq elektron identifikasiya sistemlərinin emulyasiya olunan profillərlə necə qarşılıqlı əlaqə qura bildiyini nümayiş etdirir.</p>
+
+<p>Sınaqlar real müəssisələrin giriş sistemlərindən ayrı, nəzarət olunan laboratoriya mühitində aparılır.</p>
+
+<hr />
+
+<h2 id="-casper-ai-və-real-vaxtda-səsli-təhlükəsizlik">🔊 CASPER AI və real vaxtda səsli təhlükəsizlik</h2>
+
+<p>Ənənəvi təhlükəsizlik sistemlərində hadisələr çox vaxt log fayllarında, monitorinq ekranlarında və idarəetmə panellərində göstərilir.</p>
+
+<p>CASPER AI konseptində isə hadisələr əlavə olaraq səsli interfeys vasitəsilə istifadəçiyə çatdırılır.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Təhlükəsizlik hadisəsi</th>
+      <th>CASPER AI reaksiyası</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>İcazəli test kartı</td>
+      <td>Girişə icazə verildi</td>
+    </tr>
+    <tr>
+      <td>İcazəsiz test kartı</td>
+      <td>Giriş rədd edildi</td>
+    </tr>
+    <tr>
+      <td>RFID kart oxunması</td>
+      <td>Kopyalanma riski xəbərdarlığı</td>
+    </tr>
+    <tr>
+      <td>Emulyasiya testi</td>
+      <td>Laboratoriya testinin nəticəsi</td>
+    </tr>
+    <tr>
+      <td>Kommunikasiya xətası</td>
+      <td>Texniki hadisənin qeydiyyatı</td>
+    </tr>
+    <tr>
+      <td>Şübhəli davranış</td>
+      <td>Gələcək risk analizi konsepti</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>Belə yanaşma operatorun yalnız monitora baxmasından asılı olmayan əlavə xəbərdarlıq kanalı yaradır.</p>
+
+<p>Gələcəkdə bu konsept fiziki təhlükəsizlik, robotexnika, ağıllı evlər, IoT və sənaye təhlükəsizliyi sistemləri ilə daha geniş şəkildə birləşdirilə bilər.</p>
+
+<hr />
+
+<h2 id="-hazır-cihaz-almaq-və-təhlükəsizlik-sistemi-yaratmaq-arasındakı-fərq">🤖 Hazır cihaz almaq və təhlükəsizlik sistemi yaratmaq arasındakı fərq</h2>
+
+<p>Müasir hardware təhlükəsizlik laboratoriyalarında müxtəlif istehsalçıların cihazlarından istifadə edilməsi normal mühəndislik yanaşmasıdır.</p>
+
+<p>Lakin hazır cihazın mövcud olması avtomatik olaraq bütöv təhlükəsizlik sisteminin mövcud olması demək deyil.</p>
+
+<p>Cihazı istifadə etmək və həmin cihazı fərqli texnologiyalarla birləşdirərək proqramlaşdırılmış təhlükəsizlik infrastrukturu yaratmaq ayrı anlayışlardır.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Hazır hardware</th>
+      <th>İnteqrasiya olunmuş təhlükəsizlik sistemi</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Fiziki kart oxuma</td>
+      <td>Avtomatik hadisə analizi</td>
+    </tr>
+    <tr>
+      <td>Radiofrekans kommunikasiya</td>
+      <td>Server inteqrasiyası</td>
+    </tr>
+    <tr>
+      <td>Daxili cihaz funksiyaları</td>
+      <td>Xüsusi proqram təminatı</td>
+    </tr>
+    <tr>
+      <td>Kart emulyasiyası</td>
+      <td>Giriş-nəzarət məntiqi</td>
+    </tr>
+    <tr>
+      <td>Məlumatın göstərilməsi</td>
+      <td>Hadisə qeydiyyatı və monitorinq</td>
+    </tr>
+    <tr>
+      <td>Müstəqil cihaz</td>
+      <td>Mərkəzləşdirilmiş təhlükəsizlik ekosistemi</td>
+    </tr>
+  </tbody>
+</table>
+
+<p><strong>CASPER AI layihəsində əsas mühəndislik istiqaməti müxtəlif hazır və xüsusi hazırlanmış hardware komponentlərinin vahid proqram infrastrukturu ilə inteqrasiyasıdır.</strong></p>
+
+<p>CASPER AI layihəsinin müəllifi və proqram təminatının developer-i Savaylov Emindir.</p>
+
+<p>Chameleon Ultra və Proxmark3 isə layihədə istifadə olunan müstəqil hardware platformalarıdır.</p>
+
+<hr />
+
+<h2 id="-bank-kartları-nfc-vasitəsilə-kopyalana-bilərmi">💳 Bank kartları NFC vasitəsilə kopyalana bilərmi?</h2>
+
+<p>RFID giriş kartları ilə müasir bank kartları eyni təhlükəsizlik arxitekturasına malik deyil.</p>
+
+<p>Müasir təmassız bank kartlarında EMV standartları, kriptoqrafik əməliyyatlar və dinamik tranzaksiya məlumatları istifadə olunur.</p>
+
+<p>Bank kartının müəyyən açıq məlumatlarının oxunması işlək bank kartının yaradılması demək deyil.</p>
+
+<p>Kartın üzərində çap olunmuş CVV2/CVC2 təhlükəsizlik kodu standart NFC oxunuşu vasitəsilə əldə edilmir.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Xüsusiyyət</th>
+      <th>Sadə RFID giriş kartı</th>
+      <th>Müasir EMV bank kartı</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Əsas məqsəd</td>
+      <td>Fiziki giriş və identifikasiya</td>
+      <td>Maliyyə əməliyyatları</td>
+    </tr>
+    <tr>
+      <td>Identifikasiya</td>
+      <td>Kart texnologiyasından asılıdır</td>
+      <td>Ödəniş protokollarına əsaslanır</td>
+    </tr>
+    <tr>
+      <td>Kriptoqrafiya</td>
+      <td>Modeldən asılıdır</td>
+      <td>EMV təhlükəsizlik mexanizmləri</td>
+    </tr>
+    <tr>
+      <td>Autentifikasiya</td>
+      <td>Giriş sisteminin dizaynından asılıdır</td>
+      <td>Tranzaksiya əsaslı mexanizmlər</td>
+    </tr>
+    <tr>
+      <td>Emulyasiya riski</td>
+      <td>Sistem arxitekturasından asılıdır</td>
+      <td>Əlavə kriptoqrafik nəzarətlər mövcuddur</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>Bu laboratoriyanın məqsədi bank kartlarının kopyalanması deyil.</p>
+
+<p>Məqsəd RFID identifikasiya texnologiyalarının, elektron giriş sistemlərinin və fiziki təhlükəsizlik mexanizmlərinin araşdırılmasıdır.</p>
+
+<hr />
+
+<h2 id="-red-team-və-rfid-ethical-hacking">🔴 Red Team və RFID Ethical Hacking</h2>
+
+<p>Red Team mütəxəssisləri təşkilatların təhlükəsizlik sistemlərini müəyyən edilmiş icazə və sınaq çərçivəsində qiymətləndirirlər.</p>
+
+<p>RFID və fiziki təhlükəsizlik də bu istiqamətin mühüm tədqiqat sahələrindən biridir.</p>
+
+<h3 id="rfid-red-team-tədqiqat-istiqamətləri">RFID Red Team tədqiqat istiqamətləri</h3>
+
+<ul>
+  <li>Elektron giriş sistemlərinin təhlükəsizlik qiymətləndirilməsi;</li>
+  <li>Kart texnologiyalarının analizi;</li>
+  <li>Autentifikasiya arxitekturasının öyrənilməsi;</li>
+  <li>Fiziki və rəqəmsal hücum səthlərinin müəyyən edilməsi;</li>
+  <li>Köhnə identifikasiya texnologiyalarının risk analizi;</li>
+  <li>Hardware və embedded security;</li>
+  <li>İcazəli emulyasiya sınaqları;</li>
+  <li>Təhlükəsizlik hesabatlarının hazırlanması;</li>
+  <li>Müdafiə tövsiyələrinin müəyyən edilməsi.</li>
+</ul>
+
+<p>Ethical Hacking yalnız cihaz və alətlərdən istifadə etmək deyil.</p>
+
+<p>Peşəkar yanaşma riskin anlaşılması, sınağın sənədləşdirilməsi və təhlükəsizlik zəifliyinin aradan qaldırılması üçün tövsiyələrin hazırlanmasını əhatə edir.</p>
+
+<hr />
+
+<h2 id="-blue-team-və-fiziki-təhlükəsizlik-monitorinqi">🔵 Blue Team və fiziki təhlükəsizlik monitorinqi</h2>
+
+<p>Blue Team mütəxəssislərinin əsas məqsədi təhlükəsizlik hadisələrini aşkarlamaq, analiz etmək və onlara cavab verməkdir.</p>
+
+<p>Fiziki giriş sistemlərində qeydə alınan məlumatlar təşkilatın ümumi təhlükəsizlik infrastrukturu üçün əhəmiyyətli ola bilər.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Hadisə</th>
+      <th>Müdafiə yanaşması</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Naməlum kart aşkarlanması</td>
+      <td>Girişin rədd edilməsi</td>
+    </tr>
+    <tr>
+      <td>Təkrarlanan uğursuz giriş</td>
+      <td>Hadisə korrelyasiyası</td>
+    </tr>
+    <tr>
+      <td>Qeyri-adi giriş vaxtı</td>
+      <td>Risk qiymətləndirilməsi</td>
+    </tr>
+    <tr>
+      <td>Eyni identifikatorun ziddiyyətli istifadəsi</td>
+      <td>Anomaliya analizi</td>
+    </tr>
+    <tr>
+      <td>İtirilmiş giriş kartı</td>
+      <td>Kartın deaktiv edilməsi</td>
+    </tr>
+    <tr>
+      <td>Naməlum RFID cihazı</td>
+      <td>İnfrastruktur monitorinqi</td>
+    </tr>
+    <tr>
+      <td>Oxuyucu əlaqəsinin kəsilməsi</td>
+      <td>Texniki xəbərdarlıq</td>
+    </tr>
+    <tr>
+      <td>Giriş məlumatlarının dəyişdirilməsi</td>
+      <td>Audit və bütövlük nəzarəti</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>CASPER AI laboratoriyasında hadisələrin qeydiyyatı və səsli xəbərdarlıq funksiyası Blue Team yanaşmasının praktiki nümunəsidir.</p>
+
+<p>Lakin xarici RFID oxuyucularının bütün fəaliyyətini uzaqdan avtomatik aşkarlamaq hazırkı laboratoriyanın təsdiqlənmiş imkanlarına daxil deyil.</p>
+
+<hr />
+
+<h2 id="-purple-team--hücum-və-müdafiənin-inteqrasiyası">🟣 Purple Team — hücum və müdafiənin inteqrasiyası</h2>
+
+<p>Purple Team Red Team və Blue Team istiqamətləri arasında əməkdaşlıq yaradan təhlükəsizlik yanaşmasıdır.</p>
+
+<p>RFID laboratoriyasında təhlükəsizlik riskləri müəyyən edilir, nəzarət olunan sınaqlar aparılır, hadisələr müşahidə olunur və müdafiə mexanizmləri təkmilləşdirilir.</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+</pre></td><td class="rouge-code"><pre>       RFID Security Research
+                  |
+               Red Team
+                  |
+         Authorized Validation
+                  |
+           Security Monitoring
+                  |
+             Blue Team
+                  |
+             Purple Team
+                  |
+         Security Improvement
+</pre></td></tr></tbody></table></code></pre></div></div>
+
+<p>CASPER AI konseptinin əsas istiqamətlərindən biri hardware təhlükəsizlik tədqiqatlarını müdafiə və monitorinq mexanizmləri ilə birləşdirməkdir.</p>
+
+<hr />
+
+<h2 id="-rfid-security-soc-siem-və-soar">📊 RFID Security, SOC, SIEM və SOAR</h2>
+
+<p>Müasir təşkilatlarda fiziki təhlükəsizlik sistemləri ilə informasiya təhlükəsizliyi sistemlərinin inteqrasiyası getdikcə daha əhəmiyyətli olur.</p>
+
+<p>SOC — Security Operations Center — təhlükəsizlik hadisələrinin monitorinqi və araşdırılması üçün istifadə olunan əməliyyat mərkəzidir.</p>
+
+<p>SIEM müxtəlif mənbələrdən əldə edilən təhlükəsizlik hadisələrinin mərkəzləşdirilmiş şəkildə toplanmasına və analizinə kömək edir.</p>
+
+<p>SOAR isə təhlükəsizlik hadisələrinə cavab proseslərinin avtomatlaşdırılmasına imkan verən yanaşmadır.</p>
+
+<p>CASPER AI layihəsinin gələcək RFID inkişaf konseptlərinə aşağıdakılar daxildir:</p>
+
+<ul>
+  <li>RFID hadisələrinin Wazuh sisteminə inteqrasiyası;</li>
+  <li>Splunk vasitəsilə hadisə analizi;</li>
+  <li>Giriş-nəzarət dashboard-larının yaradılması;</li>
+  <li>n8n ilə təhlükəsizlik avtomatlaşdırması;</li>
+  <li>Telegram təhlükəsizlik bildirişləri;</li>
+  <li>Hadisələrin korrelyasiyası;</li>
+  <li>AI dəstəkli davranış analizi;</li>
+  <li>Risk səviyyəsinin qiymətləndirilməsi;</li>
+  <li>Təsdiqlənmiş hadisələrə avtomatlaşdırılmış cavab.</li>
+</ul>
+
+<p>Bu funksiyaların hamısı cari RFID laboratoriyasında tam tətbiq edilmiş kommersiya məhsulu kimi təqdim edilmir. Onlar layihənin genişləndirilməsi üçün nəzərdə tutulan inkişaf istiqamətləridir.</p>
+
+<hr />
+
+<h2 id="-süni-intellekt-və-rfid-təhlükəsizliyinin-gələcəyi">🧠 Süni intellekt və RFID təhlükəsizliyinin gələcəyi</h2>
+
+<p>Süni intellekt kibertəhlükəsizlik sahəsində böyük həcmli məlumatların analizi, anomaliyaların müəyyən edilməsi və təhlükəsizlik hadisələrinin prioritetləşdirilməsi üçün istifadə oluna bilər.</p>
+
+<p>RFID və fiziki təhlükəsizlik sahəsində AI əsaslı sistemlər gələcəkdə aşağıdakı istiqamətlərdə tətbiq edilə bilər:</p>
+
+<ul>
+  <li>Normal giriş davranışının modelləşdirilməsi;</li>
+  <li>Qeyri-adi giriş cəhdlərinin müəyyən edilməsi;</li>
+  <li>Ziddiyyətli kart istifadəsinin analizi;</li>
+  <li>Müxtəlif sensorlardan gələn məlumatların əlaqələndirilməsi;</li>
+  <li>Təhlükəsizlik hadisələrinin risk səviyyəsinə görə qruplaşdırılması;</li>
+  <li>Operatorlara ağıllı xəbərdarlıqların təqdim edilməsi;</li>
+  <li>Fiziki və rəqəmsal təhlükəsizlik məlumatlarının inteqrasiyası.</li>
+</ul>
+
+<p>CASPER AI layihəsi bu istiqamətləri hardware, software, robotexnika və kibertəhlükəsizlik laboratoriyalarında araşdıran eksperimental ekosistemdir.</p>
+
+<p>AI texnologiyası təhlükəsiz kriptoqrafiyanın, düzgün autentifikasiyanın və sağlam giriş-nəzarət arxitekturasının əvəzi deyil.</p>
+
+<hr />
+
+<h2 id="️-rfid-texnologiyası-və-robotexnika">⚙️ RFID texnologiyası və robotexnika</h2>
+
+<p>RFID texnologiyası yalnız qapıların və elektron giriş sistemlərinin idarə olunması üçün istifadə edilmir.</p>
+
+<p>Robotexnika və IoT sistemlərində də RFID əsaslı identifikasiya tətbiq edilə bilər.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Texnologiya</th>
+      <th>İstifadə istiqaməti</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Ağıllı robotlar</td>
+      <td>Obyektlərin identifikasiyası</td>
+    </tr>
+    <tr>
+      <td>ESP32</td>
+      <td>Sensor və cihaz kommunikasiyası</td>
+    </tr>
+    <tr>
+      <td>Arduino</td>
+      <td>Elektron prototiplərin hazırlanması</td>
+    </tr>
+    <tr>
+      <td>IoT cihazları</td>
+      <td>Fiziki obyektlərin monitorinqi</td>
+    </tr>
+    <tr>
+      <td>Sənaye robotları</td>
+      <td>İnventar və istehsal prosesləri</td>
+    </tr>
+    <tr>
+      <td>Ağıllı ev sistemləri</td>
+      <td>Giriş-nəzarət və avtomatlaşdırma</td>
+    </tr>
+    <tr>
+      <td>Logistika</td>
+      <td>Məhsulların identifikasiyası</td>
+    </tr>
+    <tr>
+      <td>Avtonom sistemlər</td>
+      <td>Sensor məlumatlarının inteqrasiyası</td>
+    </tr>
+    <tr>
+      <td>CASPER AI</td>
+      <td>Təhlükəsizlik və robotexnika konseptləri</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>Azərbaycanda robotexnika, elektronika və süni intellekt öyrənmək istəyən tələbələr üçün hardware təhlükəsizliyi mühüm inkişaf istiqamətlərindən biridir.</p>
+
+<p>Gələcəyin robotexnika mütəxəssisi yalnız motor, sensor və mikrokontrollerlərlə işləməyi deyil, həmin cihazların şəbəkə, proqram təminatı və kibertəhlükəsizlik xüsusiyyətlərini də anlamalıdır.</p>
+
+<hr />
+
+<h2 id="-proqramlaşdırma-coding-və-rfid-security">💻 Proqramlaşdırma, Coding və RFID Security</h2>
+
+<p>RFID təhlükəsizlik sistemlərinin yaradılmasında proqramlaşdırma fundamental rol oynayır.</p>
+
+<p>Hazır hardware cihazlarından əldə olunan məlumatların analizi, serverə ötürülməsi, təhlükəsiz saxlanılması və hadisələrə cavab verilməsi proqram təminatının düzgün hazırlanmasından asılıdır.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Proqramlaşdırma dili</th>
+      <th>İstifadə istiqaməti</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Python</td>
+      <td>Təhlükəsizlik avtomatlaşdırması və məlumat analizi</td>
+    </tr>
+    <tr>
+      <td>C</td>
+      <td>Mikrokontroller proqramlaşdırması</td>
+    </tr>
+    <tr>
+      <td>C++</td>
+      <td>Embedded sistemlər və robotexnika</td>
+    </tr>
+    <tr>
+      <td>Java</td>
+      <td>Android və backend sistemləri</td>
+    </tr>
+    <tr>
+      <td>Kotlin</td>
+      <td>Android proqramlaşdırması</td>
+    </tr>
+    <tr>
+      <td>JavaScript</td>
+      <td>Web interfeysləri və API sistemləri</td>
+    </tr>
+    <tr>
+      <td>TypeScript</td>
+      <td>Müasir web development</td>
+    </tr>
+    <tr>
+      <td>Bash</td>
+      <td>Linux avtomatlaşdırması</td>
+    </tr>
+    <tr>
+      <td>PowerShell</td>
+      <td>Windows administrasiyası</td>
+    </tr>
+    <tr>
+      <td>SQL</td>
+      <td>Verilənlər bazalarının idarə olunması</td>
+    </tr>
+    <tr>
+      <td>HTML</td>
+      <td>Web interfeyslərinin strukturu</td>
+    </tr>
+    <tr>
+      <td>CSS</td>
+      <td>İstifadəçi interfeyslərinin dizaynı</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>Azərbaycanda coding dərsləri və proqramlaşdırma kursları ilə maraqlanan tələbələr üçün yalnız sintaksis öyrənmək kifayət deyil.</p>
+
+<p>Əsas bacarıq proqramlaşdırma vasitəsilə real sistemlər yaratmaq, cihazlarla kommunikasiya qurmaq və mühəndislik problemlərini həll etməkdir.</p>
+
+<hr />
+
+<h2 id="-web-development-və-kibertəhlükəsizlik">🌐 Web Development və kibertəhlükəsizlik</h2>
+
+<p>Web development müasir təhlükəsizlik infrastrukturlarının mühüm komponentidir.</p>
+
+<p>RFID və fiziki təhlükəsizlik sistemlərinin idarə olunması üçün backend proqramları, web interfeysləri, API xidmətləri və verilənlər bazalarından istifadə edilə bilər.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Web Development istiqaməti</th>
+      <th>Təhlükəsizlikdə rolu</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Frontend Development</td>
+      <td>Monitorinq interfeysləri</td>
+    </tr>
+    <tr>
+      <td>Backend Development</td>
+      <td>Təhlükəsizlik məntiqi və məlumat emalı</td>
+    </tr>
+    <tr>
+      <td>Full Stack Development</td>
+      <td>Vahid proqram sistemlərinin yaradılması</td>
+    </tr>
+    <tr>
+      <td>API Development</td>
+      <td>Sistemlərarası kommunikasiya</td>
+    </tr>
+    <tr>
+      <td>Database Development</td>
+      <td>Hadisələrin təhlükəsiz saxlanılması</td>
+    </tr>
+    <tr>
+      <td>Web Security</td>
+      <td>Web tətbiqlərinin qorunması</td>
+    </tr>
+    <tr>
+      <td>Authentication</td>
+      <td>İstifadəçi kimliyinin yoxlanılması</td>
+    </tr>
+    <tr>
+      <td>Authorization</td>
+      <td>Giriş hüquqlarının idarə olunması</td>
+    </tr>
+    <tr>
+      <td>DevSecOps</td>
+      <td>Proqramın inkişaf prosesində təhlükəsizlik</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>CyberShieldy Academy tədris yanaşmasında proqramlaşdırma, web development və kibertəhlükəsizlik bir-birindən tam ayrı istiqamətlər kimi deyil, qarşılıqlı əlaqəli mühəndislik sahələri kimi nəzərdən keçirilir.</p>
+
+<p>Developer yaratdığı sistemin təhlükəsizlik risklərini anlamalıdır.</p>
+
+<p>Kibertəhlükəsizlik mütəxəssisi isə analiz etdiyi sistemin necə proqramlaşdırıldığını bilməlidir.</p>
+
+<hr />
+
+<h2 id="️-rfid-kart-istifadəçiləri-özlərini-necə-qoruya-bilərlər">🛡️ RFID kart istifadəçiləri özlərini necə qoruya bilərlər?</h2>
+
+<p>Elektron giriş kartları istifadə edən şəxslər müəyyən fiziki təhlükəsizlik tədbirlərinə əməl etməlidirlər.</p>
+
+<ul>
+  <li>Kartınızı tanımadığınız şəxslərə verməyin.</li>
+  <li>Kartınızı şübhəli elektron cihazlara yaxınlaşdırmayın.</li>
+  <li>Kart məlumatlarını ictimai platformalarda paylaşmayın.</li>
+  <li>Lazım gəldikdə uyğun RFID qoruyucu kart qabından istifadə edin.</li>
+  <li>Kart itirildikdə dərhal məsul şəxslərə məlumat verin.</li>
+  <li>İtirilmiş kartın sistemdə deaktiv edilməsini tələb edin.</li>
+  <li>Naməlum və ya şübhəli oxuyuculardan istifadə etməyin.</li>
+  <li>Giriş kartlarını nəzarətsiz vəziyyətdə saxlamayın.</li>
+  <li>Şübhəli giriş hadisələri barədə təhlükəsizlik əməkdaşlarına məlumat verin.</li>
+</ul>
+
+<p>RFID qoruyucu kart qabları müəyyən tezliklərdə icazəsiz oxunma riskini azalda bilər.</p>
+
+<p>Lakin fərdi qorunma tədbirləri zəif giriş sisteminin əsas autentifikasiya problemini təkbaşına həll etmir.</p>
+
+<hr />
+
+<h2 id="-müəssisələr-rfid-giriş-sistemlərini-necə-qorumalıdır">🏢 Müəssisələr RFID giriş sistemlərini necə qorumalıdır?</h2>
+
+<p>Fiziki təhlükəsizlik sistemlərinin düzgün layihələndirilməsi kartların qorunması qədər vacibdir.</p>
+
+<h3 id="1-müasir-kriptoqrafik-kart-texnologiyalarından-istifadə">1. Müasir kriptoqrafik kart texnologiyalarından istifadə</h3>
+
+<p>Sadə identifikator əsaslı sistemlər əvəzinə güclü kriptoqrafik autentifikasiya mexanizmlərinə malik müasir kart texnologiyalarına üstünlük verilməlidir.</p>
+
+<h3 id="2-uid-əsaslı-autentifikasiyadan-asılılığın-azaldılması">2. UID əsaslı autentifikasiyadan asılılığın azaldılması</h3>
+
+<p>Kartın identifikatoru onun həqiqiliyinin yeganə sübutu kimi qəbul edilməməlidir.</p>
+
+<h3 id="3-çoxfaktorlu-autentifikasiya">3. Çoxfaktorlu autentifikasiya</h3>
+
+<p>Həssas ərazilərdə kartla yanaşı əlavə giriş təsdiqləmə mexanizmləri tətbiq edilə bilər.</p>
+
+<h3 id="4-təhlükəsiz-oxuyucu-kommunikasiyası">4. Təhlükəsiz oxuyucu kommunikasiyası</h3>
+
+<p>RFID oxuyucuları ilə mərkəzi giriş-nəzarət sistemləri arasındakı kommunikasiya qorunmalıdır.</p>
+
+<p>Uyğun infrastrukturlarda OSDP Secure Channel kimi təhlükəsiz kommunikasiya həlləri nəzərdən keçirilə bilər.</p>
+
+<h3 id="5-mərkəzləşdirilmiş-hadisə-qeydiyyatı">5. Mərkəzləşdirilmiş hadisə qeydiyyatı</h3>
+
+<p>Girişə icazə, girişin rədd edilməsi və texniki nasazlıqlar təhlükəsiz audit sistemində saxlanılmalıdır.</p>
+
+<h3 id="6-giriş-hüquqlarının-düzgün-idarə-olunması">6. Giriş hüquqlarının düzgün idarə olunması</h3>
+
+<p>İstifadəçilərə yalnız ehtiyac duyduqları ərazilər üzrə giriş səlahiyyətləri verilməlidir.</p>
+
+<h3 id="7-kartların-həyat-dövrünün-idarə-edilməsi">7. Kartların həyat dövrünün idarə edilməsi</h3>
+
+<p>İtirilmiş, oğurlanmış və istifadədən çıxarılmış kartlar vaxtında deaktiv edilməlidir.</p>
+
+<h3 id="8-mütəmadi-təhlükəsizlik-testləri">8. Mütəmadi təhlükəsizlik testləri</h3>
+
+<p>RFID sistemləri icazəli təhlükəsizlik qiymətləndirmələrindən keçirilməli və aşkarlanan zəifliklər aradan qaldırılmalıdır.</p>
+
+<h3 id="9-siem-və-soc-inteqrasiyası">9. SIEM və SOC inteqrasiyası</h3>
+
+<p>Fiziki giriş məlumatları uyğun kibertəhlükəsizlik monitorinq sistemləri ilə əlaqələndirilə bilər.</p>
+
+<h3 id="10-təhlükəsizlik-maarifləndirilməsi">10. Təhlükəsizlik maarifləndirilməsi</h3>
+
+<p>İşçilər RFID kartlarının qorunması və şübhəli fəaliyyətin bildirilməsi haqqında məlumatlandırılmalıdır.</p>
+
+<hr />
+
+<h2 id="-azərbaycanda-kibertəhlükəsizlik-hacker-dərsləri-və-ai-cyber-labs">🇦🇿 Azərbaycanda kibertəhlükəsizlik, hacker dərsləri və AI Cyber Labs</h2>
+
+<p>CyberShieldy Academy konseptində kibertəhlükəsizlik tədrisi nəzəri biliklərin real laboratoriya təcrübəsi ilə birləşdirilməsinə əsaslanır.</p>
+
+<p>Azərbaycanda kibertəhlükəsizlik kursları, hacker dərsləri, ethical hacking, Red Team, Blue Team, proqramlaşdırma, web development, süni intellekt və robotexnika ilə maraqlanan şəxslər üçün praktiki yanaşma mühüm əhəmiyyət daşıyır.</p>
+
+<h3 id="cybershieldy-academy--tədris-və-tədqiqat-istiqamətləri">CyberShieldy Academy — tədris və tədqiqat istiqamətləri</h3>
+
+<table>
+  <thead>
+    <tr>
+      <th>İstiqamət</th>
+      <th>Praktiki bacarıqlar</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Kibertəhlükəsizlik</td>
+      <td>Təhlükəsizlik sistemlərinin analizi</td>
+    </tr>
+    <tr>
+      <td>Ethical Hacking</td>
+      <td>İcazəli təhlükəsizlik testləri</td>
+    </tr>
+    <tr>
+      <td>Red Team</td>
+      <td>Hücum səthinin qiymətləndirilməsi</td>
+    </tr>
+    <tr>
+      <td>Blue Team</td>
+      <td>Kibermüdafiə və hadisələrin aşkarlanması</td>
+    </tr>
+    <tr>
+      <td>Purple Team</td>
+      <td>Hücum və müdafiə inteqrasiyası</td>
+    </tr>
+    <tr>
+      <td>Penetration Testing</td>
+      <td>Sistemlərin təhlükəsizlik qiymətləndirilməsi</td>
+    </tr>
+    <tr>
+      <td>SOC</td>
+      <td>Təhlükəsizlik əməliyyatları</td>
+    </tr>
+    <tr>
+      <td>SIEM</td>
+      <td>Wazuh, Splunk və log analizi</td>
+    </tr>
+    <tr>
+      <td>SOAR</td>
+      <td>Təhlükəsizlik avtomatlaşdırması</td>
+    </tr>
+    <tr>
+      <td>Network Security</td>
+      <td>Şəbəkə təhlükəsizliyi</td>
+    </tr>
+    <tr>
+      <td>Linux Security</td>
+      <td>Linux sistemlərinin qorunması</td>
+    </tr>
+    <tr>
+      <td>Windows Security</td>
+      <td>Windows təhlükəsizlik infrastrukturu</td>
+    </tr>
+    <tr>
+      <td>Active Directory Security</td>
+      <td>Korporativ identifikasiya təhlükəsizliyi</td>
+    </tr>
+    <tr>
+      <td>Mobile Security</td>
+      <td>Android və mobil təhlükəsizlik</td>
+    </tr>
+    <tr>
+      <td>Telecom Security</td>
+      <td>GSM, LTE və 5G təhlükəsizliyi</td>
+    </tr>
+    <tr>
+      <td>RFID Security</td>
+      <td>Elektron kart və identifikasiya sistemləri</td>
+    </tr>
+    <tr>
+      <td>Hardware Hacking</td>
+      <td>Fiziki cihaz təhlükəsizliyi</td>
+    </tr>
+    <tr>
+      <td>Embedded Security</td>
+      <td>Mikrokontroller və embedded sistemlər</td>
+    </tr>
+    <tr>
+      <td>IoT Security</td>
+      <td>Ağıllı cihazların təhlükəsizliyi</td>
+    </tr>
+    <tr>
+      <td>Python</td>
+      <td>Proqramlaşdırma və avtomatlaşdırma</td>
+    </tr>
+    <tr>
+      <td>Coding</td>
+      <td>Praktiki proqramlaşdırma</td>
+    </tr>
+    <tr>
+      <td>Web Development</td>
+      <td>Frontend və backend sistemləri</td>
+    </tr>
+    <tr>
+      <td>Web Security</td>
+      <td>Web tətbiqlərinin təhlükəsizliyi</td>
+    </tr>
+    <tr>
+      <td>Robotexnika</td>
+      <td>Sensorlar, elektronika və mikrokontrollerlər</td>
+    </tr>
+    <tr>
+      <td>Artificial Intelligence</td>
+      <td>Süni intellekt konseptləri</td>
+    </tr>
+    <tr>
+      <td>AI Cyber Labs</td>
+      <td>Ağıllı kibermüdafiə laboratoriyaları</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>Məqsəd yalnız hazır proqramlardan istifadə etməyi öyrətmək deyil.</p>
+
+<p>Məqsəd tələbələrin müstəqil sistem yaratmaq, proqramlaşdırmaq, təhlükəsizlik risklərini analiz etmək, hardware cihazlarını inteqrasiya etmək və müdafiə mexanizmləri inkişaf etdirmək bacarıqlarına yiyələnməsidir.</p>
+
+<hr />
+
+<h2 id="-tez-tez-verilən-suallar--faq">❓ Tez-tez verilən suallar — FAQ</h2>
+
+<h3 id="rfid-nədir">RFID nədir?</h3>
+
+<p>RFID radiofrekans texnologiyası vasitəsilə kartların, cihazların və müxtəlif obyektlərin təmassız identifikasiyasına imkan verən sistemdir.</p>
+
+<h3 id="rfid-card-cloning-nədir">RFID Card Cloning nədir?</h3>
+
+<p>RFID kartının müəyyən məlumatlarının və ya davranışının başqa kart və yaxud elektron emulyasiya cihazı vasitəsilə təkrarlanması ilə əlaqəli təhlükəsizlik anlayışıdır.</p>
+
+<h3 id="bütün-rfid-kartlarını-kopyalamaq-mümkündürmü">Bütün RFID kartlarını kopyalamaq mümkündürmü?</h3>
+
+<p>Xeyr. Kartın texnologiyası, autentifikasiya protokolu, kriptoqrafik qorunması və sistem arxitekturası bu imkanları müəyyən edir.</p>
+
+<h3 id="kartın-uid-məlumatını-oxumaq-klonlama-deməkdir">Kartın UID məlumatını oxumaq klonlama deməkdir?</h3>
+
+<p>Xeyr. UID oxumaq kartın bütün məlumatlarının, qorunan açarlarının və giriş səlahiyyətlərinin əldə edilməsi demək deyil.</p>
+
+<h3 id="chameleon-ultra-nədir">Chameleon Ultra nədir?</h3>
+
+<p>Chameleon Ultra LF və HF RFID təhlükəsizlik tədqiqatlarında, kart identifikasiyası və dəstəklənən profillərin emulyasiyasında istifadə olunan portativ hardware cihazıdır.</p>
+
+<h3 id="proxmark3-nədir">Proxmark3 nədir?</h3>
+
+<p>Proxmark3 RFID texnologiyalarının və kommunikasiya protokollarının analizi üçün istifadə olunan hardware və software platformasıdır.</p>
+
+<h3 id="telefon-bütün-rfid-kartlarını-oxuya-bilərmi">Telefon bütün RFID kartlarını oxuya bilərmi?</h3>
+
+<p>Xeyr. Standart telefon NFC interfeysi 13.56 MHz tezliyində işləyir və bütün RFID texnologiyalarını dəstəkləmir.</p>
+
+<h3 id="bank-kartının-cvv-kodu-nfc-ilə-oxuna-bilərmi">Bank kartının CVV kodu NFC ilə oxuna bilərmi?</h3>
+
+<p>Kartın üzərində çap edilmiş CVV2/CVC2 təhlükəsizlik kodu standart NFC oxunuşu ilə əldə edilmir.</p>
+
+<h3 id="bank-kartının-oxunması-onun-kopyalanması-deməkdir">Bank kartının oxunması onun kopyalanması deməkdir?</h3>
+
+<p>Xeyr. Müasir EMV kartlarının təhlükəsizlik arxitekturası kriptoqrafik autentifikasiya və dinamik tranzaksiya məlumatlarını əhatə edir.</p>
+
+<h3 id="rfid-kart-qoruyucu-qabları-faydalıdırmı">RFID kart qoruyucu qabları faydalıdırmı?</h3>
+
+<p>Uyğun tezliklər üçün hazırlanmış keyfiyyətli qoruyucu qablar müəyyən icazəsiz oxunma risklərini azalda bilər.</p>
+
+<h3 id="rfid-təhlükəsizliyi-ethical-hacking-sahəsinə-daxildirmi">RFID təhlükəsizliyi Ethical Hacking sahəsinə daxildirmi?</h3>
+
+<p>Bəli. RFID təhlükəsizliyi hardware hacking, physical security, embedded security və icazəli təhlükəsizlik qiymətləndirmələrinin mühüm istiqamətlərindən biridir.</p>
+
+<h3 id="rfid-kibertəhlükəsizlikdə-blue-team-ilə-necə-əlaqəlidir">RFID kibertəhlükəsizlikdə Blue Team ilə necə əlaqəlidir?</h3>
+
+<p>Giriş hadisələrinin qeydiyyatı, şübhəli fəaliyyətin analizi, xəbərdarlıq və giriş hüquqlarının idarə olunması Blue Team yanaşmasına daxildir.</p>
+
+<h3 id="casper-ai-layihəsinin-müəllifi-kimdir">CASPER AI layihəsinin müəllifi kimdir?</h3>
+
+<p>CASPER AI layihəsinin müəllifi və developer-i Savaylov Emindir. Layihə kibertəhlükəsizlik, süni intellekt, proqramlaşdırma, hardware təhlükəsizliyi və robotexnika istiqamətlərini birləşdirir.</p>
+
+<h3 id="casper-ai-chameleon-ultra-nu-özü-istehsal-edib">CASPER AI Chameleon Ultra-nu özü istehsal edib?</h3>
+
+<p>Xeyr. Chameleon Ultra müstəqil hardware platformasıdır. CASPER AI layihəsində həmin cihaz tərəfimdən hazırlanmış proqram təminatı və təhlükəsizlik infrastrukturu ilə inteqrasiya olunur.</p>
+
+<h3 id="casper-ai-rfid-kartlarının-klonlanmasını-avtomatik-müəyyən-edə-bilirmi">CASPER AI RFID kartlarının klonlanmasını avtomatik müəyyən edə bilirmi?</h3>
+
+<p>Hazırkı laboratoriya sistemində nəzarət olunan RFID oxunuşları, giriş-nəzarət hadisələri və emulyasiya testləri qeyd olunur. Bütün real klonlama hadisələrinin müstəqil şəkildə aşkarlanması təsdiqlənmiş funksiya deyil.</p>
+
+<h3 id="azərbaycanda-kibertəhlükəsizlik-dərslərində-nələr-öyrənmək-olar">Azərbaycanda kibertəhlükəsizlik dərslərində nələr öyrənmək olar?</h3>
+
+<p>Ethical hacking, Red Team, Blue Team, Linux, Windows, şəbəkə təhlükəsizliyi, SOC, SIEM, proqramlaşdırma, hardware təhlükəsizliyi və praktiki laboratoriya metodologiyaları öyrənilə bilər.</p>
+
+<h3 id="azərbaycanda-hacker-dərslərinə-başlamaq-üçün-proqramlaşdırma-vacibdirmi">Azərbaycanda hacker dərslərinə başlamaq üçün proqramlaşdırma vacibdirmi?</h3>
+
+<p>Başlanğıc mərhələdə bütün proqramlaşdırma dillərini bilmək tələb olunmur. Lakin Python, Linux və proqramlaşdırma məntiqi peşəkar inkişaf üçün böyük üstünlük yaradır.</p>
+
+<h3 id="web-development-kibertəhlükəsizliklə-əlaqəlidirmi">Web Development kibertəhlükəsizliklə əlaqəlidirmi?</h3>
+
+<p>Bəli. Web tətbiqlərinin yaradılması, API proqramlaşdırması, autentifikasiya və verilənlər bazalarının idarə olunması web təhlükəsizliyinin əsas istiqamətləridir.</p>
+
+<h3 id="robotexnika-və-kibertəhlükəsizlik-arasında-əlaqə-varmı">Robotexnika və kibertəhlükəsizlik arasında əlaqə varmı?</h3>
+
+<p>Bəli. Ağıllı robotlar, IoT cihazları və mikrokontrollerlər proqram təminatı və şəbəkə infrastrukturu ilə işlədiyi üçün onların təhlükəsizliyi də mühüm əhəmiyyət daşıyır.</p>
+
+<hr />
+
+<h2 id="-müəllif-haqqında--savaylov-emin">👨‍💻 Müəllif haqqında — Savaylov Emin</h2>
+
+<h3 id="-casper-ai-creator--developer">🤖 CASPER AI Creator &amp; Developer</h3>
+
+<p><strong>Savaylov Emin — CASPER AI layihəsinin müəllifi və developer-i, kibertəhlükəsizlik mütəxəssisi, Red Team, Blue Team və Purple Team istiqamətləri üzrə təlimçi.</strong></p>
+
+<ul>
+  <li>🤖 CASPER AI Creator &amp; Developer</li>
+  <li>🛡️ Cybersecurity Specialist</li>
+  <li>🔴 Red Team &amp; Ethical Hacking</li>
+  <li>🔵 Blue Team &amp; Cyber Defense</li>
+  <li>🟣 Purple Team &amp; Security Integration</li>
+  <li>📊 SOC, SIEM &amp; SOAR</li>
+  <li>💻 Software Development</li>
+  <li>🌐 Web Development</li>
+  <li>🧠 Artificial Intelligence &amp; Cybersecurity</li>
+  <li>📡 Wireless &amp; RFID Security Research</li>
+  <li>📱 Mobile &amp; Telecom Security</li>
+  <li>🔬 Hardware &amp; Embedded Security</li>
+  <li>⚙️ Robotics &amp; IoT</li>
+  <li>🖥️ Linux &amp; Windows Security</li>
+  <li>🎓 Kibertəhlükəsizlik və proqramlaşdırma üzrə təlimçi</li>
+  <li>🏫 CyberShieldy Academy</li>
+  <li>🧪 AI Cyber Labs</li>
+  <li>🇦🇿 Azerbaijan — Baku</li>
+</ul>
+
+<p>🌐 <strong><a href="https://cybershieldy.com">CyberShieldy.com</a></strong></p>
+
+<p>Məqsədim kibertəhlükəsizlik, süni intellekt, proqramlaşdırma, web development, elektronika, hardware təhlükəsizliyi və robotexnikanı vahid praktiki ekosistemdə birləşdirməkdir.</p>
+
+<p>CASPER AI layihəsi bu istiqamətdə hazırladığım mühəndislik konseptlərinin və praktiki təhlükəsizlik laboratoriyalarının inkişafına əsaslanır.</p>
+
+<p>Azərbaycanda kibertəhlükəsizlik təhsilinin inkişafına töhfə vermək, tələbələrin yalnız hazır alətlərdən istifadə etməsini deyil, müstəqil sistemlər yaratmasını və real təhlükəsizlik problemlərini analiz etməsini təmin etmək əsas məqsədlərimdəndir.</p>
+
+<hr />
+
+<h2 id="-oxşar-məqalələr--cybershieldy">🔗 Oxşar məqalələr — CyberShieldy</h2>
+
+<ul>
+  <li>
+    <p><a href="https://cybershieldy.com/posts/casper-ai-pentest-cybersecurity-robot">CASPER AI — Pentest və Cybersecurity Robot</a></p>
+  </li>
+  <li>
+    <p><a href="https://cybershieldy.com/posts/casper-ai-sim-card-hacking-mobile-security-5g">SIM Card Hacking, LTE/5G Security və CASPER AI</a></p>
+  </li>
+  <li>
+    <p><a href="https://cybershieldy.com/posts/emg-ezele-sensoru-telefon-casper-ai-kibertehlukesizlik-robotexnika">EMG əzələ sensoru, ESP32 və CASPER AI</a></p>
+  </li>
+  <li>
+    <p><a href="https://cybershieldy.com/posts/casper-ai-wireless-hacking-tools-pentest">CASPER AI Wireless Security Lab</a></p>
+  </li>
+  <li>
+    <p><a href="https://cybershieldy.com/posts/casper-ai-wifi-security-rogue-ap-detection">CASPER AI — Rogue AP Detection</a></p>
+  </li>
+  <li>
+    <p><a href="https://cybershieldy.com/posts/red-team-vs-blue-team">Red Team və Blue Team fərqləri</a></p>
+  </li>
+  <li>
+    <p><a href="https://cybershieldy.com/posts/siem-nedir">SIEM nədir?</a></p>
+  </li>
+  <li>
+    <p><a href="https://cybershieldy.com/posts/wifi-hucumlari">Wi-Fi hücumları və təhlükəsizlik tövsiyələri</a></p>
+  </li>
+</ul>
+
+<hr />
+
+<h2 id="-texniki-resurslar">📚 Texniki resurslar</h2>
+
+<ul>
+  <li><a href="https://github.com/RfidResearchGroup/ChameleonUltra">Chameleon Ultra — Open Source Project</a></li>
+  <li><a href="https://github.com/RfidResearchGroup/proxmark3">Proxmark3 — RFID Research Group</a></li>
+  <li><a href="https://nfc-forum.org/">NFC Forum</a></li>
+  <li><a href="https://www.nxp.com/">NXP Semiconductors</a></li>
+  <li><a href="https://www.emvco.com/">EMVCo</a></li>
+  <li><a href="https://www.iso.org/">ISO — International Organization for Standardization</a></li>
+  <li><a href="https://csrc.nist.gov/">NIST Computer Security Resource Center</a></li>
+  <li><a href="https://www.cisa.gov/">CISA — Cybersecurity and Infrastructure Security Agency</a></li>
+  <li><a href="https://owasp.org/">OWASP Foundation</a></li>
+</ul>
+
+<hr />
+
+<h2 id="️-ethical-hacking-hüquqi-məsuliyyət-və-intellektual-mülkiyyət">⚖️ Ethical Hacking, hüquqi məsuliyyət və intellektual mülkiyyət</h2>
+
+<p>Bu məqalə kibertəhlükəsizlik maarifləndirilməsi, elmi-texniki araşdırma, proqramlaşdırma təhsili və icazəli laboratoriya tədqiqatları məqsədilə hazırlanıb.</p>
+
+<p>Başqa şəxslərə məxsus elektron giriş kartlarının icazəsiz kopyalanması, ödəniş kartlarının sui-istifadəsi, qorunan ərazilərə icazəsiz giriş və təhlükəsizlik sistemlərinə müdaxilə layihənin məqsədi deyil.</p>
+
+<p>Bütün nümayişlər nəzarət olunan laboratoriya mühitində test kartları və laboratoriya profilləri əsasında həyata keçirilir.</p>
+
+<p>CASPER AI layihəsinin müəllifə məxsus xüsusi proqram təminatı, daxili alqoritmləri, server infrastrukturu, təhlükəsizlik mexanizmləri, API inteqrasiyaları və konfiqurasiya məlumatları ictimaiyyətə təqdim edilmir.</p>
+
+<p>Məqalədə yalnız layihənin ümumi konsepti, təhlükəsizlik arxitekturası və maarifləndirici texniki məlumatlar paylaşılır.</p>
+
+<hr />
+
+<h2 id="-nəticə--from-rfid-card-to-intelligent-cyber-defense">🚀 Nəticə — From RFID Card to Intelligent Cyber Defense</h2>
+
+<p>Kiçik bir RFID kartının arxasında radiofrekans kommunikasiya, elektronika, mikroprosessorlar, identifikasiya, kriptoqrafiya, proqramlaşdırma və informasiya təhlükəsizliyi texnologiyaları dayanır.</p>
+
+<p>Chameleon Ultra və Proxmark3 kimi cihazlar bu texnologiyaların praktiki təhlükəsizlik tədqiqatlarında istifadə edilməsinə imkan verir.</p>
+
+<p>CASPER AI layihəsinin əsas fərqi müxtəlif hardware və software komponentlərini vahid təhlükəsizlik konseptində birləşdirməkdir.</p>
+
+<p>Fiziki təhlükəsizlik hadisələrinin rəqəmsal məlumatlara çevrilməsi, real vaxtda monitorinq, giriş-nəzarət qərarları, avtomatlaşdırma və səsli xəbərdarlıqlar ağıllı kibermüdafiə sistemlərinin inkişafında mühüm istiqamətlərdir.</p>
+
+<p><strong>Hardware + Software + Network + Robotics + Artificial Intelligence + Cybersecurity</strong></p>
+
+<p><strong>CASPER AI — Beyond Traditional Cybersecurity.</strong></p>
+
+<p><strong>Research. Develop. Analyze. Detect. Defend.</strong></p>
+
+<p>🤖 <strong>Created &amp; Developed by Savaylov Emin</strong></p>
+
+<table>
+  <tbody>
+    <tr>
+      <td>🔴 Red Team</td>
+      <td>🔵 Blue Team</td>
+      <td>🟣 Purple Team</td>
+    </tr>
+  </tbody>
+</table>
+
+<table>
+  <tbody>
+    <tr>
+      <td>💻 Coding</td>
+      <td>🌐 Web Development</td>
+      <td>⚙️ Robotics</td>
+    </tr>
+  </tbody>
+</table>
+
+<table>
+  <tbody>
+    <tr>
+      <td>🧠 Artificial Intelligence</td>
+      <td>🛡️ Cybersecurity</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>🇦🇿 <strong>CyberShieldy — Azerbaijan</strong></p>
+
+<p>🎬 <strong><a href="https://www.instagram.com/reel/Dgh-autRCjK/">CASPER AI RFID Security laboratoriya videosunu izlə</a></strong></p>
+
+<p>🌐 <strong><a href="https://cybershieldy.com">CyberShieldy — Azərbaycanda kibertəhlükəsizlik, hacker dərsləri, proqramlaşdırma, web development, süni intellekt və robotexnika</a></strong></p>
+
+<hr />
+
+<!-- ===== CYBERSHIELDY POPUP ===== -->
+<div id="cyber-popup">
+  <div class="popup-content">
+    <p class="popup-message">
+      🎓 <strong>PULSUZ Sınaq Dərs</strong><br />
+      CyberShieldy kiber kurslarına qoşul
+    </p>
+
+    <input type="text" id="popup-name" placeholder="Ad Soyad" />
+    <input type="email" id="popup-email" placeholder="Email" />
+    <input type="tel" id="popup-phone" placeholder="Mobil nömrə" />
+
+    <div class="popup-buttons">
+      <button id="popup-join">Qeydiyyat</button>
+      <button id="popup-close">Bağla</button>
+    </div>
+  </div>
+</div>
+
+<style>
+#cyber-popup {
+  display: none;
+  position: fixed;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 99999;
+}
+
+.popup-content {
+  background: rgba(11,18,32,0.97);
+  color: #fff;
+  padding: 18px 22px;
+  border-radius: 14px;
+  text-align: center;
+  width: 340px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.6);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.popup-message {
+  font-size: 15px;
+  line-height: 1.4;
+}
+
+.popup-content input {
+  width: 100%;
+  padding: 9px 10px;
+  border-radius: 6px;
+  border: none;
+  outline: none;
+  font-size: 14px;
+}
+
+.popup-buttons {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+}
+
+.popup-buttons button {
+  padding: 8px 14px;
+  border-radius: 6px;
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+#popup-join {
+  background: #4caf50;
+  color: #fff;
+}
+
+#popup-close {
+  background: #f44336;
+  color: #fff;
+}
+</style>
+
+<script>
+(function () {
+  const POPUP_KEY = "cyberPopupLastSeen";
+  const SHOW_AFTER_DAYS = 7;
+  const SHOW_DELAY = 5000;
+
+  const popup = document.getElementById("cyber-popup");
+  if (!popup) return;
+
+  const lastSeen = localStorage.getItem(POPUP_KEY);
+  const now = Date.now();
+
+  if (lastSeen) {
+    const diffDays = (now - Number(lastSeen)) / (1000 * 60 * 60 * 24);
+    if (diffDays < SHOW_AFTER_DAYS) return;
+  }
+
+  setTimeout(function () {
+    popup.style.display = "block";
+  }, SHOW_DELAY);
+
+  document.getElementById("popup-close").onclick = function () {
+    popup.style.display = "none";
+    localStorage.setItem(POPUP_KEY, Date.now());
+  };
+
+  document.getElementById("popup-join").onclick = function () {
+    const name = document.getElementById("popup-name").value.trim();
+    const email = document.getElementById("popup-email").value.trim();
+    const phone = document.getElementById("popup-phone").value.trim();
+
+    if (!name || !email || !phone) {
+      alert("Zəhmət olmasa bütün xanaları doldurun");
+      return;
+    }
+
+    const number = "994555182523";
+    const msg =
+      "PULSUZ Sınaq Dərs Qeydiyyatı:%0A" +
+      "Ad Soyad: " + name + "%0A" +
+      "Email: " + email + "%0A" +
+      "Telefon: " + phone;
+
+    window.open("https://wa.me/" + number + "?text=" + msg, "_blank");
+
+    popup.style.display = "none";
+    localStorage.setItem(POPUP_KEY, Date.now());
+  };
+})();
+</script>
+
+<!-- ===== END CYBERSHIELDY POPUP ===== -->]]></content><author><name>Savaylov Emin</name></author><category term="kibertəhlükəsizlik" /><category term="ethical hacking" /><category term="hardware hacking" /><category term="RFID security" /><category term="süni intellekt" /><category term="robotexnika" /><category term="proqramlaşdırma" /><category term="kibertəhlükəsizlik" /><category term="kiber təhlükəsizlik" /><category term="kiber tehlukesizlik" /><category term="kibertəhlükəsizlik Azərbaycan" /><category term="kibertəhlükəsizlik Bakı" /><category term="Azərbaycanda kibertəhlükəsizlik" /><category term="kibertəhlükəsizlik kursu" /><category term="kibertəhlükəsizlik təlimləri" /><category term="kibertəhlükəsizlik dərsləri" /><category term="kiber dərs" /><category term="kiber dərsləri" /><category term="kiber ders" /><category term="kiber kurs" /><category term="hacker" /><category term="hackers" /><category term="hacking" /><category term="hacking dərsləri" /><category term="hacker dərsləri" /><category term="hacker kursu" /><category term="hacker Azərbaycan" /><category term="hacker Azerbaijan" /><category term="hacker Bakı" /><category term="ethical hacking" /><category term="ethical hacking Azerbaijan" /><category term="ethical hacking Azərbaycan" /><category term="cybersecurity" /><category term="cyber security" /><category term="cybersecurity Azerbaijan" /><category term="cybersecurity Baku" /><category term="cybersecurity training" /><category term="cybersecurity education" /><category term="penetration testing" /><category term="pentest" /><category term="pentest Azərbaycan" /><category term="Red Team" /><category term="Blue Team" /><category term="Purple Team" /><category term="SOC" /><category term="SIEM" /><category term="SOAR" /><category term="Cyber Defense" /><category term="Cyber Attack" /><category term="Cyber Security Lab" /><category term="RFID" /><category term="RFID Security" /><category term="RFID Hacking" /><category term="RFID Card Cloning" /><category term="RFID Card Emulation" /><category term="RFID Reader" /><category term="NFC" /><category term="NFC Security" /><category term="NFC Hacking" /><category term="kart kopyalanması" /><category term="kart təhlükəsizliyi" /><category term="giriş kartı" /><category term="elektron giriş sistemləri" /><category term="Access Control" /><category term="Access Control Security" /><category term="Physical Security" /><category term="Chameleon Ultra" /><category term="Proxmark3" /><category term="MIFARE Classic" /><category term="MIFARE Ultralight" /><category term="MIFARE DESFire" /><category term="Smart Card Security" /><category term="Hardware Hacking" /><category term="Hardware Security" /><category term="Embedded Security" /><category term="Wireless Security" /><category term="Bluetooth Security" /><category term="BLE" /><category term="IoT" /><category term="IoT Security" /><category term="Linux" /><category term="Kali Linux" /><category term="Windows Security" /><category term="Python" /><category term="Python Azərbaycan" /><category term="Python dərsləri" /><category term="proqramlaşdırma" /><category term="proqramlaşdırma Azərbaycan" /><category term="proqramlaşdırma dərsləri" /><category term="proqramlaşdırma kursu" /><category term="coding" /><category term="coding Azərbaycan" /><category term="coding dərsləri" /><category term="developer" /><category term="developer Azerbaijan" /><category term="developer Azərbaycan" /><category term="software developer" /><category term="software engineering" /><category term="web developer" /><category term="web development" /><category term="web development Azərbaycan" /><category term="web development Bakı" /><category term="web proqramlaşdırma" /><category term="web proqramlaşdırma dərsləri" /><category term="frontend developer" /><category term="backend developer" /><category term="full stack developer" /><category term="web security" /><category term="API Security" /><category term="JavaScript" /><category term="HTML" /><category term="CSS" /><category term="SQL" /><category term="robotexnika" /><category term="robotexnika Azərbaycan" /><category term="robotexnika Bakı" /><category term="robotexnika dərsləri" /><category term="robotexnika kursu" /><category term="robotics" /><category term="robotics Azerbaijan" /><category term="ESP32" /><category term="Arduino" /><category term="elektronika" /><category term="mikrokontroller" /><category term="Artificial Intelligence" /><category term="AI" /><category term="süni intellekt" /><category term="süni intellekt Azərbaycan" /><category term="AI Azerbaijan" /><category term="AI Developer" /><category term="AI Cybersecurity" /><category term="AI Cyber Labs" /><category term="AI Robot" /><category term="Cybersecurity Robot" /><category term="CASPER AI" /><category term="CASPER AI RFID" /><category term="CASPER AI Security Lab" /><category term="CASPER AI Developer" /><category term="CyberShieldy" /><category term="CyberShieldy Academy" /><category term="Savaylov Emin" /><category term="Emin Savaylov" /><category term="Azerbaijan" /><category term="Azərbaycan" /><category term="Baku" /><category term="Bakı" /><summary type="html"><![CDATA[CASPER AI layihəsinin müəllifi Savaylov Eminin Chameleon Ultra və Proxmark3 ilə RFID kart təhlükəsizliyi, kart kopyalanması riskləri, giriş-nəzarət sistemləri, ethical hacking, Red Team, Blue Team, proqramlaşdırma, web development, süni intellekt və robotexnika laboratoriyası. Azərbaycanda praktiki kibertəhlükəsizlik dərsləri.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://cybershieldy.com/assets/images/rfid-security.webp" /><media:content medium="image" url="https://cybershieldy.com/assets/images/rfid-security.webp" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">📱 SIM Card Hacking, LTE/5G Security və CASPER AI | Kibertəhlükəsizlik və Ethical Hacking | Savaylov Emin</title><link href="https://cybershieldy.com/posts/casper-ai-sim-card-hacking-mobile-security-5g" rel="alternate" type="text/html" title="📱 SIM Card Hacking, LTE/5G Security və CASPER AI | Kibertəhlükəsizlik və Ethical Hacking | Savaylov Emin" /><published>2026-11-26T08:40:00+04:00</published><updated>2026-11-26T18:59:10+04:00</updated><id>https://cybershieldy.com/posts/sim-kart-hacking-casper-ai-mobile-security-5g-kibertehlukesizlik</id><content type="html" xml:base="https://cybershieldy.com/posts/casper-ai-sim-card-hacking-mobile-security-5g"><![CDATA[<h1 id="-sim-card-hacking-lte5g-security-və-casper-ai-mobil-dünyanın-görünməyən-təhlükəsizlik-arxitekturası">📱 SIM Card Hacking, LTE/5G Security və CASPER AI: Mobil dünyanın görünməyən təhlükəsizlik arxitekturası</h1>
 
 <h3 id="-artificial-intelligence---telecom-security---hardware-hacking---red-blue--purple-team">🤖 Artificial Intelligence × 📡 Telecom Security × 💻 Hardware Hacking × 🔴🔵🟣 Red, Blue &amp; Purple Team</h3>
 
@@ -11777,432 +13476,4 @@ CYBERSHIELDY CASPER
 })();
 </script>
 
-<!-- ===== END CYBERSHIELDY POPUP ===== -->]]></content><author><name></name></author><category term="kibertəhlükəsizlik" /><category term="süni intellekt" /><category term="robototexnika" /><category term="red team" /><category term="blue team" /><category term="penetration testing" /><category term="security automation" /><category term="casper ai" /><category term="casper robot" /><category term="artificial intelligence" /><category term="ai cybersecurity" /><category term="ai pentesting" /><category term="cybersecurity robot" /><category term="cyber robot" /><category term="ethical hacking" /><category term="hacker" /><category term="hacking" /><category term="penetration testing" /><category term="pentest" /><category term="red team" /><category term="blue team" /><category term="purple team" /><category term="soc" /><category term="siem" /><category term="security automation" /><category term="network security" /><category term="mobile security" /><category term="android security" /><category term="linux security" /><category term="nmap" /><category term="sqlmap" /><category term="proxy security" /><category term="iot security" /><category term="esp32-s3" /><category term="voice control" /><category term="robot security" /><category term="cyber lab" /><category term="cybersecurity" /><category term="cyber security" /><category term="kibertəhlükəsizlik" /><category term="kiber təhlükəsizlik" /><category term="cyber education" /><category term="cybersecurity training" /><category term="kiber dərsləri" /><category term="hacker dərsləri" /><category term="hacking dərsləri" /><category term="ai dərsləri" /><category term="süni intellekt dərsləri" /><category term="cybershieldy" /><category term="savaylov emin" /><summary type="html"><![CDATA[Savaylov Emin tərəfindən inkişaf etdirilən CyberShieldy Casper layihəsinin gələcək vizyonu: telefon, kompüter, səsli idarəetmə, Nmap, SQLmap, proxy, Red Team, Blue Team, AI, IoT və robototexnikanı birləşdirən fiziki AI pentest robot platforması.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://cybershieldy.com/assets/images/casper_soc.webp" /><media:content medium="image" url="https://cybershieldy.com/assets/images/casper_soc.webp" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">🤖🛡️ CyberShieldy Casper: Səsli Mobil İdarəetmə və USB Təhlükəsizlik Laboratoriyası</title><link href="https://cybershieldy.com/posts/casper-ai-mobile-usb-security-lab" rel="alternate" type="text/html" title="🤖🛡️ CyberShieldy Casper: Səsli Mobil İdarəetmə və USB Təhlükəsizlik Laboratoriyası" /><published>2026-09-03T08:00:00+04:00</published><updated>2026-09-03T15:53:42+04:00</updated><id>https://cybershieldy.com/posts/casper-ai-android-sesli-idareetme-digispark-usb-tehlukesizlik-sistemi</id><content type="html" xml:base="https://cybershieldy.com/posts/casper-ai-mobile-usb-security-lab"><![CDATA[<h1 id="️-cybershieldy-casper-səsli-mobil-i̇darəetmə-və-usb-təhlükəsizlik-laboratoriyası">🤖🛡️ CyberShieldy Casper: Səsli Mobil İdarəetmə və USB Təhlükəsizlik Laboratoriyası</h1>
-
-<p>Bir tərəfdə fiziki PIN paneli, süni intellekt və səsli komandalarla idarə olunan Android cihazı var.</p>
-
-<p>Digər tərəfdə isə telefona qoşulan USB cihazını aşkarlayan, onu yoxlama prosesinə daxil edən və nəticəni Casper-in vizual-səsli interfeysində göstərən təhlükəsizlik modulu yerləşir.</p>
-
-<p>Bu iki ssenari ayrı görünə bilər. Əslində isə hər ikisi eyni ideyanın hissəsidir: <strong>rəqəmsal təhlükəsizlik hadisələrini fiziki dünya, mobil cihaz və süni intellekt arasında idarə olunan bir avtomatlaşdırma zəncirinə çevirmək.</strong></p>
-
-<p>CyberShieldy Casper hazır telefon funksiyalarını sadəcə səslə işə salan köməkçi deyil. O, autentifikasiya, əmrin tanınması, server tərəfli yoxlama, mobil avtomatlaşdırma, vizual geribildirim və insan təsdiqini vahid laboratoriya platformasında birləşdirən eksperimental AI kibertəhlükəsizlik assistentidir.</p>
-
-<blockquote>
-  <p><strong>Casper-in əsas prinsipi:</strong> əmri eşitmək kifayət deyil; əməliyyat yoxlanmalı, icazəli mühitdə icra edilməli, nəticə göstərilməli və audit edilə bilməlidir.</p>
-</blockquote>
-
-<hr />
-
-<h1 id="-demo-1--səsli-əmrlə-android-telefonun-i̇darə-edilməsi">🎥 Demo 1 — Səsli Əmrlə Android Telefonun İdarə Edilməsi</h1>
-
-<p>Aşağıdakı videoda ESP32-S3 əsaslı giriş paneli, Casper AI və Android avtomatlaşdırmasının birlikdə işləməsi nümayiş olunur:</p>
-
-<iframe src="https://www.instagram.com/reel/DcygQeOtZFD/embed" width="100%" height="700" style="border:none;overflow:hidden;border-radius:12px;" allowfullscreen=""></iframe>
-
-<p>📱 <strong>Instagram Reel:</strong> <a href="https://www.instagram.com/reel/DcygQeOtZFD/?igsi=bmppdGUzN3FvbDlo">Casper AI səsli Android idarəetmə demosuna bax</a></p>
-
-<p>Bu demoda sistem yalnız bir düyməni aktivləşdirmir. Arxa planda mərhələli təhlükəsizlik axını işləyir:</p>
-
-<ol>
-  <li>İstifadəçi fiziki panel üzərindən giriş məlumatını daxil edir.</li>
-  <li>ESP32-S3 sorğunu təhlükəsiz yoxlama qatına ötürür.</li>
-  <li>Daxil edilən məlumat təsdiqlənərsə mobil idarəetmə sessiyası aktivləşir.</li>
-  <li>Casper nəticəni səsli şəkildə bildirir və növbəti əmri gözləyir.</li>
-  <li>İstifadəçi Bluetooth, GPS, səs, ekran işığı və ya SMS əməliyyatını seçir.</li>
-  <li>Komanda normallaşdırılır, icazəli əməliyyata çevrilir və test telefonunda icra olunur.</li>
-  <li>Nəticə yenidən Casper-ə qaytarılır və istifadəçiyə səsləndirilir.</li>
-</ol>
-
-<p>Beləliklə, sadə görünən bir səsli komandanın arxasında <strong>fiziki autentifikasiya, şəbəkə rabitəsi, AI səs tanıma, mobil idarəetmə və nəticə təsdiqi</strong> birlikdə çalışır.</p>
-
-<hr />
-
-<h1 id="-pin-autentifikasiyası-nə-üçündür">🔐 PIN Autentifikasiyası Nə Üçündür?</h1>
-
-<p>Səsli idarəetmə rahatdır, lakin təkbaşına etibarlı təhlükəsizlik sərhədi sayılmamalıdır. Buna görə Casper-in mobil idarəetmə ssenarisində əmrlərdən əvvəl fiziki autentifikasiya mərhələsi qurulub.</p>
-
-<p>PIN panelinin məqsədi:</p>
-
-<ul>
-  <li>idarəetmə sessiyasını hər kəs üçün açıq saxlamamaq;</li>
-  <li>düzgün və yanlış giriş cəhdlərini ayırmaq;</li>
-  <li>icazəsiz cəhddə əməliyyatı dayandırmaq;</li>
-  <li>təsdiqlənmiş istifadəçiyə məhdud funksiyalar təqdim etmək;</li>
-  <li>gələcəkdə RFID və barmaq izi ilə çoxfaktorlu yoxlamaya keçməkdir.</li>
-</ul>
-
-<p>İctimai təqdimatda real kodlar, cihaz ünvanları və daxili əlaqə parametrləri göstərilmir. Məqsəd işləyən təhlükəsizlik konseptini nümayiş etdirməkdir, infrastrukturu açmaq deyil.</p>
-
-<hr />
-
-<h1 id="️-casper-hansı-mobil-əməliyyatları-i̇darə-edir">🗣️ Casper Hansı Mobil Əməliyyatları İdarə Edir?</h1>
-
-<p>Demo mühitində Casper əvvəlcədən icazə verilmiş əmrləri qəbul edir:</p>
-
-<ul>
-  <li>📶 Bluetooth rejiminin dəyişdirilməsi;</li>
-  <li>📍 məkan xidmətinin idarə edilməsi;</li>
-  <li>🔊 media səsinin artırılması və azaldılması;</li>
-  <li>💡 ekran parlaqlığının dəyişdirilməsi;</li>
-  <li>🧭 sürətli idarəetmə panelinin açılması və bağlanması;</li>
-  <li>💬 SMS qaralamasının hazırlanması;</li>
-  <li>✅ istifadəçi təsdiqindən sonra mesajın göndərilməsi.</li>
-</ul>
-
-<p>Burada vacib məqam budur: Casper sərbəst və nəzarətsiz şəkildə bütün telefonu idarə etmir. Səsli ifadələr əvvəlcədən müəyyənləşdirilmiş <strong>icazəli komandalar siyahısı</strong> ilə uyğunlaşdırılır. Tanınmayan və ya riskli sorğular avtomatik əməliyyata çevrilmir.</p>
-
-<p>Bu yanaşma təhlükəsizlik avtomatlaşdırmasında istifadə olunan <em>allowlist</em> prinsipinə bənzəyir: sistem yalnız açıq şəkildə təsdiqlənmiş funksiyaları icra edir.</p>
-
-<hr />
-
-<h1 id="-sms-əməliyyatında-i̇nsan-təsdiqi">💬 SMS Əməliyyatında İnsan Təsdiqi</h1>
-
-<p>Mesaj göndərilməsi digər mobil əməliyyatlardan daha həssasdır. Buna görə layihədə SMS prosesi iki mərhələyə bölünüb:</p>
-
-<ol>
-  <li>Casper əvvəlcə alıcını və test mətnini ehtiva edən qaralama hazırlayır.</li>
-  <li>Mesaj yalnız ayrıca səsli təsdiqdən sonra göndərilir.</li>
-</ol>
-
-<p>Göndərmə anında sistem düzgün tətbiqin, nəzərdə tutulan alıcının, mətn sahəsinin və göndərmə düyməsinin mövcudluğunu yoxlayır. Uyğunsuzluq aşkarlanarsa əməliyyat dayandırılır.</p>
-
-<p>Bu, Casper layihəsinin əsas dizayn fəlsəfəsini göstərir: <strong>AI təklif edə və hazırlaya bilər, lakin həssas əməliyyat insan təsdiqi ilə tamamlanmalıdır.</strong></p>
-
-<hr />
-
-<h1 id="-demo-2--digispark-ilə-usb-təhlükəsizlik-skanı">🎥 Demo 2 — Digispark ilə USB Təhlükəsizlik Skanı</h1>
-
-<p>İkinci videoda Digispark/ATtiny85 əsaslı USB cihazının Casper tərəfindən aşkarlanması və təhlükəsizlik skanı ssenarisi göstərilir:</p>
-
-<iframe src="https://www.instagram.com/reel/Dcqx6lKNC2j/embed" width="100%" height="700" style="border:none;overflow:hidden;border-radius:12px;" allowfullscreen=""></iframe>
-
-<p>📱 <strong>Instagram Reel:</strong> <a href="https://www.instagram.com/reel/Dcqx6lKNC2j/?igsi=MTk4ZTZ0cjg1ZnRoaA==">Casper Digispark USB təhlükəsizlik demosuna bax</a></p>
-
-<p>USB cihazı telefona qoşulduqda Casper hadisəni aşkarlayır, vizual rejimini dəyişir və istifadəçiyə yeni qurğunun yoxlanmalı olduğunu bildirir. Sonra istifadəçi təsdiqi ilə laboratoriya skanı başlanır və nəticə ekranda təqdim edilir.</p>
-
-<p>Bu demo real zərərli kod yaymaq üçün deyil. Məqsəd mobil sistemdə yeni USB qurğusunun qoşulmasını <strong>təhlükəsizlik hadisəsi</strong> kimi izləmək və nəzarətli analiz axını yaratmaqdır.</p>
-
-<hr />
-
-<h1 id="-usb-cihazı-niyə-təhlükəsizlik-hadisəsidir">💾 USB Cihazı Niyə Təhlükəsizlik Hadisəsidir?</h1>
-
-<p>USB interfeysi yalnız yaddaş daşıyıcısı demək deyil. Qoşulan cihaz sistem tərəfindən fərqli siniflərdə tanına bilər və müxtəlif davranış göstərə bilər. Təhlükəsizlik baxımından əsas risklər bunlardır:</p>
-
-<ul>
-  <li>cihazın kimliyinin və məqsədinin məlum olmaması;</li>
-  <li>klaviatura və ya başqa periferik qurğu kimi təqdim olunması;</li>
-  <li>icazəsiz məlumat ötürülməsi ehtimalı;</li>
-  <li>istifadəçinin cihazı avtomatik etibarlı hesab etməsi;</li>
-  <li>qoşulma hadisəsinin qeydə alınmaması;</li>
-  <li>təhlükəli əməliyyatın təsdiqsiz başlaması.</li>
-</ul>
-
-<p>Casper USB modulunun rolu cihazın bütün məzmununu kor-koranə açmaq deyil. İlk mərhələdə o, qoşulma hadisəsini görür, cihaz barədə məhdud texniki identifikasiya aparır, risk statusu yaradır və istifadəçidən qərar istəyir.</p>
-
-<p>Bu yanaşma gələcəkdə USB Device Control, mobil EDR və SOC xəbərdarlıq sistemləri ilə genişləndirilə bilər.</p>
-
-<hr />
-
-<h1 id="-robot-gözləri-təhlükəsizlik-statusunu-necə-göstərir">👀 Robot Gözləri Təhlükəsizlik Statusunu Necə Göstərir?</h1>
-
-<p>Casper-in robot gözləri yalnız vizual effekt deyil. Onlar sistemin cari vəziyyətini istifadəçiyə dərhal göstərən interfeys rolunu oynayır:</p>
-
-<ul>
-  <li>🔵 <strong>Listening:</strong> Casper səsli komandanı dinləyir;</li>
-  <li>🟡 <strong>Thinking:</strong> məlumat yoxlanılır və qərar hazırlanır;</li>
-  <li>🟢 <strong>Ready:</strong> sistem yeni əməliyyata hazırdır;</li>
-  <li>🔴 <strong>Alert:</strong> naməlum USB və ya təhlükəsizlik hadisəsi aşkarlanıb;</li>
-  <li>😊 <strong>Success:</strong> əməliyyat uğurla tamamlanıb;</li>
-  <li>😴 <strong>Standby:</strong> aktiv tapşırıq yoxdur.</li>
-</ul>
-
-<p>Məsələn, yeni USB cihazı aşkarlananda gözlərin xəbərdarlıq rejiminə keçməsi istifadəçiyə ekrandakı mətni oxumadan belə risk olduğunu bildirir. SMS göndərildikdə isə əməliyyatın nəticəsi qısa vizual bildirişlə göstərilir.</p>
-
-<hr />
-
-<h1 id="-i̇ki-demonun-ortaq-arxitekturası">🧠 İki Demonun Ortaq Arxitekturası</h1>
-
-<p>Səsli mobil idarəetmə və USB təhlükəsizlik skanı fərqli giriş nöqtələrindən başlasa da, eyni təhlükəsizlik modelindən istifadə edir:</p>
-
-<ol>
-  <li><strong>Hadisə:</strong> PIN daxil edilir, səsli əmr verilir və ya USB qoşulur.</li>
-  <li><strong>Aşkarlama:</strong> ESP32-S3 və ya Android tətbiqi hadisəni tanıyır.</li>
-  <li><strong>Normallaşdırma:</strong> məlumat sistemin anlaya biləcəyi komandaya çevrilir.</li>
-  <li><strong>Yoxlama:</strong> icazə, vəziyyət və gözlənilən kontekst təsdiqlənir.</li>
-  <li><strong>İcra:</strong> yalnız icazəli funksiya test cihazında başladılır.</li>
-  <li><strong>Geribildirim:</strong> Casper nəticəni səs, animasiya və statusla təqdim edir.</li>
-  <li><strong>Audit:</strong> əməliyyat laboratoriya jurnalında qeydə alına bilər.</li>
-</ol>
-
-<p>Bu model gələcəkdə yalnız telefon üçün deyil, SIEM alertləri, server nəzarəti, RFID giriş sistemi, barmaq izi autentifikasiyası və robot hərəkətlərinin idarə olunması üçün də istifadə edilə bilər.</p>
-
-<hr />
-
-<h1 id="️-red-team-blue-team-və-purple-team-baxışı">⚔️ Red Team, Blue Team və Purple Team Baxışı</h1>
-
-<h2 id="-red-team">🔴 Red Team</h2>
-
-<p>Red Team baxımından layihə fiziki giriş nöqtələrinin, mobil avtomatlaşdırmanın və USB cihaz davranışının necə təhlükəsizlik səthinə çevrildiyini öyrənməyə imkan verir. Təcrübələr yalnız sahibinə məxsus və ya açıq şəkildə icazə verilmiş cihazlarda aparılır.</p>
-
-<h2 id="-blue-team">🔵 Blue Team</h2>
-
-<p>Blue Team üçün əsas dəyər aşkarlama və cavab mexanizmidir:</p>
-
-<ul>
-  <li>naməlum cihazın qoşulmasını qeydə almaq;</li>
-  <li>səhv autentifikasiya cəhdini bloklamaq;</li>
-  <li>əməliyyat nəticəsini istifadəçiyə bildirmək;</li>
-  <li>riskli addımdan əvvəl təsdiq tələb etmək;</li>
-  <li>gələcəkdə hadisəni SIEM sisteminə ötürmək.</li>
-</ul>
-
-<h2 id="-purple-team">🟣 Purple Team</h2>
-
-<p>Purple Team yanaşmasında hər iki tərəf bir ssenaridə birləşir: əvvəl riskli davranış nəzarətli şəkildə simulyasiya olunur, sonra aşkarlama, bloklama və hesabat mexanizmi yoxlanılır.</p>
-
-<hr />
-
-<h1 id="-təhlükəsiz-dizayn-prinsipləri">🔐 Təhlükəsiz Dizayn Prinsipləri</h1>
-
-<p>Casper kimi AI və fiziki idarəetməni birləşdirən sistemlərdə aşağıdakı qaydalar vacibdir:</p>
-
-<ul>
-  <li>yalnız icazəli laboratoriya və şəxsi cihazlardan istifadə;</li>
-  <li>kritik əməliyyatlardan əvvəl insan təsdiqi;</li>
-  <li>minimum səlahiyyət prinsipi;</li>
-  <li>komandalar üçün allowlist yanaşması;</li>
-  <li>giriş kodları, tokenlər və şəbəkə ünvanlarının gizli saxlanması;</li>
-  <li>hadisələrin audit jurnalına yazılması;</li>
-  <li>yanlış kontekstdə əməliyyatın dayandırılması;</li>
-  <li>mikrocontroller və mobil tətbiq arasında etibarlı rabitə;</li>
-  <li>nasazlıq zamanı təhlükəsiz dayanma rejimi;</li>
-  <li>demo məlumatlarının real şəxsi məlumatlardan ayrılması.</li>
-</ul>
-
-<p>İctimai məqalədə sistemin daxili ünvanları, tam əmrləri, autentifikasiya məlumatları və müdafiə mexanizmlərinin keçilməsinə kömək edə biləcək detalları paylaşılmır.</p>
-
-<hr />
-
-<h1 id="-tədris-və-laboratoriya-dəyəri">🎓 Tədris və Laboratoriya Dəyəri</h1>
-
-<p>Bu layihə tələbəyə bir sistem daxilində bir neçə istiqamətin əlaqəsini göstərir:</p>
-
-<ul>
-  <li>ESP32-S3 və mikrokontroller proqramlaşdırması;</li>
-  <li>toxunma paneli və fiziki autentifikasiya;</li>
-  <li>Android tətbiq arxitekturası;</li>
-  <li>AI əsaslı səs tanıma;</li>
-  <li>server və API məntiqi;</li>
-  <li>mobil təhlükəsizlik avtomatlaşdırması;</li>
-  <li>USB cihaz aşkarlaması;</li>
-  <li>təhlükəsiz əməliyyat təsdiqi;</li>
-  <li>Red Team və Blue Team ssenariləri;</li>
-  <li>vizual və səsli geribildirim;</li>
-  <li>audit və gələcək SIEM inteqrasiyası.</li>
-</ul>
-
-<p>Tələbə yalnız hazır aləti işlətmir. O, hadisənin fiziki cihazdan başlayaraq tətbiqə, serverə, təhlükəsizlik qərarına və istifadəçi bildirişinə qədər necə hərəkət etdiyini görür.</p>
-
-<hr />
-
-<h1 id="-gələcək-i̇nkişaf-i̇stiqamətləri">🚀 Gələcək İnkişaf İstiqamətləri</h1>
-
-<p>Casper-in bu iki modulu gələcəkdə aşağıdakı imkanlarla genişləndirilə bilər:</p>
-
-<ul>
-  <li>RFID və barmaq izi ilə çoxfaktorlu autentifikasiya;</li>
-  <li>naməlum USB cihazları üçün risk balı;</li>
-  <li>SIEM və SOAR sistemlərinə hadisə ötürülməsi;</li>
-  <li>Telegram və PDF təhlükəsizlik hesabatları;</li>
-  <li>lokal AI ilə internetdən asılı olmayan səsli idarəetmə;</li>
-  <li>istifadəçinin səs profilinin tanınması;</li>
-  <li>USB cihaz siyasətlərinin mərkəzləşdirilmiş idarəsi;</li>
-  <li>mobil cihaz vəziyyətinin real vaxt monitorinqi;</li>
-  <li>təhlükəsiz incident-response playbook-ları;</li>
-  <li>robot platforması üzərində fiziki patrul və müşahidə.</li>
-</ul>
-
-<p>Əsas məqsəd bütün idarəetməni AI-yə vermək deyil. Məqsəd insan nəzarətində işləyən, səbəbini izah edən və həssas addımlarda təsdiq istəyən ağıllı təhlükəsizlik assistenti yaratmaqdır.</p>
-
-<hr />
-
-<h1 id="-nəticə">🌍 Nəticə</h1>
-
-<p>CyberShieldy Casper layihəsinin səsli mobil idarəetmə və Digispark USB skan modulları AI, IoT və kibertəhlükəsizliyin praktik şəkildə necə birləşdirilə biləcəyini göstərir.</p>
-
-<p>Bu sistemdə:</p>
-
-<ul>
-  <li>ESP32-S3 fiziki autentifikasiya qatını yaradır;</li>
-  <li>Casper istifadəçinin səsli əmrini anlayır;</li>
-  <li>server əmri yoxlayır və idarəetmə axınını koordinasiya edir;</li>
-  <li>Android cihaz yalnız icazəli funksiyanı icra edir;</li>
-  <li>SMS kimi həssas əməliyyat insan təsdiqi gözləyir;</li>
-  <li>Digispark qoşulması təhlükəsizlik hadisəsi kimi aşkarlanır;</li>
-  <li>robot gözləri və səs sistemi nəticəni canlı şəkildə təqdim edir.</li>
-</ul>
-
-<blockquote>
-  <p><strong>Casper sadəcə telefondakı funksiyanı işə salmır. O, fiziki girişdən təhlükəsizlik qərarına və nəticənin təqdim edilməsinə qədər bütöv bir laboratoriya prosesini idarə edir.</strong></p>
-</blockquote>
-
-<p>🤖 <strong>Bu, CyberShieldy Casper-dir — AI, mobil təhlükəsizlik, IoT və insan nəzarətinin birləşdiyi interaktiv kiber laboratoriya.</strong></p>
-
-<hr />
-
-<h1 id="-oxşar-mövzular">🔗 Oxşar Mövzular</h1>
-
-<ul>
-  <li>📊🛡️ <a href="https://cybershieldy.com/posts/siem-nedir">SIEM nədir və necə işləyir?</a></li>
-  <li>🔴🔵 <a href="https://cybershieldy.com/posts/red-team-vs-blue-team">Red Team və Blue Team arasındakı fərqlər</a></li>
-  <li>🤖🛡️ <a href="https://cybershieldy.com/posts/ai-siem-integration">SIEM və Süni İntellekt inteqrasiyası</a></li>
-  <li>🤖📡 <a href="https://cybershieldy.com/posts/robotexnika-kiber-gelecek">IoT Security və ağıllı sistemlər</a></li>
-  <li>⚡🛡️ <a href="https://cybershieldy.com/posts/ideaspark-esp32-siem-ssh-brute-force">ESP32 ilə SIEM inteqrasiyası</a></li>
-  <li>🤖⚡ <a href="https://cybershieldy.com/posts/ai-cybersecurity-assistant">CyberShieldy Casper: AI kibertəhlükəsizlik köməkçisi</a></li>
-</ul>
-
-<h2 id="-cybershieldy-academy">📢 CyberShieldy Academy</h2>
-
-<p><strong>Savaylov Emin</strong></p>
-
-<p><strong>🛡️ Kibertəhlükəsizlik mütəxəssisi • 🔴 Red Team • 🔵 Blue Team üzrə təlimçi</strong></p>
-
-<p>🌐 <a href="https://cybershieldy.com">CyberShieldy.com</a></p>
-
-<blockquote>
-  <p><strong>“Gələcəyin SOC analitiki süni intellektlə yarışmayacaq — onunla birlikdə işləyəcək.”</strong></p>
-</blockquote>
-
-<!-- ===== CYBERSHIELDY POPUP ===== -->
-<div id="cyber-popup">
-  <div class="popup-content">
-    <p class="popup-message">
-      🎓 <strong>PULSUZ Sınaq Dərs</strong><br />
-      CyberShieldy kiber kurslarına qoşul
-    </p>
-
-    <input type="text" id="popup-name" placeholder="Ad Soyad" />
-    <input type="email" id="popup-email" placeholder="Email" />
-    <input type="tel" id="popup-phone" placeholder="Mobil nömrə" />
-
-    <div class="popup-buttons">
-      <button id="popup-join">Qeydiyyat</button>
-      <button id="popup-close">Bağla</button>
-    </div>
-  </div>
-</div>
-
-<style>
-#cyber-popup {
-  display: none;
-  position: fixed;
-  bottom: 20px;
-  left: 50%;
-  transform: translateX(-50%);
-  z-index: 99999;
-}
-
-.popup-content {
-  background: rgba(11,18,32,0.97);
-  color: #fff;
-  padding: 18px 22px;
-  border-radius: 14px;
-  text-align: center;
-  width: 340px;
-  box-shadow: 0 8px 25px rgba(0,0,0,0.6);
-  display: flex;
-  flex-direction: column;
-  gap: 10px;
-}
-
-.popup-message {
-  font-size: 15px;
-  line-height: 1.4;
-}
-
-.popup-content input {
-  width: 100%;
-  padding: 9px 10px;
-  border-radius: 6px;
-  border: none;
-  outline: none;
-  font-size: 14px;
-}
-
-.popup-buttons {
-  display: flex;
-  gap: 10px;
-  justify-content: center;
-}
-
-.popup-buttons button {
-  padding: 8px 14px;
-  border-radius: 6px;
-  border: none;
-  font-weight: bold;
-  cursor: pointer;
-}
-
-#popup-join {
-  background: #4caf50;
-  color: #fff;
-}
-
-#popup-close {
-  background: #f44336;
-  color: #fff;
-}
-</style>
-
-<script>
-(function () {
-  const POPUP_KEY = "cyberPopupLastSeen";
-  const SHOW_AFTER_DAYS = 7;
-  const SHOW_DELAY = 5000;
-
-  const popup = document.getElementById("cyber-popup");
-  if (!popup) return;
-
-  const lastSeen = localStorage.getItem(POPUP_KEY);
-  const now = Date.now();
-
-  if (lastSeen) {
-    const diffDays = (now - Number(lastSeen)) / (1000 * 60 * 60 * 24);
-    if (diffDays < SHOW_AFTER_DAYS) return;
-  }
-
-  setTimeout(function () {
-    popup.style.display = "block";
-  }, SHOW_DELAY);
-
-  document.getElementById("popup-close").onclick = function () {
-    popup.style.display = "none";
-    localStorage.setItem(POPUP_KEY, Date.now());
-  };
-
-  document.getElementById("popup-join").onclick = function () {
-    const name = document.getElementById("popup-name").value.trim();
-    const email = document.getElementById("popup-email").value.trim();
-    const phone = document.getElementById("popup-phone").value.trim();
-
-    if (!name || !email || !phone) {
-      alert("Zəhmət olmasa bütün xanaları doldurun");
-      return;
-    }
-
-    const number = "994555182523";
-    const msg =
-      "PULSUZ Sınaq Dərs Qeydiyyatı:%0A" +
-      "Ad Soyad: " + name + "%0A" +
-      "Email: " + email + "%0A" +
-      "Telefon: " + phone;
-
-    window.open("https://wa.me/" + number + "?text=" + msg, "_blank");
-
-    popup.style.display = "none";
-    localStorage.setItem(POPUP_KEY, Date.now());
-  };
-})();
-</script>
-
-<!-- ===== END CYBERSHIELDY POPUP ===== -->]]></content><author><name></name></author><category term="kibertəhlükəsizlik" /><category term="süni intellekt" /><category term="mobil təhlükəsizlik" /><category term="iot" /><category term="security automation" /><category term="casper ai" /><category term="artificial intelligence" /><category term="ai cybersecurity" /><category term="android security" /><category term="mobile security" /><category term="usb security" /><category term="digispark" /><category term="attiny85" /><category term="esp32-s3" /><category term="voice control" /><category term="security automation" /><category term="red team" /><category term="blue team" /><category term="purple team" /><category term="soc" /><category term="iot security" /><category term="cyber lab" /><category term="cybersecurity" /><category term="kibertəhlükəsizlik" /><category term="cyber education" /><category term="kiber dərsləri" /><category term="cybershieldy" /><category term="savaylov emin" /><summary type="html"><![CDATA[CyberShieldy Casper layihəsində səsli əmrlərlə Android idarəetməsi, PIN autentifikasiyası, SMS əməliyyatları və Digispark əsaslı USB təhlükəsizlik skanı vahid AI kibertəhlükəsizlik laboratoriyasında birləşdirilir.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://cybershieldy.com/assets/images/casper-aii.webp" /><media:content medium="image" url="https://cybershieldy.com/assets/images/casper-aii.webp" xmlns:media="http://search.yahoo.com/mrss/" /></entry></feed>
+<!-- ===== END CYBERSHIELDY POPUP ===== -->]]></content><author><name></name></author><category term="kibertəhlükəsizlik" /><category term="süni intellekt" /><category term="robototexnika" /><category term="red team" /><category term="blue team" /><category term="penetration testing" /><category term="security automation" /><category term="casper ai" /><category term="casper robot" /><category term="artificial intelligence" /><category term="ai cybersecurity" /><category term="ai pentesting" /><category term="cybersecurity robot" /><category term="cyber robot" /><category term="ethical hacking" /><category term="hacker" /><category term="hacking" /><category term="penetration testing" /><category term="pentest" /><category term="red team" /><category term="blue team" /><category term="purple team" /><category term="soc" /><category term="siem" /><category term="security automation" /><category term="network security" /><category term="mobile security" /><category term="android security" /><category term="linux security" /><category term="nmap" /><category term="sqlmap" /><category term="proxy security" /><category term="iot security" /><category term="esp32-s3" /><category term="voice control" /><category term="robot security" /><category term="cyber lab" /><category term="cybersecurity" /><category term="cyber security" /><category term="kibertəhlükəsizlik" /><category term="kiber təhlükəsizlik" /><category term="cyber education" /><category term="cybersecurity training" /><category term="kiber dərsləri" /><category term="hacker dərsləri" /><category term="hacking dərsləri" /><category term="ai dərsləri" /><category term="süni intellekt dərsləri" /><category term="cybershieldy" /><category term="savaylov emin" /><summary type="html"><![CDATA[Savaylov Emin tərəfindən inkişaf etdirilən CyberShieldy Casper layihəsinin gələcək vizyonu: telefon, kompüter, səsli idarəetmə, Nmap, SQLmap, proxy, Red Team, Blue Team, AI, IoT və robototexnikanı birləşdirən fiziki AI pentest robot platforması.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://cybershieldy.com/assets/images/casper_soc.webp" /><media:content medium="image" url="https://cybershieldy.com/assets/images/casper_soc.webp" xmlns:media="http://search.yahoo.com/mrss/" /></entry></feed>
