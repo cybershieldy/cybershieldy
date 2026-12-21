@@ -156,7 +156,7 @@ tags:
   - Bakı
   - Baku
 description: "RF siqnalları, 433 MHz pultların təhlükəsizliyi, ESP32-S3, CC1101 və CASPER AI ilə radiotezlik monitorinqi. Savaylov Eminin praktiki wireless security və kibertəhlükəsizlik laboratoriyası."
-image: /assets/images/rf-security.webp
+image: /assets/images/rf-siq.webp
 permalink: /posts/casper-ai-rf-signal-detection-433mhz-wireless-security
 canonical: https://cybershieldy.com/posts/casper-ai-rf-signal-detection-433mhz-wireless-security
 ---
