@@ -1,4 +1,485 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator><link href="https://cybershieldy.com/feed.xml" rel="self" type="application/atom+xml" /><link href="https://cybershieldy.com/" rel="alternate" type="text/html" /><updated>2026-12-22T13:47:19+04:00</updated><id>https://cybershieldy.com/feed.xml</id><title type="html">Cybershieldy Academy — Cybersecurity &amp;amp; Web Development Training</title><subtitle>Emin Savaylov-un rəsmi kiber təhlükəsizlik bloqu və təlimlər saytı. Red Team, Blue Team, OSCP hazırlığı, real-world pentest nümunələri və daha çoxu.</subtitle><entry><title type="html">📡 RF Signal Detection: 433 MHz, ESP32, CC1101 və CASPER AI | Radio Frequency Security və Kibertəhlükəsizlik Azərbaycan</title><link href="https://cybershieldy.com/posts/casper-ai-rf-signal-detection-433mhz-wireless-security" rel="alternate" type="text/html" title="📡 RF Signal Detection: 433 MHz, ESP32, CC1101 və CASPER AI | Radio Frequency Security və Kibertəhlükəsizlik Azərbaycan" /><published>2026-12-21T08:37:00+04:00</published><updated>2026-12-21T23:17:04+04:00</updated><id>https://cybershieldy.com/posts/rf-radio-tezlik-siqnal-askarlanmasi-433mhz-esp32-cc1101-casper-ai-kibertehlukesizlik</id><content type="html" xml:base="https://cybershieldy.com/posts/casper-ai-rf-signal-detection-433mhz-wireless-security"><![CDATA[<h1 id="-rf-signal-detection-433-mhz-və-casper-ai-görünməyən-radio-siqnallarının-kibertəhlükəsizlik-dünyası">📡 RF Signal Detection, 433 MHz və CASPER AI: Görünməyən radio siqnallarının kibertəhlükəsizlik dünyası</h1>
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator><link href="https://cybershieldy.com/feed.xml" rel="self" type="application/atom+xml" /><link href="https://cybershieldy.com/" rel="alternate" type="text/html" /><updated>2026-12-27T13:12:11+04:00</updated><id>https://cybershieldy.com/feed.xml</id><title type="html">Cybershieldy Academy — Cybersecurity &amp;amp; Web Development Training</title><subtitle>Emin Savaylov-un rəsmi kiber təhlükəsizlik bloqu və təlimlər saytı. Red Team, Blue Team, OSCP hazırlığı, real-world pentest nümunələri və daha çoxu.</subtitle><entry><title type="html">📡 SDR və GSM təhlükəsizliyi: Mobil rabitə siqnallarının real vaxt analizi | CASPER AI — Savaylov Emin</title><link href="https://cybershieldy.com/posts/casper-ai-sdr-gsm-mobile-security-savaylov-emin" rel="alternate" type="text/html" title="📡 SDR və GSM təhlükəsizliyi: Mobil rabitə siqnallarının real vaxt analizi | CASPER AI — Savaylov Emin" /><published>2026-12-27T00:00:00+04:00</published><updated>2026-12-27T00:00:00+04:00</updated><id>https://cybershieldy.com/posts/sdr-gsm-mobil-rabite-radio-siqnal-analizi-plutosdr-casper-ai-savaylov-emin-kibertehlukesizlik</id><content type="html" xml:base="https://cybershieldy.com/posts/casper-ai-sdr-gsm-mobile-security-savaylov-emin"><![CDATA[<h1 id="-sdr-gsm-və-mobil-rabitə-təhlükəsizliyi--görünməyən-siqnallardan-rəqəmsal-kibermüdafiəyə">📡 SDR, GSM və mobil rabitə təhlükəsizliyi — Görünməyən siqnallardan rəqəmsal kibermüdafiəyə</h1>
+
+<h3 id="-artificial-intelligence---software-defined-radio--️-cybersecurity---mobile-security">🤖 Artificial Intelligence × 📡 Software Defined Radio × 🛡️ Cybersecurity × 📱 Mobile Security</h3>
+
+<p><strong>Müəllif: Savaylov Emin (Emin Savaylov) — CASPER AI layihəsinin müəllifi və developer-i, kibertəhlükəsizlik mütəxəssisi, Red &amp; Blue Team üzrə təlimçi, CASPER AI Cyber Labs və CyberShieldy Academy.</strong></p>
+
+<p>Telefonumuz zəng çalanda ekranda sadəcə bir bildiriş görürük. Lakin bu sadə hadisənin arxasında radio dalğaları, antenalar, mobil şəbəkələr, rəqəmsal protokollar, autentifikasiya və mürəkkəb siqnal emalı prosesləri dayanır.</p>
+
+<p>Bəs insan gözünün görə bilmədiyi radio aktivliyini proqram təminatı vasitəsilə müşahidə etmək mümkündürmü? Mobil cihazın zəng aktivliyi ilə radio mühitindəki dəyişikliklər arasında əlaqə necə araşdırıla bilər?</p>
+
+<p>CASPER AI Cyber Labs çərçivəsində hazırladığım <strong>CASPER AI RF Security Lab</strong> layihəsində bu sualları SDR avadanlığı, proqramlaşdırma və kibertəhlükəsizlik monitorinqi ilə araşdırıram.</p>
+
+<p>Layihənin fəlsəfəsi sadədir: <strong>görünməyən radio hadisələrini görünən və analiz edilə bilən təhlükəsizlik məlumatlarına çevirmək.</strong></p>
+
+<hr />
+
+<h2 id="-casper-ai-sdr-mobile-security--real-laboratoriya-nümayişi">🎬 CASPER AI SDR Mobile Security — Real laboratoriya nümayişi</h2>
+
+<table>
+  <tbody>
+    <tr>
+      <td>📲 **[Instagram Reels — Savaylov Emin</td>
+      <td>Mobil rabitənin görünməyən dünyası](https://www.instagram.com/reel/DhVePMjtbSW/?dmpr=enI1OXo2NnFybG1o)**</td>
+    </tr>
+  </tbody>
+</table>
+
+<iframe src="https://www.instagram.com/reel/DhVePMjtbSW/embed/" width="100%" height="700" style="border:none;overflow:hidden;border-radius:12px;max-width:540px;" loading="lazy" allowfullscreen="" title="Savaylov Emin — CASPER AI SDR, RF Security və mobil rabitə laboratoriyası"></iframe>
+
+<p>Laboratoriya nümayişində şəxsi mobil cihaz üzərində sınaq zəngi həyata keçirilir. SDR qəbuledicisi radio mühitindəki aktivliyi müşahidə edir, proqram təminatı isə qəbul olunan nümunələrdən nisbi siqnal gücünü hesablayır. Telefonun zəng vəziyyəti ayrıca cihaz məlumatı vasitəsilə müşahidə edilir.</p>
+
+<p>Bu iki məlumat mənbəyinin əlaqələndirilməsi radio hadisəsi ilə cihazdakı test hadisəsini müqayisə etməyə imkan verir.</p>
+
+<p>Burada zəngi qəbul edən cihaz mobil telefondur. SDR isə RF siqnalını qəbul edən avadanlıqdır. Bu nümayiş <strong>telefon danışığının səsinin dinlənilməsi, şifrənin açılması, SMS məzmununun oxunması və ya başqa abonentin rabitəsinin ələ keçirilməsi</strong> kimi təqdim edilmir.</p>
+
+<hr />
+
+<h2 id="-sdr-nədir-software-defined-radio-texnologiyası">🧠 SDR nədir? Software Defined Radio texnologiyası</h2>
+
+<p>SDR (Software Defined Radio) — proqram təminatı ilə müəyyən edilən radio sistemidir. Ənənəvi radio sistemlərində xüsusi elektron dövrələrin həyata keçirdiyi bir sıra funksiyalar SDR-də rəqəmsal siqnal emalı və proqram təminatı vasitəsilə yerinə yetirilə bilər.</p>
+
+<p>SDR radio mühəndisliyi, spektr monitorinqi, telekommunikasiya, simsiz sistemlərin tədqiqi və hardware security istiqamətlərində istifadə olunur.</p>
+
+<p>Sadələşdirilmiş qəbul prosesi belədir:</p>
+
+<p><strong>Antena → RF qəbuledicisi → rəqəmsal I/Q nümunələri → siqnal emalı → monitorinq və analiz.</strong></p>
+
+<p>Bu yanaşma radio spektrindəki dəyişiklikləri müşahidə etməyə, uyğun məlumatlardan tezlik spektrini hesablamağa və ölçmələri proqram interfeysində təqdim etməyə imkan verir.</p>
+
+<hr />
+
+<h2 id="️-casper-ai-laboratoriyasının-texnoloji-arxitekturası">⚙️ CASPER AI laboratoriyasının texnoloji arxitekturası</h2>
+
+<table>
+  <thead>
+    <tr>
+      <th>Komponent</th>
+      <th>Layihədə rolu</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>ADALM-Pluto / PlutoSDR</td>
+      <td>RF siqnallarının qəbulu</td>
+    </tr>
+    <tr>
+      <td>AD9363 platforması</td>
+      <td>Radio siqnallarının rəqəmsallaşdırılması</td>
+    </tr>
+    <tr>
+      <td>Antena sistemi</td>
+      <td>Elektromaqnit dalğalarının qəbulu</td>
+    </tr>
+    <tr>
+      <td>Linux</td>
+      <td>SDR avadanlığı və proqram təminatının idarə edilməsi</td>
+    </tr>
+    <tr>
+      <td>IIO / libiio</td>
+      <td>Radio avadanlığı ilə məlumat mübadiləsi</td>
+    </tr>
+    <tr>
+      <td>Python</td>
+      <td>Məlumatların emalı və monitorinq məntiqi</td>
+    </tr>
+    <tr>
+      <td>Android test cihazı</td>
+      <td>Şəxsi mobil cihazda zəng hadisəsi</td>
+    </tr>
+    <tr>
+      <td>CASPER AI</td>
+      <td>Laboratoriya hadisələrinin vahid monitorinq konsepti</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>Layihənin xüsusi mənbə kodu, daxili alqoritmləri, API açarları və server konfiqurasiyaları intellektual mülkiyyətin qorunması məqsədilə burada açıqlanmır.</p>
+
+<hr />
+
+<h2 id="-gsm-3g-lte-və-5g-arasında-fərq-nədir">📱 GSM, 3G, LTE və 5G arasında fərq nədir?</h2>
+
+<p>Mobil rabitə texnologiyaları bir-birindən fərqli nəsillərə, radio interfeyslərinə və təhlükəsizlik mexanizmlərinə malikdir.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Texnologiya</th>
+      <th>Nəsil</th>
+      <th>Ümumi xüsusiyyət</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>GSM</td>
+      <td>2G</td>
+      <td>Rəqəmsal mobil rabitə və klassik səs xidmətləri</td>
+    </tr>
+    <tr>
+      <td>UMTS / WCDMA</td>
+      <td>3G</td>
+      <td>Mobil səs və məlumat xidmətləri</td>
+    </tr>
+    <tr>
+      <td>LTE</td>
+      <td>4G</td>
+      <td>Paket əsaslı genişzolaqlı mobil kommunikasiya</td>
+    </tr>
+    <tr>
+      <td>5G NR</td>
+      <td>5G</td>
+      <td>Yeni nəsil radio interfeysi və geniş şəbəkə imkanları</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>GSM təhlükəsizliyi mobil rabitə təhlükəsizliyi sahəsinin mühüm mövzularından biridir. Lakin bütün mobil radio siqnallarını GSM adlandırmaq texniki baxımdan düzgün deyil. CASPER AI layihəsində müşahidə olunan radio aktivliyinin standartını yalnız siqnal gücü göstəricisi əsasında müəyyənləşdirmək olmaz.</p>
+
+<p>Mobil şəbəkədə radio siqnalının fiziki səviyyədə mövcudluğu həmin siqnalın məzmununun oxuna bilməsi anlamına gəlmir. Rabitənin təhlükəsizliyi istifadə edilən standartdan, autentifikasiya, şifrələmə və şəbəkə konfiqurasiyasından asılıdır.</p>
+
+<hr />
+
+<h2 id="-rx-və-tx-nədir">📡 RX və TX nədir?</h2>
+
+<ul>
+  <li><strong>RX (Receive)</strong> — radio siqnallarının qəbulu.</li>
+  <li><strong>TX (Transmit)</strong> — radio siqnallarının ötürülməsi.</li>
+</ul>
+
+<p>Bu laboratoriya nümayişində SDR hissəsi <strong>RX Only</strong>, yəni yalnız qəbul konsepti əsasında istifadə edilir. SDR vasitəsilə efirə əlavə siqnal ötürülməsi nümayişin məqsədi deyil.</p>
+
+<p>Telefonun normal mobil şəbəkə ilə əlaqəsi isə ayrıca prosesdir. RX Only rejimi SDR avadanlığının iş rejimini bildirir.</p>
+
+<hr />
+
+<h2 id="-iq-məlumatları-fft-və-dbfs-nədir">📊 I/Q məlumatları, FFT və dBFS nədir?</h2>
+
+<p>SDR qəbuledicisinin təqdim etdiyi I/Q nümunələri rəqəmsal siqnal emalı üçün əsas məlumat formalarından biridir. I (In-phase) və Q (Quadrature) komponentləri siqnalın amplitudası və fazası haqqında informasiya daşıya bilər.</p>
+
+<p>FFT (Fast Fourier Transform) zaman domenindəki nümunələrin tezlik komponentlərini təhlil etmək üçün istifadə edilir. Bu üsulla spektr və waterfall tipli vizuallaşdırmalar yaratmaq mümkündür.</p>
+
+<p>CASPER AI prototipində qəbul olunan siqnalın nisbi gücü <strong>dBFS (decibels relative to full scale)</strong> göstəricisi ilə müşahidə olunur. Bu göstərici rəqəmsal sistemin maksimum səviyyəsinə nisbəti ifadə edir. Kalibrasiya olmadan dBFS-i mütləq RF gücü vahidi olan dBm ilə eyniləşdirmək düzgün deyil.</p>
+
+<p>Siqnal gücünün dəyişməsi radio aktivliyi haqqında məlumat verir, lakin təkbaşına həmin hadisənin mənbəyini, protokolunu, abonentini və ya məzmununu etibarlı şəkildə müəyyən etmir.</p>
+
+<hr />
+
+<h2 id="-casper-ai--radio-hadisəsindən-təhlükəsizlik-telemetriyasına">🤖 CASPER AI — Radio hadisəsindən təhlükəsizlik telemetriyasına</h2>
+
+<p>CASPER AI — Savaylov Emin tərəfindən inkişaf etdirilən kibertəhlükəsizlik, proqramlaşdırma, hardware, süni intellekt və robotexnika layihələri ekosistemidir.</p>
+
+<p>RF Security Lab konseptində fiziki radio mühitində müşahidə edilən dəyişikliklər və şəxsi test cihazından əldə olunan hadisə məlumatları ayrı-ayrılıqda qiymətləndirilir.</p>
+
+<p>Gələcək inkişaf istiqamətlərinə aşağıdakılar daxildir:</p>
+
+<ul>
+  <li>RF telemetriyasının zaman üzrə vizuallaşdırılması;</li>
+  <li>normal və qeyri-adi radio aktivliyinin müqayisəsi;</li>
+  <li>sensor məlumatlarının korrelyasiyası;</li>
+  <li>SIEM və SOC monitorinq sistemlərinə inteqrasiya;</li>
+  <li>təhlükəsizlik bildirişləri və avtomatlaşdırılmış hesabatlar;</li>
+  <li>müdafiə yönümlü AI analitika konseptləri.</li>
+</ul>
+
+<p>Bunlar inkişaf istiqamətləridir; prototipin bütün radio təhlükələrini avtomatik müəyyən etməsi iddia edilmir.</p>
+
+<hr />
+
+<h2 id="-sdr-red-team-və-blue-team-sahəsində-niyə-vacibdir">🔴🔵 SDR Red Team və Blue Team sahəsində niyə vacibdir?</h2>
+
+<p><strong>Red Team və Ethical Hacking:</strong> səlahiyyətli laboratoriya mühitində simsiz kommunikasiya sistemlərinin təhlükəsizlik səthini, protokol xüsusiyyətlərini və hardware risklərini araşdırmaq.</p>
+
+<p><strong>Blue Team və Cyber Defense:</strong> radio mühitinin müşahidəsi, telemetriyanın qeydə alınması, hadisələrin kontekstləşdirilməsi və müdafiə proseslərinin təkmilləşdirilməsi.</p>
+
+<p><strong>Purple Team:</strong> tədqiqat nəticələrindən müdafiə sistemlərinin inkişafında istifadə etmək, sınaqları ölçülə bilən təhlükəsizlik nəticələrinə çevirmək.</p>
+
+<p>Kibertəhlükəsizlik yalnız kompüterlər, veb tətbiqlər və internet şəbəkələrindən ibarət deyil. Mobil rabitə, IoT cihazları, simsiz sensorlar, elektron sistemlər və onların fiziki kommunikasiya interfeysləri də müasir təhlükəsizlik mənzərəsinin hissəsidir.</p>
+
+<hr />
+
+<h2 id="-azərbaycanda-kibertəhlükəsizlik-kursları-və-praktiki-it-təlimləri">🇦🇿 Azərbaycanda kibertəhlükəsizlik kursları və praktiki IT təlimləri</h2>
+
+<p>CyberShieldy Academy və CASPER AI Cyber Labs çərçivəsində məqsəd kibertəhlükəsizliklə yanaşı proqramlaşdırma, elektronika və mühəndislik düşüncəsini praktiki laboratoriyalar vasitəsilə inkişaf etdirməkdir.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Tədris istiqaməti</th>
+      <th>Əsas mövzular</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Kibertəhlükəsizlik</td>
+      <td>Şəbəkələr, təhlükəsizlik anlayışları, laboratoriya təcrübəsi</td>
+    </tr>
+    <tr>
+      <td>Ethical Hacking / Red Team</td>
+      <td>İcazəli pentest və təhlükəsizlik sınaqları</td>
+    </tr>
+    <tr>
+      <td>Blue Team</td>
+      <td>Hadisə monitorinqi, SOC, SIEM və müdafiə</td>
+    </tr>
+    <tr>
+      <td>Wireless &amp; RF Security</td>
+      <td>Radio tezlikləri, simsiz şəbəkələr və SDR konseptləri</td>
+    </tr>
+    <tr>
+      <td>Mobile Security</td>
+      <td>Android və mobil kommunikasiya təhlükəsizliyi</td>
+    </tr>
+    <tr>
+      <td>Hardware Security</td>
+      <td>Elektron cihazların və embedded sistemlərin təhlükəsizliyi</td>
+    </tr>
+    <tr>
+      <td>Linux və proqramlaşdırma</td>
+      <td>Python, sistem idarəetməsi və avtomatlaşdırma</td>
+    </tr>
+    <tr>
+      <td>Süni intellekt və robotexnika</td>
+      <td>Sensorlar, AI analitika və praktiki layihələr</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>Azərbaycanda kibertəhlükəsizlik kursu, Bakıda IT təlimləri, Ethical Hacking dərsləri, Red Team və Blue Team üzrə praktiki biliklər, proqramlaşdırma və texnologiya layihələri ilə maraqlanan şəxslər üçün:</p>
+
+<p>🌐 <strong><a href="https://cybershieldy.com">CyberShieldy.com — Kibertəhlükəsizlik və IT təlimləri</a></strong></p>
+
+<hr />
+
+<h2 id="-tez-tez-verilən-suallar--sdr-və-mobil-rabitə-təhlükəsizliyi">❓ Tez-tez verilən suallar — SDR və mobil rabitə təhlükəsizliyi</h2>
+
+<h3 id="sdr-nədir">SDR nədir?</h3>
+
+<p>Radio siqnallarının qəbulu və müəyyən emal funksiyalarının proqram təminatı vasitəsilə həyata keçirilməsinə imkan verən radio texnologiyasıdır.</p>
+
+<h3 id="sdr-telefon-zənginin-aktivliyini-müşahidə-edə-bilərmi">SDR telefon zənginin aktivliyini müşahidə edə bilərmi?</h3>
+
+<p>Uyğun radio avadanlığı radio mühitindəki aktivliyi müşahidə edə bilər. Konkret zəng hadisəsi ilə etibarlı əlaqə qurmaq üçün əlavə kontekst və səlahiyyətli test cihazından alınan məlumat lazımdır.</p>
+
+<h3 id="sdr-radio-siqnalını-qəbul-edirsə-danışığın-səsini-də-dinləyirmi">SDR radio siqnalını qəbul edirsə, danışığın səsini də dinləyirmi?</h3>
+
+<p>Xeyr. Radio siqnalının qəbulu ilə danışıq məzmununun əldə edilməsi eyni anlayış deyil. Bu laboratoriya nümayişində səs məzmununun dekodlanması göstərilmir.</p>
+
+<h3 id="sdr-ilə-gsm-lte-və-5g-təhlükəsizliyi-öyrənmək-olarmı">SDR ilə GSM, LTE və 5G təhlükəsizliyi öyrənmək olarmı?</h3>
+
+<p>Bəli, SDR radio interfeysləri və siqnal emalı üzrə tədrisdə faydalı ola bilər. Hər standartın təhlili uyğun avadanlıq, proqram təminatı və qanuni laboratoriya şəraiti tələb edir.</p>
+
+<h3 id="rx-only-nə-deməkdir">RX Only nə deməkdir?</h3>
+
+<p>SDR-nin yalnız radio siqnallarını qəbul etməsi, həmin sınaqda SDR üzərindən radio ötürülməməsi deməkdir.</p>
+
+<h3 id="casper-ai-layihəsinin-müəllifi-kimdir">CASPER AI layihəsinin müəllifi kimdir?</h3>
+
+<p>CASPER AI layihəsinin müəllifi və developer-i Savaylov Emindir (Emin Savaylov).</p>
+
+<h3 id="azərbaycanda-kibertəhlükəsizlik-və-it-təlimləri-haqqında-haradan-məlumat-almaq-olar">Azərbaycanda kibertəhlükəsizlik və IT təlimləri haqqında haradan məlumat almaq olar?</h3>
+
+<p>CyberShieldy.com saytında kibertəhlükəsizlik, proqramlaşdırma, laboratoriya layihələri və tədris istiqamətləri haqqında məlumat əldə edə bilərsiniz.</p>
+
+<hr />
+
+<h2 id="-müəllif-haqqında--savaylov-emin--emin-savaylov">👨‍💻 Müəllif haqqında — Savaylov Emin | Emin Savaylov</h2>
+
+<ul>
+  <li>🤖 CASPER AI Creator &amp; Developer</li>
+  <li>🛡️ Kibertəhlükəsizlik mütəxəssisi / Cybersecurity Specialist</li>
+  <li>🔴🔵 Red &amp; Blue Team üzrə təlimçi</li>
+  <li>📡 RF, SDR &amp; Wireless Security Research</li>
+  <li>📱 Mobile &amp; Telecom Security</li>
+  <li>💻 Software Development &amp; Programming</li>
+  <li>⚙️ Hardware, IoT &amp; Robotics</li>
+  <li>🧠 Artificial Intelligence &amp; Cybersecurity</li>
+  <li>🧪 CASPER AI Cyber Labs</li>
+  <li>🎓 CyberShieldy Academy</li>
+  <li>🇦🇿 Bakı, Azərbaycan</li>
+</ul>
+
+<p><strong>Məqsədim Azərbaycanda müasir kibertəhlükəsizlik, IT təhsili, proqramlaşdırma, süni intellekt və elektronika istiqamətlərinin praktiki tədqiqat və təlim ekosistemində inkişafına töhfə verməkdir.</strong></p>
+
+<hr />
+
+<h2 id="️-etik-laboratoriya-prinsipləri">⚖️ Etik laboratoriya prinsipləri</h2>
+
+<p>Bu material tədris, maarifləndirmə və müdafiə yönümlü tədqiqat məqsədilə hazırlanıb. Nümayiş şəxsi test cihazı üzərində həyata keçirilən zəng hadisəsi və radio mühitinin passiv müşahidəsi ilə məhdudlaşır.</p>
+
+<p>Başqa şəxslərin məxfi danışıqlarının dinlənilməsi, mesaj məzmununun oxunması, icazəsiz məlumat ələ keçirilməsi və rabitə sistemlərinə müdaxilə bu layihənin məqsədi deyil. Radio avadanlıqlarından istifadə zamanı müvafiq icazələr və yerli hüquqi tələblər nəzərə alınmalıdır.</p>
+
+<hr />
+
+<h2 id="-nəticə--beyond-traditional-cybersecurity">🚀 Nəticə — Beyond Traditional Cybersecurity</h2>
+
+<p>Kibertəhlükəsizliyin gələcəyi yalnız proqram təminatından ibarət deyil. Radio tezlikləri, elektronika, mobil kommunikasiya, embedded sistemlər, şəbəkələr və süni intellekt bir-biri ilə əlaqəli texnoloji sahələrdir.</p>
+
+<p>CASPER AI RF Security Lab bu istiqamətləri vahid praktiki tədqiqat konseptində birləşdirir.</p>
+
+<p><strong>Görünməyən siqnalları görünən təhlükəsizlik məlumatlarına çevir.</strong></p>
+
+<p><strong>Radio Frequency + SDR + Hardware + Software + AI + Cybersecurity</strong></p>
+
+<p><strong>CASPER AI — Beyond Traditional Cybersecurity.</strong></p>
+
+<p><strong>Research. Develop. Analyze. Detect. Defend.</strong></p>
+
+<p>🤖 <strong>Created &amp; Developed by Savaylov Emin</strong></p>
+
+<table>
+  <tbody>
+    <tr>
+      <td>📡 RF Security</td>
+      <td>🔴 Red Team</td>
+      <td>🔵 Blue Team</td>
+      <td>📱 Mobile Security</td>
+      <td>🧠 AI</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>🇦🇿 <strong>CyberShieldy — Azerbaijan</strong></p>
+
+<p>🎬 <strong><a href="https://www.instagram.com/reel/DhVePMjtbSW/?dmpr=enI1OXo2NnFybG1o">CASPER AI SDR laboratoriya videosunu izlə</a></strong></p>
+
+<p>🌐 <strong><a href="https://cybershieldy.com">CyberShieldy — Azərbaycanda kibertəhlükəsizlik, IT kursları və praktiki texnologiya təlimləri</a></strong></p>
+
+<hr />
+
+<!-- ===== CYBERSHIELDY POPUP ===== -->
+<div id="cyber-popup">
+  <div class="popup-content">
+    <p class="popup-message">
+      🎓 <strong>PULSUZ Sınaq Dərs</strong><br />
+      CyberShieldy kiber kurslarına qoşul
+    </p>
+
+    <input type="text" id="popup-name" placeholder="Ad Soyad" />
+    <input type="email" id="popup-email" placeholder="Email" />
+    <input type="tel" id="popup-phone" placeholder="Mobil nömrə" />
+
+    <div class="popup-buttons">
+      <button id="popup-join">Qeydiyyat</button>
+      <button id="popup-close">Bağla</button>
+    </div>
+  </div>
+</div>
+
+<style>
+#cyber-popup {
+  display: none;
+  position: fixed;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 99999;
+}
+
+.popup-content {
+  background: rgba(11,18,32,0.97);
+  color: #fff;
+  padding: 18px 22px;
+  border-radius: 14px;
+  text-align: center;
+  width: 340px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.6);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.popup-message {
+  font-size: 15px;
+  line-height: 1.4;
+}
+
+.popup-content input {
+  width: 100%;
+  padding: 9px 10px;
+  border-radius: 6px;
+  border: none;
+  outline: none;
+  font-size: 14px;
+}
+
+.popup-buttons {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+}
+
+.popup-buttons button {
+  padding: 8px 14px;
+  border-radius: 6px;
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+#popup-join {
+  background: #4caf50;
+  color: #fff;
+}
+
+#popup-close {
+  background: #f44336;
+  color: #fff;
+}
+</style>
+
+<script>
+(function () {
+  const POPUP_KEY = "cyberPopupLastSeen";
+  const SHOW_AFTER_DAYS = 7;
+  const SHOW_DELAY = 5000;
+
+  const popup = document.getElementById("cyber-popup");
+  if (!popup) return;
+
+  const lastSeen = localStorage.getItem(POPUP_KEY);
+  const now = Date.now();
+
+  if (lastSeen) {
+    const diffDays = (now - Number(lastSeen)) / (1000 * 60 * 60 * 24);
+    if (diffDays < SHOW_AFTER_DAYS) return;
+  }
+
+  setTimeout(function () {
+    popup.style.display = "block";
+  }, SHOW_DELAY);
+
+  document.getElementById("popup-close").onclick = function () {
+    popup.style.display = "none";
+    localStorage.setItem(POPUP_KEY, Date.now());
+  };
+
+  document.getElementById("popup-join").onclick = function () {
+    const name = document.getElementById("popup-name").value.trim();
+    const email = document.getElementById("popup-email").value.trim();
+    const phone = document.getElementById("popup-phone").value.trim();
+
+    if (!name || !email || !phone) {
+      alert("Zəhmət olmasa bütün xanaları doldurun");
+      return;
+    }
+
+    const number = "994555182523";
+    const msg =
+      "PULSUZ Sınaq Dərs Qeydiyyatı:%0A" +
+      "Ad Soyad: " + name + "%0A" +
+      "Email: " + email + "%0A" +
+      "Telefon: " + phone;
+
+    window.open("https://wa.me/" + number + "?text=" + msg, "_blank");
+
+    popup.style.display = "none";
+    localStorage.setItem(POPUP_KEY, Date.now());
+  };
+})();
+</script>
+
+<!-- ===== END CYBERSHIELDY POPUP ===== -->]]></content><author><name></name></author><category term="kibertəhlükəsizlik" /><category term="wireless security" /><category term="RF security" /><category term="mobile security" /><category term="hardware security" /><category term="süni intellekt" /><category term="proqramlaşdırma" /><category term="SDR" /><category term="Software Defined Radio" /><category term="PlutoSDR" /><category term="ADALM-PLUTO" /><category term="AD9363" /><category term="RF Security" /><category term="Radio Frequency" /><category term="RF Signal Analysis" /><category term="RF Monitoring" /><category term="Spectrum Analysis" /><category term="Wireless Security" /><category term="GSM Security" /><category term="GSM" /><category term="UMTS" /><category term="WCDMA" /><category term="LTE" /><category term="4G Security" /><category term="5G Security" /><category term="Mobile Security" /><category term="Telecom Security" /><category term="Cellular Security" /><category term="RX Only" /><category term="IQ Samples" /><category term="FFT" /><category term="dBFS" /><category term="Android Security" /><category term="Hardware Hacking" /><category term="Hardware Security" /><category term="Cyberdeck" /><category term="IoT Security" /><category term="radiotezlik təhlükəsizliyi" /><category term="radio siqnalları" /><category term="mobil rabitə təhlükəsizliyi" /><category term="mobil şəbəkə təhlükəsizliyi" /><category term="simsiz şəbəkə təhlükəsizliyi" /><category term="kibertəhlükəsizlik" /><category term="kiber təhlükəsizlik" /><category term="kiber tehlukesizlik" /><category term="kibertəhlükəsizlik Azərbaycan" /><category term="kibertəhlükəsizlik Bakı" /><category term="Azərbaycanda kibertəhlükəsizlik" /><category term="kibertəhlükəsizlik kursu" /><category term="kibertəhlükəsizlik kursları" /><category term="kibertəhlükəsizlik dərsləri" /><category term="kibertəhlükəsizlik təlimləri" /><category term="kiber kurs" /><category term="kiber dərs" /><category term="hacker Azərbaycan" /><category term="hacker kursu" /><category term="hacking dərsləri" /><category term="ethical hacking" /><category term="ethical hacking Azerbaijan" /><category term="cybersecurity Azerbaijan" /><category term="cybersecurity Baku" /><category term="cybersecurity training" /><category term="IT kursları" /><category term="IT təlimləri" /><category term="IT kursları Bakı" /><category term="Red Team" /><category term="Blue Team" /><category term="Purple Team" /><category term="SOC" /><category term="SIEM" /><category term="SOAR" /><category term="Cyber Defense" /><category term="Linux" /><category term="Kali Linux" /><category term="Python" /><category term="proqramlaşdırma kursu" /><category term="proqramlaşdırma Azərbaycan" /><category term="elektronika" /><category term="robotexnika" /><category term="süni intellekt" /><category term="AI Cybersecurity" /><category term="CASPER AI" /><category term="CASPER AI RF Security Lab" /><category term="CASPER AI Cyber Labs" /><category term="CyberShieldy" /><category term="CyberShieldy Academy" /><category term="Savaylov Emin" /><category term="Emin Savaylov" /><category term="Azərbaycan" /><category term="Bakı" /><category term="Azerbaijan" /><category term="Baku" /><summary type="html"><![CDATA[Savaylov Eminin CASPER AI SDR laboratoriyasında PlutoSDR ilə mobil rabitə, GSM təhlükəsizliyi, RF siqnalları və zəng aktivliyinin analizi. Azərbaycanda praktiki kibertəhlükəsizlik və IT təlimləri.]]></summary></entry><entry><title type="html">📡 RF Signal Detection: 433 MHz, ESP32, CC1101 və CASPER AI | Radio Frequency Security və Kibertəhlükəsizlik Azərbaycan</title><link href="https://cybershieldy.com/posts/casper-ai-rf-signal-detection-433mhz-wireless-security" rel="alternate" type="text/html" title="📡 RF Signal Detection: 433 MHz, ESP32, CC1101 və CASPER AI | Radio Frequency Security və Kibertəhlükəsizlik Azərbaycan" /><published>2026-12-21T08:37:00+04:00</published><updated>2026-12-21T23:17:04+04:00</updated><id>https://cybershieldy.com/posts/rf-radio-tezlik-siqnal-askarlanmasi-433mhz-esp32-cc1101-casper-ai-kibertehlukesizlik</id><content type="html" xml:base="https://cybershieldy.com/posts/casper-ai-rf-signal-detection-433mhz-wireless-security"><![CDATA[<h1 id="-rf-signal-detection-433-mhz-və-casper-ai-görünməyən-radio-siqnallarının-kibertəhlükəsizlik-dünyası">📡 RF Signal Detection, 433 MHz və CASPER AI: Görünməyən radio siqnallarının kibertəhlükəsizlik dünyası</h1>
 
 <h3 id="-artificial-intelligence---radio-frequency-security---hardware-hacking---red-blue--purple-team">🤖 Artificial Intelligence × 📡 Radio Frequency Security × 💻 Hardware Hacking × 🔴🔵🟣 Red, Blue &amp; Purple Team</h3>
 
@@ -10779,1851 +11260,4 @@ CYBERSHIELDY CASPER
 })();
 </script>
 
-<!-- ===== END CYBERSHIELDY POPUP ===== -->]]></content><author><name></name></author><category term="kibertəhlükəsizlik" /><category term="süni intellekt" /><category term="robototexnika" /><category term="ai cybersecurity" /><category term="red team" /><category term="blue team" /><category term="iot" /><category term="cyber education" /><category term="casper ai" /><category term="casper robot" /><category term="cybershieldy" /><category term="cybersecurity" /><category term="cyber security" /><category term="kibertəhlükəsizlik" /><category term="kiber təhlükəsizlik" /><category term="kiber" /><category term="hacker" /><category term="hacking" /><category term="ethical hacking" /><category term="hacker dərsləri" /><category term="hacking dərsləri" /><category term="kiber dərsləri" /><category term="kibertəhlükəsizlik dərsləri" /><category term="kiber hücum" /><category term="cyber attack" /><category term="cyber defense" /><category term="red team" /><category term="blue team" /><category term="purple team" /><category term="penetration testing" /><category term="pentest" /><category term="ai cybersecurity" /><category term="artificial intelligence" /><category term="ai robot" /><category term="cybersecurity robot" /><category term="cyber robot" /><category term="robototexnika" /><category term="robotics" /><category term="esp32" /><category term="esp32 s3" /><category term="iot security" /><category term="security automation" /><category term="soc" /><category term="siem" /><category term="cyber lab" /><category term="cybersecurity lab" /><category term="cybersecurity training" /><category term="cyber education" /><category term="savaylov emin" /><category term="cybershieldy academy" /><summary type="html"><![CDATA[CyberShieldy Casper AI Cybersecurity Robot layihəsinin yeni mərhələsi: robot başının sağ, sol və mərkəz istiqamətində idarə olunması. Savaylov Emin tərəfindən hazırlanmış Casper layihəsində süni intellekt, robototexnika, IoT, kiber təhlükəsizlik, Red Team, Blue Team, hacker dərsləri və təhlükəsizlik avtomatlaşdırması vahid eksperimental platformada birləşdirilir.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://cybershieldy.com/assets/images/casper_robot.webp" /><media:content medium="image" url="https://cybershieldy.com/assets/images/casper_robot.webp" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">🤖📱 CyberShieldy Casper QR Scan Security Test — Naməlum QR Kod, APK Təhlükəsi və AI Kiber Müdafiə</title><link href="https://cybershieldy.com/posts/casper-qr-scan-security-test" rel="alternate" type="text/html" title="🤖📱 CyberShieldy Casper QR Scan Security Test — Naməlum QR Kod, APK Təhlükəsi və AI Kiber Müdafiə" /><published>2026-09-15T08:05:00+04:00</published><updated>2026-09-15T16:17:25+04:00</updated><id>https://cybershieldy.com/posts/casper-qr-scan-apk-android-kiber-tehlukesizlik-ai-red-team-blue-team</id><content type="html" xml:base="https://cybershieldy.com/posts/casper-qr-scan-security-test"><![CDATA[<h1 id="-cybershieldy-casper-qr-scan-security-test">🤖📱 CyberShieldy Casper QR Scan Security Test</h1>
-
-<p>Bir QR kod görürük.</p>
-
-<p>Telefonu çıxarırıq.</p>
-
-<p>Kameranı açırıq.</p>
-
-<p>QR kodu skan edirik.</p>
-
-<p>Çox vaxt isə həmin QR kodun daxilində hansı linkin olduğunu, bizi hansı sayta yönləndirdiyini və hansı əməliyyatı başladacağını yoxlamadan davam edirik.</p>
-
-<p>Amma həmin QR kod adi bir veb səhifəyə deyil, naməlum mənbədən <strong>APK faylının endirilməsinə</strong> yönləndirirsə nə baş verə bilər?</p>
-
-<p>CyberShieldy Casper layihəsinin yeni <strong>QR Scan Security Test</strong> laboratoriyasında məhz bu ssenari sınaqdan keçirildi.</p>
-
-<p>Test zamanı:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-12
-13
-</pre></td><td class="rouge-code"><pre>QR CODE
-   ↓
-SMARTPHONE
-   ↓
-QR SCAN
-   ↓
-LINK OPEN
-   ↓
-APK DOWNLOAD ATTEMPT
-   ↓
-CASPER SECURITY DETECTION
-   ↓
-VOICE ALERT
-</pre></td></tr></tbody></table></code></pre></div></div>
-
-<p>Casper APK endirmə cəhdini müəyyən etdi və istifadəçiyə təhlükəsizlik xəbərdarlığı verdi.</p>
-
-<blockquote>
-  <p><strong>Tanımadığınız QR kodları skan etməyin.</strong></p>
-</blockquote>
-
-<blockquote>
-  <p><strong>Naməlum QR kod sizi APK endirməyə yönləndirirsə, faylı yoxlamadan quraşdırmayın.</strong></p>
-</blockquote>
-
-<p>Bu laboratoriyanın məqsədi insanlara QR kodların həmişə təhlükəsiz olmadığını göstərmək və mobil kibertəhlükəsizlik mövzusunda real təhlükəsizlik düşüncəsi yaratmaqdır.</p>
-
-<hr />
-
-<h1 id="-casper-qr-scan-security--yeni-demo">🎥 Casper QR Scan Security — Yeni Demo</h1>
-
-<p>CyberShieldy Casper layihəsinin yeni QR Security laboratoriyasını aşağıdakı Instagram Reel-də izləmək mümkündür:</p>
-
-<iframe src="https://www.instagram.com/reel/DdRZw6lNT2Y/embed" width="100%" height="700" style="border:none;overflow:hidden;border-radius:12px;" allowfullscreen=""></iframe>
-
-<p>📱 <strong>Instagram Reel:</strong></p>
-
-<p><a href="https://www.instagram.com/reel/DdRZw6lNT2Y/?stkn=ZXVuNHV1d3ZqbGcw">CyberShieldy Casper QR Scan Security Test</a></p>
-
-<p>Bu demoda QR kod skan edilir, link vasitəsilə APK endirmə cəhdi yaranır və Casper təhlükəsizlik hadisəsini müəyyən edərək istifadəçiyə səsli xəbərdarlıq edir.</p>
-
-<hr />
-
-<h1 id="️-qr-kod-həmişə-təhlükəsiz-deyil">⚠️ QR Kod Həmişə Təhlükəsiz Deyil</h1>
-
-<p>QR kod sadəcə məlumat daşıyan vizual texnologiyadır.</p>
-
-<p>QR kodun daxilində:</p>
-
-<ul>
-  <li>🌐 veb sayt linki;</li>
-  <li>📱 mobil tətbiq linki;</li>
-  <li>📄 sənəd;</li>
-  <li>📍 xəritə ünvanı;</li>
-  <li>📧 email;</li>
-  <li>📞 telefon nömrəsi;</li>
-  <li>💳 ödəniş səhifəsi;</li>
-  <li>📥 fayl download linki;</li>
-  <li>📦 APK download ünvanı;</li>
-  <li>🔐 login səhifəsi</li>
-</ul>
-
-<p>ola bilər.</p>
-
-<p>Problem QR kod texnologiyasının özündə deyil.</p>
-
-<p>Əsas problem istifadəçinin <strong>QR kodun daxilindəki ünvanı əvvəlcədən görmədən ona etibar etməsidir.</strong></p>
-
-<p>Adi linkdə istifadəçi domeni görə bilər:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
-</pre></td><td class="rouge-code"><pre>https://example.com/download
-</pre></td></tr></tbody></table></code></pre></div></div>
-
-<p>QR kodda isə həmin ünvan sadəcə vizual kod kimi görünür.</p>
-
-<p>İstifadəçi çox vaxt linki yalnız skan etdikdən sonra görür.</p>
-
-<p>Buna görə QR kodlara avtomatik etibar etmək düzgün təhlükəsizlik yanaşması deyil.</p>
-
-<hr />
-
-<h1 id="-casper-qr-testində-nə-baş-verdi">🎯 Casper QR Testində Nə Baş Verdi?</h1>
-
-<p>CyberShieldy Casper QR Security laboratoriyasında proses aşağıdakı kimi quruldu:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-12
-13
-14
-15
-16
-17
-18
-19
-</pre></td><td class="rouge-code"><pre>QR CODE
-      ↓
-ANDROID PHONE
-      ↓
-QR SCAN
-      ↓
-WEB LINK
-      ↓
-APK DOWNLOAD ATTEMPT
-      ↓
-SECURITY EVENT
-      ↓
-CASPER
-      ↓
-SECURITY ANALYSIS
-      ↓
-VOICE ALERT
-      ↓
-USER DECISION
-</pre></td></tr></tbody></table></code></pre></div></div>
-
-<p>Casper istifadəçiyə naməlum mənbədən APK endirmə cəhdi olduğunu bildirir.</p>
-
-<p>Sistemin məqsədi sadəcə:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
-</pre></td><td class="rouge-code"><pre>APK endirilir.
-</pre></td></tr></tbody></table></code></pre></div></div>
-
-<p>demək deyil.</p>
-
-<p>Əsas məqsəd hadisəni təhlükəsizlik kontekstində qiymətləndirməkdir.</p>
-
-<p>Casper üçün əsas suallar bunlardır:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-</pre></td><td class="rouge-code"><pre>Bu download gözlənilən əməliyyatdırmı?
-
-Mənbə tanınırmı?
-
-Domen etibarlıdırmı?
-
-İstifadəçi bu əməliyyatı özü başladıb?
-
-Fayl növü nədir?
-
-Əlavə təhlükəsizlik yoxlaması lazımdırmı?
-</pre></td></tr></tbody></table></code></pre></div></div>
-
-<p>Beləliklə Casper sadəcə hadisəni görmür.</p>
-
-<p>O hadisənin istifadəçi üçün <strong>risk yaradıb-yaratmadığını anlamağa çalışan təhlükəsizlik qatına çevrilir.</strong></p>
-
-<hr />
-
-<h1 id="-naməlum-qr-kod-niyə-risklidir">🚨 Naməlum QR Kod Niyə Risklidir?</h1>
-
-<p>İstifadəçi QR kodun daxilindəki məlumatı gözlə oxuya bilmir.</p>
-
-<p>Bu xüsusiyyətdən sosial mühəndislik ssenarilərində istifadə edilə bilər.</p>
-
-<p>QR kod istifadəçini:</p>
-
-<ul>
-  <li>saxta login səhifəsinə;</li>
-  <li>saxta sosial media giriş ekranına;</li>
-  <li>naməlum APK faylına;</li>
-  <li>phishing səhifəsinə;</li>
-  <li>saxta ödəniş səhifəsinə;</li>
-  <li>saxta Wi-Fi portalına;</li>
-  <li>reklam yönləndirməsinə;</li>
-  <li>naməlum download səhifəsinə</li>
-</ul>
-
-<p>apara bilər.</p>
-
-<p>Buna görə müasir kibertəhlükəsizlikdə <strong>QR Phishing</strong> və ya <strong>Quishing</strong> anlayışı da istifadə olunur.</p>
-
-<hr />
-
-<h1 id="-quishing-nədir">🎣 Quishing Nədir?</h1>
-
-<p><strong>Quishing — QR Code Phishing</strong> anlayışıdır.</p>
-
-<p>Ənənəvi phishing hücumunda istifadəçiyə kliklənə bilən link göndərilir.</p>
-
-<p>Məsələn:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
-2
-3
-</pre></td><td class="rouge-code"><pre>Hesabınızı təsdiqləyin.
-
-Buradan daxil olun.
-</pre></td></tr></tbody></table></code></pre></div></div>
-
-<p>QR phishing ssenarisində isə link əvəzinə QR kod göstərilir.</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
-2
-3
-4
-5
-6
-7
-8
-9
-</pre></td><td class="rouge-code"><pre>PHISHING URL
-      ↓
-QR CODE
-      ↓
-SMARTPHONE
-      ↓
-SCAN
-      ↓
-FAKE PAGE
-</pre></td></tr></tbody></table></code></pre></div></div>
-
-<p>İstifadəçi QR kodu gördükdə bəzən onu adi linkdən daha təhlükəsiz hesab edə bilər.</p>
-
-<p>Əslində isə QR kod sadəcə linkin başqa formada təqdim edilməsidir.</p>
-
-<blockquote>
-  <p><strong>QR kodun özü təhlükəsizlik zəmanəti deyil.</strong></p>
-</blockquote>
-
-<hr />
-
-<h1 id="-apk-nədir">📱 APK Nədir?</h1>
-
-<p>APK — Android Package faylıdır.</p>
-
-<p>Android tətbiqlərinin quraşdırılması üçün istifadə olunan paket formatıdır.</p>
-
-<p>APK faylının özü avtomatik olaraq zərərli demək deyil.</p>
-
-<p>Amma APK naməlum mənbədən gəlirsə, əlavə təhlükəsizlik yoxlaması lazımdır.</p>
-
-<p>Tətbiq quraşdırıldıqdan sonra aşağıdakı icazələri istəyə bilər:</p>
-
-<ul>
-  <li>📷 Camera;</li>
-  <li>🎙️ Microphone;</li>
-  <li>📍 Location;</li>
-  <li>📇 Contacts;</li>
-  <li>📁 Storage;</li>
-  <li>🔔 Notifications;</li>
-  <li>♿ Accessibility;</li>
-  <li>🌐 Network Access.</li>
-</ul>
-
-<p>Buna görə:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
-2
-3
-4
-5
-6
-7
-</pre></td><td class="rouge-code"><pre>QR CODE
-   ↓
-APK DOWNLOAD
-   ↓
-INSTALL
-   ↓
-ALLOW EVERYTHING
-</pre></td></tr></tbody></table></code></pre></div></div>
-
-<p>yanaşması təhlükəli ola bilər.</p>
-
-<hr />
-
-<h1 id="-apk-download-hələ-malware-demək-deyil">🛑 APK Download Hələ Malware Demək Deyil</h1>
-
-<p>Burada vacib bir təhlükəsizlik fərqi var.</p>
-
-<p>APK faylının endirilməsi avtomatik olaraq həmin faylın malware olduğunu göstərmir.</p>
-
-<p>Düzgün təhlükəsizlik sistemi hadisəni kontekstlə birlikdə qiymətləndirməlidir.</p>
-
-<p>Məsələn:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-12
-13
-</pre></td><td class="rouge-code"><pre>APK DOWNLOAD
-      ↓
-SOURCE CHECK
-      ↓
-DOMAIN CHECK
-      ↓
-FILE CHECK
-      ↓
-PERMISSION CHECK
-      ↓
-BEHAVIOR CHECK
-      ↓
-RISK CLASSIFICATION
-</pre></td></tr></tbody></table></code></pre></div></div>
-
-<p>CyberShieldy Casper konseptində məqsəd hər APK faylını virus adlandırmaq deyil.</p>
-
-<p>Məqsəd <strong>naməlum və gözlənilməz APK download davranışını təhlükəsizlik hadisəsi kimi müəyyən etməkdir.</strong></p>
-
-<hr />
-
-<h1 id="-casper-burada-nə-edir">🤖 Casper Burada Nə Edir?</h1>
-
-<p>CyberShieldy Casper sadəcə səsli assistant deyil.</p>
-
-<p>Casper mərhələli şəkildə:</p>
-
-<ul>
-  <li>AI;</li>
-  <li>Cybersecurity;</li>
-  <li>Android Security;</li>
-  <li>Mobile Security;</li>
-  <li>Red Team;</li>
-  <li>Blue Team;</li>
-  <li>Purple Team;</li>
-  <li>IoT;</li>
-  <li>Robototexnika;</li>
-  <li>Security Automation</li>
-</ul>
-
-<p>sahələrini vahid platformada birləşdirən eksperimental sistemdir.</p>
-
-<p>QR Scan Security laboratoriyasında Casper:</p>
-
-<ul>
-  <li>📱 mobil təhlükəsizlik hadisəsini qəbul edir;</li>
-  <li>🔎 APK download davranışını müəyyən edir;</li>
-  <li>⚠️ təhlükəsizlik riskini işarələyir;</li>
-  <li>🧠 hadisəni analiz edir;</li>
-  <li>🗣️ istifadəçiyə səsli xəbərdarlıq verir;</li>
-  <li>👀 vizual ALERT rejiminə keçə bilər;</li>
-  <li>📊 hadisəni loglaya bilər;</li>
-  <li>🛡️ istifadəçiyə qərar verməkdə kömək edir.</li>
-</ul>
-
-<p>Ümumi model:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-12
-13
-14
-15
-16
-17
-</pre></td><td class="rouge-code"><pre>USER
-   ↓
-QR SCAN
-   ↓
-ANDROID
-   ↓
-SECURITY EVENT
-   ↓
-CASPER AI
-   ↓
-RISK ANALYSIS
-   ↓
-VOICE ALERT
-   ↓
-VISUAL ALERT
-   ↓
-HUMAN DECISION
-</pre></td></tr></tbody></table></code></pre></div></div>
-
-<hr />
-
-<h1 id="️-casper-in-təhlükəsizlik-xəbərdarlığı">🗣️ Casper-in Təhlükəsizlik Xəbərdarlığı</h1>
-
-<p>Belə bir hadisədə Casper istifadəçiyə aşağıdakı kimi xəbərdarlıq verə bilər:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
-2
-3
-4
-5
-6
-7
-8
-9
-</pre></td><td class="rouge-code"><pre>Diqqət.
-
-Naməlum mənbədən APK endirmə cəhdi aşkarlandı.
-
-Fayl zərərli ola bilər.
-
-Mənbəni yoxlamadan quraşdırma etməyin.
-
-Təhlükəsizlik alarmı aktivləşdirildi.
-</pre></td></tr></tbody></table></code></pre></div></div>
-
-<p>Burada əsas məqsəd istifadəçini qorxutmaq deyil.</p>
-
-<p>Əsas məqsəd istifadəçinin avtomatik olaraq:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
-2
-3
-4
-5
-6
-7
-</pre></td><td class="rouge-code"><pre>SCAN
-↓
-DOWNLOAD
-↓
-INSTALL
-↓
-ALLOW
-</pre></td></tr></tbody></table></code></pre></div></div>
-
-<p>etməsinin qarşısını almaqdır.</p>
-
-<p>İstifadəçi əvvəlcə dayanmalı, yoxlamalı və sonra qərar verməlidir.</p>
-
-<hr />
-
-<h1 id="-ən-böyük-təhlükə-bəzən-texnologiya-deyil">👀 Ən Böyük Təhlükə Bəzən Texnologiya Deyil</h1>
-
-<p>Kibertəhlükəsizlikdə ən böyük risklərdən biri insan davranışıdır.</p>
-
-<p>İstifadəçi QR kod üzərində:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
-</pre></td><td class="rouge-code"><pre>SCAN ME
-</pre></td></tr></tbody></table></code></pre></div></div>
-
-<p>görür və skan edir.</p>
-
-<p>Sonra:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
-</pre></td><td class="rouge-code"><pre>DOWNLOAD
-</pre></td></tr></tbody></table></code></pre></div></div>
-
-<p>görür və basır.</p>
-
-<p>Daha sonra:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
-</pre></td><td class="rouge-code"><pre>Install unknown app?
-</pre></td></tr></tbody></table></code></pre></div></div>
-
-<p>görür və təsdiqləyir.</p>
-
-<p>Sonra tətbiq:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
-2
-3
-4
-5
-</pre></td><td class="rouge-code"><pre>Camera
-Microphone
-Location
-Contacts
-Accessibility
-</pre></td></tr></tbody></table></code></pre></div></div>
-
-<p>icazələri istəyir.</p>
-
-<p>İstifadəçi hamısına:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
-</pre></td><td class="rouge-code"><pre>ALLOW
-</pre></td></tr></tbody></table></code></pre></div></div>
-
-<p>basır.</p>
-
-<p>Bu zaman bir neçə təhlükəsizlik baryeri istifadəçinin öz qərarı ilə keçilmiş olur.</p>
-
-<hr />
-
-<h1 id="-təhlükəsiz-davranış-necə-olmalıdır">🧠 Təhlükəsiz Davranış Necə Olmalıdır?</h1>
-
-<p>Daha təhlükəsiz model belədir:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-12
-13
-14
-15
-</pre></td><td class="rouge-code"><pre>QR CODE
-   ↓
-SCAN
-   ↓
-CHECK URL
-   ↓
-CHECK DOMAIN
-   ↓
-CHECK SOURCE
-   ↓
-CHECK FILE TYPE
-   ↓
-CHECK PERMISSIONS
-   ↓
-DECISION
-</pre></td></tr></tbody></table></code></pre></div></div>
-
-<p>Bu çox sadə görünür.</p>
-
-<p>Amma kibertəhlükəsizlikdə belə kiçik vərdişlər böyük problemlərin qarşısını ala bilər.</p>
-
-<hr />
-
-<h1 id="-qr-kod-skan-edəndə-nələri-yoxlamaq-lazımdır">🔍 QR Kod Skan Edəndə Nələri Yoxlamaq Lazımdır?</h1>
-
-<p>QR kod skan etdikdən sonra aşağıdakılara diqqət edin:</p>
-
-<ul>
-  <li>Domen adı düzgündürmü?</li>
-  <li>HTTPS istifadə olunurmu?</li>
-  <li>Domen adında hərf dəyişiklikləri varmı?</li>
-  <li>Link başqa domenə redirect edirmi?</li>
-  <li>URL qısaldılıb?</li>
-  <li>Sayt dərhal fayl endirməyə başlayır?</li>
-  <li>APK endirmə tələb olunur?</li>
-  <li>Login və şifrə istəyir?</li>
-  <li>Bank məlumatı istəyir?</li>
-  <li>Şəxsi məlumat tələb edir?</li>
-  <li>Android əlavə permission istəyir?</li>
-</ul>
-
-<p>Əgər davranış sizə şübhəli görünürsə:</p>
-
-<blockquote>
-  <p><strong>Prosesi dayandırın.</strong></p>
-</blockquote>
-
-<hr />
-
-<h1 id="-social-engineering-və-qr-kodlar">🧠 Social Engineering və QR Kodlar</h1>
-
-<p>Kibertəhlükəsizlik yalnız firewall, antivirus və SIEM demək deyil.</p>
-
-<p>İnsan davranışı da təhlükəsizlik sisteminin bir hissəsidir.</p>
-
-<p>Bəzən hücumçunun mürəkkəb exploit istifadə etməsinə ehtiyac yoxdur.</p>
-
-<p>İstifadəçiyə maraqlı QR kod göstərmək kifayət edə bilər.</p>
-
-<p>Məsələn:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-12
-13
-</pre></td><td class="rouge-code"><pre>🎁 Pulsuz hədiyyə
-
-📶 Free Wi-Fi
-
-💰 50% endirim
-
-🎫 Pulsuz bilet
-
-📦 Çatdırılma məlumatı
-
-🔐 Hesabınızı təsdiqləyin
-
-📱 Yeni tətbiqi yükləyin
-</pre></td></tr></tbody></table></code></pre></div></div>
-
-<p>və yanında QR kod.</p>
-
-<p>Bu artıq yalnız texniki təhlükəsizlik problemi deyil.</p>
-
-<p>Bu <strong>Social Engineering</strong> problemidir.</p>
-
-<hr />
-
-<h1 id="-casper-red-team-perspektivi">🔴 Casper Red Team Perspektivi</h1>
-
-<p>Red Team hadisəyə hücumçu baxışından yanaşır.</p>
-
-<p>Sual budur:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
-</pre></td><td class="rouge-code"><pre>İstifadəçini QR kodu skan etməyə nə vadar edə bilər?
-</pre></td></tr></tbody></table></code></pre></div></div>
-
-<p>İcazəli təhlükəsizlik laboratoriyasında aşağıdakı mövzular yoxlanıla bilər:</p>
-
-<ul>
-  <li>QR Phishing Awareness;</li>
-  <li>Social Engineering;</li>
-  <li>Mobile Security;</li>
-  <li>Android Security;</li>
-  <li>URL Security;</li>
-  <li>APK Security;</li>
-  <li>istifadəçi davranışı;</li>
-  <li>security warning effektivliyi.</li>
-</ul>
-
-<p>Buradakı məqsəd real insanları aldatmaq deyil.</p>
-
-<p>Məqsəd hücum məntiqini anlayaraq müdafiəni yaxşılaşdırmaqdır.</p>
-
-<hr />
-
-<h1 id="-casper-blue-team-perspektivi">🔵 Casper Blue Team Perspektivi</h1>
-
-<p>Blue Team isə başqa sual verir:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
-</pre></td><td class="rouge-code"><pre>Bu fəaliyyəti necə aşkarlaya bilərik?
-</pre></td></tr></tbody></table></code></pre></div></div>
-
-<p>Məsələn:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-</pre></td><td class="rouge-code"><pre>QR SCAN
-   ↓
-UNKNOWN DOMAIN
-   ↓
-APK DOWNLOAD
-   ↓
-SECURITY EVENT
-   ↓
-CASPER DETECTION
-   ↓
-VOICE ALERT
-</pre></td></tr></tbody></table></code></pre></div></div>
-
-<p>Blue Team üçün maraqlı hadisələr:</p>
-
-<ul>
-  <li>naməlum APK download;</li>
-  <li>suspicious URL;</li>
-  <li>suspicious redirect;</li>
-  <li>unknown application source;</li>
-  <li>unusual permission request;</li>
-  <li>mobile security event;</li>
-  <li>suspicious network connection.</li>
-</ul>
-
-<p>Casper gələcəkdə bu məlumatları SOC və SIEM sistemləri ilə də əlaqələndirə bilər.</p>
-
-<hr />
-
-<h1 id="-casper-purple-team">🟣 Casper Purple Team</h1>
-
-<p>Purple Team yanaşması Red Team və Blue Team-i eyni laboratoriyada birləşdirir.</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-12
-13
-14
-15
-16
-17
-18
-19
-20
-21
-</pre></td><td class="rouge-code"><pre>🔴 RED TEAM
-     ↓
-QR ATTACK SIMULATION
-     ↓
-📱 ANDROID DEVICE
-     ↓
-APK DOWNLOAD EVENT
-     ↓
-🔵 BLUE TEAM
-     ↓
-DETECTION
-     ↓
-🤖 CASPER
-     ↓
-VOICE ALERT
-     ↓
-📊 ANALYSIS
-     ↓
-🛡️ DEFENSE IMPROVEMENT
-     ↓
-🔁 RE-TEST
-</pre></td></tr></tbody></table></code></pre></div></div>
-
-<p>Beləliklə tələbə yalnız hücum ssenarisini görmür.</p>
-
-<p>Eyni zamanda:</p>
-
-<ul>
-  <li>hücumun necə başladığını;</li>
-  <li>mobil cihazda hansı hadisənin yarandığını;</li>
-  <li>Blue Team-in bunu görüb-görmədiyini;</li>
-  <li>Casper-in alert yaradıb-yaratmadığını;</li>
-  <li>müdafiənin necə yaxşılaşdırıldığını</li>
-</ul>
-
-<p>da görür.</p>
-
-<hr />
-
-<h1 id="-ai--cybersecurity--qr-security">🤖 AI + Cybersecurity + QR Security</h1>
-
-<p>CyberShieldy Casper layihəsində AI yalnız danışmaq üçün istifadə edilmir.</p>
-
-<p>AI təhlükəsizlik workflow-sunun analiz qatına çevrilə bilər.</p>
-
-<p>Məsələn:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-12
-13
-14
-15
-16
-17
-18
-19
-</pre></td><td class="rouge-code"><pre>QR SOURCE
-+
-DOMAIN
-+
-URL
-+
-FILE TYPE
-+
-APK
-+
-ANDROID EVENT
-+
-PERMISSIONS
-+
-NETWORK BEHAVIOR
-+
-USER CONTEXT
-=
-SECURITY RISK
-</pre></td></tr></tbody></table></code></pre></div></div>
-
-<p>Bu yanaşma sadə:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
-</pre></td><td class="rouge-code"><pre>Virus var.
-</pre></td></tr></tbody></table></code></pre></div></div>
-
-<p>və ya:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
-</pre></td><td class="rouge-code"><pre>Virus yoxdur.
-</pre></td></tr></tbody></table></code></pre></div></div>
-
-<p>yanaşmasından daha genişdir.</p>
-
-<hr />
-
-<h1 id="-risk-səviyyəsinin-qiymətləndirilməsi">📊 Risk Səviyyəsinin Qiymətləndirilməsi</h1>
-
-<p>Casper gələcəkdə hadisələri risk səviyyəsinə görə ayıra bilər.</p>
-
-<h2 id="-low">🟢 LOW</h2>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
-2
-3
-4
-5
-</pre></td><td class="rouge-code"><pre>QR
-↓
-Tanınmış domain
-↓
-Normal HTTPS səhifəsi
-</pre></td></tr></tbody></table></code></pre></div></div>
-
-<h2 id="-medium">🟡 MEDIUM</h2>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
-2
-3
-4
-5
-</pre></td><td class="rouge-code"><pre>QR
-↓
-Unknown domain
-↓
-Redirect
-</pre></td></tr></tbody></table></code></pre></div></div>
-
-<h2 id="-high">🟠 HIGH</h2>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
-2
-3
-4
-5
-</pre></td><td class="rouge-code"><pre>QR
-↓
-Unknown domain
-↓
-APK download
-</pre></td></tr></tbody></table></code></pre></div></div>
-
-<h2 id="-critical">🔴 CRITICAL</h2>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
-2
-3
-4
-5
-6
-7
-8
-9
-</pre></td><td class="rouge-code"><pre>QR
-↓
-Unknown source
-↓
-APK
-↓
-Suspicious permissions
-↓
-Suspicious network behavior
-</pre></td></tr></tbody></table></code></pre></div></div>
-
-<p>Beləliklə Casper yalnız hadisəni göstərmir.</p>
-
-<p>O hadisəni <strong>prioritetləşdirə</strong> bilər.</p>
-
-<hr />
-
-<h1 id="-android-security-niyə-vacibdir">📱 Android Security Niyə Vacibdir?</h1>
-
-<p>Bu gün smartfon sadəcə zəng cihazı deyil.</p>
-
-<p>Telefonlarımızda:</p>
-
-<ul>
-  <li>email;</li>
-  <li>sosial media;</li>
-  <li>şəxsi şəkillər;</li>
-  <li>kontaktlar;</li>
-  <li>bank tətbiqləri;</li>
-  <li>autentifikasiya tətbiqləri;</li>
-  <li>cloud hesabları;</li>
-  <li>şəxsi sənədlər;</li>
-  <li>GPS məlumatları;</li>
-  <li>iş məlumatları</li>
-</ul>
-
-<p>ola bilər.</p>
-
-<p>Buna görə mobil təhlükəsizlik artıq ayrıca mövzu deyil.</p>
-
-<p>O ümumi kibertəhlükəsizliyin əsas hissəsidir.</p>
-
-<hr />
-
-<h1 id="-permission-ları-oxumadan-allow-etməyin">🔐 Permission-ları Oxumadan Allow Etməyin</h1>
-
-<p>Tətbiq quraşdırıldıqdan sonra müxtəlif permission-lar istəyə bilər.</p>
-
-<p>Məsələn:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
-2
-3
-4
-5
-6
-7
-</pre></td><td class="rouge-code"><pre>Camera
-Microphone
-Location
-Contacts
-Storage
-Notifications
-Accessibility
-</pre></td></tr></tbody></table></code></pre></div></div>
-
-<p>İstifadəçi hər dəfə avtomatik:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
-</pre></td><td class="rouge-code"><pre>ALLOW
-</pre></td></tr></tbody></table></code></pre></div></div>
-
-<p>basmamalıdır.</p>
-
-<p>Özünüzə sual verin:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
-</pre></td><td class="rouge-code"><pre>Bu tətbiqin həqiqətən bu icazəyə ehtiyacı varmı?
-</pre></td></tr></tbody></table></code></pre></div></div>
-
-<p>Sadə bir tətbiq funksiyası ilə əlaqəsi olmayan permission istəyirsə, bunun səbəbi araşdırılmalıdır.</p>
-
-<hr />
-
-<h1 id="-unknown-sources-təhlükəsi">🚫 Unknown Sources Təhlükəsi</h1>
-
-<p>Android sistemində naməlum mənbədən tətbiq quraşdırmaq mümkündür.</p>
-
-<p>Bu funksiya özü təhlükəli deyil.</p>
-
-<p>Amma naməlum mənbədən gələn tətbiq ayrıca yoxlanmalıdır.</p>
-
-<p>Bütün xarici APK-lər malware deyil.</p>
-
-<p>Lakin prinsip sadədir:</p>
-
-<blockquote>
-  <p><strong>Mənbəni tanımırsınızsa, proqramı yoxlamadan quraşdırmayın.</strong></p>
-</blockquote>
-
-<hr />
-
-<h1 id="️-qr-kod-təhlükəsizlik-qaydaları">🛡️ QR Kod Təhlükəsizlik Qaydaları</h1>
-
-<p>QR kod skan edərkən bu qaydaları yadda saxlayın:</p>
-
-<ol>
-  <li>Tanımadığınız QR kodu səbəbsiz skan etməyin.</li>
-  <li>Link açılmadan əvvəl URL-i yoxlayın.</li>
-  <li>Domen adını diqqətlə oxuyun.</li>
-  <li>Naməlum QR koddan gələn APK faylını quraşdırmayın.</li>
-  <li>URL qısaldıcı linklərdə daha diqqətli olun.</li>
-  <li>Login səhifəsinin domenini yoxlayın.</li>
-  <li>Bank və ödəniş səhifələrində xüsusi diqqətli olun.</li>
-  <li>Android permission-ları oxuyun.</li>
-  <li>Naməlum tətbiqlərə kritik icazələr verməyin.</li>
-  <li>Şübhəli davranış gördükdə prosesi dayandırın.</li>
-</ol>
-
-<hr />
-
-<h1 id="-casper-niyə-səsli-xəbərdarlıq-verir">🤖 Casper Niyə Səsli Xəbərdarlıq Verir?</h1>
-
-<p>İnsan kiçik notification-u görməyə bilər.</p>
-
-<p>Amma Casper:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
-</pre></td><td class="rouge-code"><pre>DİQQƏT!
-</pre></td></tr></tbody></table></code></pre></div></div>
-
-<p>deyəndə hadisə daha aydın hiss olunur.</p>
-
-<p>CyberShieldy Casper-də təhlükəsizlik alertləri gələcəkdə bir neçə kanal vasitəsilə təqdim edilə bilər:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-12
-13
-</pre></td><td class="rouge-code"><pre>SECURITY EVENT
-       ↓
-CASPER
-       ↓
-VOICE ALERT
-+
-VISUAL ALERT
-+
-MOBILE ALERT
-+
-LOG
-+
-REPORT
-</pre></td></tr></tbody></table></code></pre></div></div>
-
-<p>Bu artıq adi notification deyil.</p>
-
-<p>Bu <strong>multimodal cybersecurity alert system</strong> konseptidir.</p>
-
-<hr />
-
-<h1 id="-casper-robot-gözləri-və-security-alert">👀 Casper Robot Gözləri və Security Alert</h1>
-
-<p>Casper-in robot gözləri sadəcə vizual dizayn deyil.</p>
-
-<p>Onlar sistem statusunun vizual interfeysinə çevrilə bilər.</p>
-
-<p>Məsələn:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
-2
-3
-4
-5
-6
-7
-8
-9
-</pre></td><td class="rouge-code"><pre>🔵 NORMAL
-
-🟡 ANALYZING
-
-🟠 SUSPICIOUS
-
-🔴 SECURITY ALERT
-
-🟢 SAFE
-</pre></td></tr></tbody></table></code></pre></div></div>
-
-<p>QR Security ssenarisində:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
-2
-3
-4
-5
-6
-7
-8
-9
-</pre></td><td class="rouge-code"><pre>NORMAL
-   ↓
-QR SCAN
-   ↓
-ANALYZING
-   ↓
-APK DETECTED
-   ↓
-ALERT
-</pre></td></tr></tbody></table></code></pre></div></div>
-
-<p>modeli yarana bilər.</p>
-
-<p>Beləliklə istifadəçi təhlükəsizlik vəziyyətini həm eşidir, həm də robotun üzündə görür.</p>
-
-<hr />
-
-<h1 id="-casper--soc--siem">📊 Casper + SOC + SIEM</h1>
-
-<p>Gələcək mərhələdə Casper QR Security hadisələri SIEM sisteminə ötürə bilər.</p>
-
-<p>Məsələn:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-12
-13
-14
-15
-</pre></td><td class="rouge-code"><pre>ANDROID
-   ↓
-APK DOWNLOAD EVENT
-   ↓
-CASPER
-   ↓
-LOG
-   ↓
-SIEM
-   ↓
-CORRELATION
-   ↓
-ALERT
-   ↓
-REPORT
-</pre></td></tr></tbody></table></code></pre></div></div>
-
-<p>Bu zaman QR Scan hadisəsi tək mobil telefonda qalmır.</p>
-
-<p>O ümumi SOC monitorinq prosesinin bir hissəsinə çevrilir.</p>
-
-<hr />
-
-<h1 id="-kiber-dərsləri-üçün-qr-security-lab">🧪 Kiber Dərsləri Üçün QR Security Lab</h1>
-
-<p>Belə laboratoriyalar kibertəhlükəsizlik dərslərində çox faydalıdır.</p>
-
-<p>Çünki tələbə eyni laboratoriyada:</p>
-
-<ul>
-  <li>QR Code Security;</li>
-  <li>Social Engineering;</li>
-  <li>Phishing;</li>
-  <li>Quishing;</li>
-  <li>Mobile Security;</li>
-  <li>Android Security;</li>
-  <li>APK Security;</li>
-  <li>Network Security;</li>
-  <li>Red Team;</li>
-  <li>Blue Team;</li>
-  <li>Purple Team;</li>
-  <li>AI Cybersecurity;</li>
-  <li>Security Automation;</li>
-  <li>Robototexnika;</li>
-  <li>SOC;</li>
-  <li>SIEM</li>
-</ul>
-
-<p>mövzularının bir-biri ilə necə əlaqəli olduğunu görə bilir.</p>
-
-<p>Ümumi proses:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-12
-13
-14
-15
-16
-17
-18
-19
-</pre></td><td class="rouge-code"><pre>USER
-  ↓
-QR CODE
-  ↓
-ANDROID
-  ↓
-DOWNLOAD EVENT
-  ↓
-SECURITY MONITOR
-  ↓
-CASPER AI
-  ↓
-ALERT
-  ↓
-SIEM
-  ↓
-ANALYSIS
-  ↓
-DECISION
-</pre></td></tr></tbody></table></code></pre></div></div>
-
-<hr />
-
-<h1 id="-hacker-dərsləri-və-kiber-dərsləri">🎓 Hacker Dərsləri və Kiber Dərsləri</h1>
-
-<p>Kibertəhlükəsizlik öyrənən şəxsin məqsədi sadəcə hazır komandalar əzbərləmək olmamalıdır.</p>
-
-<p>Əsas suallar bunlardır:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-12
-13
-14
-15
-16
-17
-</pre></td><td class="rouge-code"><pre>Bu təhlükə necə yaranır?
-
-İstifadəçi hansı səhvi edir?
-
-Hücumçu hansı davranışdan istifadə edə bilər?
-
-Red Team bunu necə test edir?
-
-Blue Team bunu necə aşkarlayır?
-
-SIEM bunu görə bilərmi?
-
-AI hadisəni necə analiz edir?
-
-İstifadəçiyə necə xəbərdarlıq edilir?
-
-Müdafiəni necə yaxşılaşdırmaq olar?
-</pre></td></tr></tbody></table></code></pre></div></div>
-
-<p>CyberShieldy Casper laboratoriyalarının məqsədi məhz bu düşüncə modelini yaratmaqdır.</p>
-
-<hr />
-
-<h1 id="-ai--robototexnika--kibertəhlükəsizlik">🤖 AI + Robototexnika + Kibertəhlükəsizlik</h1>
-
-<p>Casper layihəsi yalnız proqram təminatı deyil.</p>
-
-<p>Layihənin əsas istiqamətlərindən biri AI-nin fiziki robot platforması ilə birləşdirilməsidir.</p>
-
-<p>Gələcək Casper:</p>
-
-<ul>
-  <li>👀 görə bilər;</li>
-  <li>👂 eşidə bilər;</li>
-  <li>🗣️ danışa bilər;</li>
-  <li>🧠 analiz edə bilər;</li>
-  <li>📱 telefonla əlaqə qura bilər;</li>
-  <li>💻 kompüterlə işləyə bilər;</li>
-  <li>📡 IoT sistemlərindən məlumat ala bilər;</li>
-  <li>🛡️ təhlükəsizlik alertlərini analiz edə bilər;</li>
-  <li>🛞 hərəkət edə bilər;</li>
-  <li>📊 təhlükəsizlik nəticələrini göstərə bilər.</li>
-</ul>
-
-<p>QR Security Test də bu böyük konseptin mobil təhlükəsizlik hissəsidir.</p>
-
-<hr />
-
-<h1 id="-gələcəyin-ai-cybersecurity-robotu">🔥 Gələcəyin AI Cybersecurity Robotu</h1>
-
-<p>CyberShieldy Casper-in ümumi konsepti:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-12
-13
-14
-15
-16
-17
-18
-19
-20
-21
-22
-23
-</pre></td><td class="rouge-code"><pre>CYBERSECURITY
-      +
-ARTIFICIAL INTELLIGENCE
-      +
-MOBILE SECURITY
-      +
-ANDROID SECURITY
-      +
-RED TEAM
-      +
-BLUE TEAM
-      +
-PURPLE TEAM
-      +
-SOC / SIEM
-      +
-IoT
-      +
-ROBOTICS
-      +
-SECURITY AUTOMATION
-      =
-CYBERSHIELDY CASPER
-</pre></td></tr></tbody></table></code></pre></div></div>
-
-<p>Casper-in məqsədi yalnız istifadəçiyə cavab vermək deyil.</p>
-
-<p>Məqsəd fiziki və rəqəmsal təhlükəsizlik sistemləri arasında <strong>analiz, koordinasiya və xəbərdarlıq qatı</strong> yaratmaqdır.</p>
-
-<hr />
-
-<h1 id="-təhlükəsiz-dizayn-prinsipləri">🔐 Təhlükəsiz Dizayn Prinsipləri</h1>
-
-<p>Casper kimi AI, mobil təhlükəsizlik və robototexnikanı birləşdirən sistemdə təhlükəsizlik əsas prioritetdir.</p>
-
-<p>Əsas prinsiplər:</p>
-
-<ul>
-  <li>yalnız sahibinə məxsus və ya icazəli sistemlərdə test;</li>
-  <li>kritik əməliyyatlardan əvvəl insan təsdiqi;</li>
-  <li>minimum permission prinsipi;</li>
-  <li>allowlist əsaslı idarəetmə;</li>
-  <li>naməlum APK-lərin avtomatik quraşdırılmaması;</li>
-  <li>təhlükəsizlik hadisələrinin loglanması;</li>
-  <li>API tokenlərinin qorunması;</li>
-  <li>şəxsi məlumatların demo məlumatlarından ayrılması;</li>
-  <li>şübhəli əməliyyatda safe-mode;</li>
-  <li>audit sisteminin saxlanması.</li>
-</ul>
-
-<blockquote>
-  <p><strong>Konsepti göstəririk. Təhlükəni öyrədirik. Müdafiəni gücləndiririk.</strong></p>
-</blockquote>
-
-<hr />
-
-<h1 id="-casper-qr-security-gələcək-i̇nkişafı">🚀 Casper QR Security Gələcək İnkişafı</h1>
-
-<p>CyberShieldy Casper QR Security sistemi gələcəkdə aşağıdakı imkanlarla genişləndirilə bilər:</p>
-
-<ul>
-  <li>🔎 QR link analizi;</li>
-  <li>🌐 domain reputation;</li>
-  <li>🔗 redirect analizi;</li>
-  <li>📦 APK hash analizi;</li>
-  <li>🛡️ malware scanner inteqrasiyası;</li>
-  <li>📱 Android permission analizi;</li>
-  <li>🧠 AI risk classification;</li>
-  <li>📊 SIEM inteqrasiyası;</li>
-  <li>🚨 real-time alert;</li>
-  <li>🗣️ səsli risk izahı;</li>
-  <li>📄 avtomatik PDF security report;</li>
-  <li>🔴 Red Team simulation;</li>
-  <li>🔵 Blue Team detection;</li>
-  <li>🟣 Purple Team workflow;</li>
-  <li>🤖 robot security alert;</li>
-  <li>👀 robot gözlərinin təhlükəyə uyğun dəyişməsi;</li>
-  <li>📲 mobil xəbərdarlıq;</li>
-  <li>🧠 AI correlation.</li>
-</ul>
-
-<hr />
-
-<h1 id="-gələcəyin-kiber-təhlükəsizlik-təhsili">🌍 Gələcəyin Kiber Təhlükəsizlik Təhsili</h1>
-
-<p>Gələcəyin kiber dərsləri yalnız terminalda kod yazmaqdan ibarət olmayacaq.</p>
-
-<p>Tələbə hadisənin tam zəncirini görə biləcək:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-12
-13
-14
-15
-</pre></td><td class="rouge-code"><pre>FİZİKİ QR CODE
-      ↓
-MOBILE DEVICE
-      ↓
-NETWORK
-      ↓
-SECURITY EVENT
-      ↓
-AI ANALYSIS
-      ↓
-SIEM
-      ↓
-ROBOT ALERT
-      ↓
-HUMAN DECISION
-</pre></td></tr></tbody></table></code></pre></div></div>
-
-<p>Bu yanaşma tələbəyə yalnız aləti deyil, <strong>təhlükəsizlik düşüncəsini</strong> öyrədir.</p>
-
-<hr />
-
-<h1 id="️-bir-qr-kod-bəzən-sadəcə-qr-kod-deyil">⚠️ Bir QR Kod Bəzən Sadəcə QR Kod Deyil</h1>
-
-<p>QR kodlar bu gün hər yerdədir:</p>
-
-<ul>
-  <li>kafedə;</li>
-  <li>restoranda;</li>
-  <li>metroda;</li>
-  <li>küçədə;</li>
-  <li>posterlərdə;</li>
-  <li>məhsulların üzərində;</li>
-  <li>email-lərdə;</li>
-  <li>sosial mediada;</li>
-  <li>tədbirlərdə.</li>
-</ul>
-
-<p>Əsas sual:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
-</pre></td><td class="rouge-code"><pre>Bu QR kod nədir?
-</pre></td></tr></tbody></table></code></pre></div></div>
-
-<p>deyil.</p>
-
-<p>Daha vacib sual:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
-</pre></td><td class="rouge-code"><pre>Bu QR kod məni hara aparır?
-</pre></td></tr></tbody></table></code></pre></div></div>
-
-<p>olmalıdır.</p>
-
-<hr />
-
-<h1 id="-yadda-saxla">🧠 Yadda Saxla</h1>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-12
-13
-14
-15
-16
-17
-</pre></td><td class="rouge-code"><pre>QR KODU GÖRDÜN
-      ↓
-MƏNBƏNİ YOXLА
-      ↓
-QR SCAN
-      ↓
-LINKİ YOXLА
-      ↓
-DOMENİ YOXLА
-      ↓
-APK GƏLİRSƏ DAYAN
-      ↓
-MƏNBƏNİ ARAŞDIR
-      ↓
-PERMISSION-LARI YOXLА
-      ↓
-SONRA QƏRAR VER
-</pre></td></tr></tbody></table></code></pre></div></div>
-
-<blockquote>
-  <p><strong>Bir neçə saniyəlik yoxlama böyük təhlükəsizlik probleminin qarşısını ala bilər.</strong></p>
-</blockquote>
-
-<hr />
-
-<h1 id="-nəticə">🌍 Nəticə</h1>
-
-<p>CyberShieldy Casper QR Scan Security Test sadəcə QR kod skan demosu deyil.</p>
-
-<p>Bu laboratoriya:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-12
-13
-14
-15
-16
-17
-18
-19
-20
-21
-22
-23
-24
-25
-</pre></td><td class="rouge-code"><pre>QR SECURITY
-+
-QUISHING
-+
-SOCIAL ENGINEERING
-+
-ANDROID SECURITY
-+
-APK SECURITY
-+
-MOBILE SECURITY
-+
-RED TEAM
-+
-BLUE TEAM
-+
-PURPLE TEAM
-+
-AI
-+
-SOC / SIEM
-+
-ROBOTICS
-+
-SECURITY AUTOMATION
-</pre></td></tr></tbody></table></code></pre></div></div>
-
-<p>mövzularını eyni təhlükəsizlik ssenarisində birləşdirir.</p>
-
-<p>Test zamanı QR kod skan edilir.</p>
-
-<p>QR kod vasitəsilə APK endirmə cəhdi yaranır.</p>
-
-<p>Casper hadisəni müəyyən edir.</p>
-
-<p>Security Alert aktivləşir.</p>
-
-<p>Casper istifadəçiyə səsli xəbərdarlıq verir.</p>
-
-<p>Və əsas təhlükəsizlik mesajı təqdim edilir:</p>
-
-<blockquote>
-  <p><strong>Tanımadığınız QR kodları skan etməyin.</strong></p>
-</blockquote>
-
-<blockquote>
-  <p><strong>Naməlum QR koddan gələn APK faylını yoxlamadan quraşdırmayın.</strong></p>
-</blockquote>
-
-<blockquote>
-  <p><strong>QR kodun görünüşünə deyil, sizi apardığı ünvana etibar edin.</strong></p>
-</blockquote>
-
-<p>CyberShieldy Casper-in məqsədi gələcəyin AI kibertəhlükəsizlik robotunu qurmaqla yanaşı, kibertəhlükəsizliyi insanlara daha vizual, interaktiv və praktiki laboratoriyalar vasitəsilə öyrətməkdir.</p>
-
-<hr />
-
-<h1 id="-oxşar-mövzular">🔗 Oxşar Mövzular</h1>
-
-<ul>
-  <li>
-    <p>📊🛡️ <a href="https://cybershieldy.com/posts/siem-nedir">SIEM nədir və necə işləyir?</a></p>
-  </li>
-  <li>
-    <p>🔴🔵 <a href="https://cybershieldy.com/posts/red-team-vs-blue-team">Red Team və Blue Team arasındakı fərqlər</a></p>
-  </li>
-  <li>
-    <p>🤖🛡️ <a href="https://cybershieldy.com/posts/ai-siem-integration">SIEM və Süni İntellekt inteqrasiyası</a></p>
-  </li>
-  <li>
-    <p>🤖📡 <a href="https://cybershieldy.com/posts/robotexnika-kiber-gelecek">IoT Security və ağıllı sistemlər</a></p>
-  </li>
-  <li>
-    <p>⚡🛡️ <a href="https://cybershieldy.com/posts/ideaspark-esp32-siem-ssh-brute-force">ESP32 ilə SIEM inteqrasiyası</a></p>
-  </li>
-  <li>
-    <p>🤖⚡ <a href="https://cybershieldy.com/posts/ai-cybersecurity-assistant">CyberShieldy Casper: AI kibertəhlükəsizlik köməkçisi</a></p>
-  </li>
-  <li>
-    <p>🤖📱 <a href="https://cybershieldy.com/posts/casper-ai-mobile-usb-security-lab">CyberShieldy Casper: Səsli Mobil İdarəetmə və USB Təhlükəsizlik Laboratoriyası</a></p>
-  </li>
-  <li>
-    <p>🤖⚔️ <a href="https://cybershieldy.com/posts/casper-ai-pentest-cybersecurity-robot">CyberShieldy Casper: Gələcəyin AI Pentest Robotu</a></p>
-  </li>
-</ul>
-
-<hr />
-
-<h1 id="-casper-qr-security-demo">🎥 Casper QR Security Demo</h1>
-
-<p>📱 <strong>Instagram Reel</strong></p>
-
-<p>https://www.instagram.com/reel/DdRZw6lNT2Y/?stkn=ZXVuNHV1d3ZqbGcw</p>
-
-<hr />
-
-<h1 id="-cybershieldy-academy">📢 CyberShieldy Academy</h1>
-
-<p><strong>Savaylov Emin</strong></p>
-
-<p><strong>🛡️ Kibertəhlükəsizlik mütəxəssisi • 🔴 Red Team • 🔵 Blue Team üzrə təlimçi</strong></p>
-
-<p><strong>🤖 CyberShieldy Casper AI Cybersecurity Robot layihəsinin müəllifi və inkişaf etdiricisi</strong></p>
-
-<p>🌐 <a href="https://cybershieldy.com">CyberShieldy.com</a></p>
-
-<p>🎥 <a href="https://www.instagram.com/reel/DdRZw6lNT2Y/?stkn=ZXVuNHV1d3ZqbGcw">CyberShieldy Casper — QR Scan Security Demo</a></p>
-
-<blockquote>
-  <p><strong>“Tanımadığınız QR kodu skan etməzdən əvvəl onun sizi hara apardığını düşünün.”</strong></p>
-</blockquote>
-
-<blockquote>
-  <p><strong>“Gələcəyin kibertəhlükəsizliyi yalnız təhlükəni bloklamaq deyil — təhlükəni istifadəçiyə vaxtında göstərmək və düzgün qərar verməsinə kömək etməkdir.”</strong></p>
-</blockquote>
-
-<blockquote>
-  <p><strong>“CyberShieldy Casper — AI, kibertəhlükəsizlik, mobil təhlükəsizlik, IoT və robototexnikanın birləşdiyi gələcəyin kiber təhlükəsizlik platformasıdır.”</strong></p>
-</blockquote>
-
-<!-- ===== CYBERSHIELDY POPUP ===== -->
-<div id="cyber-popup">
-  <div class="popup-content">
-    <p class="popup-message">
-      🎓 <strong>PULSUZ Sınaq Dərs</strong><br />
-      CyberShieldy kiber kurslarına qoşul
-    </p>
-
-    <input type="text" id="popup-name" placeholder="Ad Soyad" />
-    <input type="email" id="popup-email" placeholder="Email" />
-    <input type="tel" id="popup-phone" placeholder="Mobil nömrə" />
-
-    <div class="popup-buttons">
-      <button id="popup-join">Qeydiyyat</button>
-      <button id="popup-close">Bağla</button>
-    </div>
-  </div>
-</div>
-
-<style>
-#cyber-popup {
-  display: none;
-  position: fixed;
-  bottom: 20px;
-  left: 50%;
-  transform: translateX(-50%);
-  z-index: 99999;
-}
-
-.popup-content {
-  background: rgba(11,18,32,0.97);
-  color: #fff;
-  padding: 18px 22px;
-  border-radius: 14px;
-  text-align: center;
-  width: 340px;
-  box-shadow: 0 8px 25px rgba(0,0,0,0.6);
-  display: flex;
-  flex-direction: column;
-  gap: 10px;
-}
-
-.popup-message {
-  font-size: 15px;
-  line-height: 1.4;
-}
-
-.popup-content input {
-  width: 100%;
-  padding: 9px 10px;
-  border-radius: 6px;
-  border: none;
-  outline: none;
-  font-size: 14px;
-}
-
-.popup-buttons {
-  display: flex;
-  gap: 10px;
-  justify-content: center;
-}
-
-.popup-buttons button {
-  padding: 8px 14px;
-  border-radius: 6px;
-  border: none;
-  font-weight: bold;
-  cursor: pointer;
-}
-
-#popup-join {
-  background: #4caf50;
-  color: #fff;
-}
-
-#popup-close {
-  background: #f44336;
-  color: #fff;
-}
-</style>
-
-<script>
-(function () {
-  const POPUP_KEY = "cyberPopupLastSeen";
-  const SHOW_AFTER_DAYS = 7;
-  const SHOW_DELAY = 5000;
-
-  const popup = document.getElementById("cyber-popup");
-  if (!popup) return;
-
-  const lastSeen = localStorage.getItem(POPUP_KEY);
-  const now = Date.now();
-
-  if (lastSeen) {
-    const diffDays = (now - Number(lastSeen)) / (1000 * 60 * 60 * 24);
-    if (diffDays < SHOW_AFTER_DAYS) return;
-  }
-
-  setTimeout(function () {
-    popup.style.display = "block";
-  }, SHOW_DELAY);
-
-  document.getElementById("popup-close").onclick = function () {
-    popup.style.display = "none";
-    localStorage.setItem(POPUP_KEY, Date.now());
-  };
-
-  document.getElementById("popup-join").onclick = function () {
-    const name = document.getElementById("popup-name").value.trim();
-    const email = document.getElementById("popup-email").value.trim();
-    const phone = document.getElementById("popup-phone").value.trim();
-
-    if (!name || !email || !phone) {
-      alert("Zəhmət olmasa bütün xanaları doldurun");
-      return;
-    }
-
-    const number = "994555182523";
-    const msg =
-      "PULSUZ Sınaq Dərs Qeydiyyatı:%0A" +
-      "Ad Soyad: " + name + "%0A" +
-      "Email: " + email + "%0A" +
-      "Telefon: " + phone;
-
-    window.open("https://wa.me/" + number + "?text=" + msg, "_blank");
-
-    popup.style.display = "none";
-    localStorage.setItem(POPUP_KEY, Date.now());
-  };
-})();
-</script>
-
-<!-- ===== END CYBERSHIELDY POPUP ===== -->]]></content><author><name></name></author><category term="kibertəhlükəsizlik" /><category term="süni intellekt" /><category term="robototexnika" /><category term="mobile security" /><category term="android security" /><category term="qr security" /><category term="red team" /><category term="blue team" /><category term="security awareness" /><category term="casper ai" /><category term="casper robot" /><category term="cybershieldy" /><category term="cybersecurity" /><category term="cyber security" /><category term="kibertəhlükəsizlik" /><category term="kiber təhlükəsizlik" /><category term="qr code security" /><category term="qr security" /><category term="qr scan security" /><category term="qr phishing" /><category term="quishing" /><category term="malicious qr code" /><category term="apk security" /><category term="android apk" /><category term="android security" /><category term="mobile security" /><category term="mobile malware" /><category term="phishing" /><category term="social engineering" /><category term="artificial intelligence" /><category term="ai cybersecurity" /><category term="ai security" /><category term="ai robot" /><category term="cybersecurity robot" /><category term="cyber robot" /><category term="robototexnika" /><category term="robotics" /><category term="iot security" /><category term="hacker" /><category term="hacking" /><category term="ethical hacking" /><category term="penetration testing" /><category term="pentest" /><category term="red team" /><category term="blue team" /><category term="purple team" /><category term="soc" /><category term="siem" /><category term="threat detection" /><category term="malware detection" /><category term="cyber defense" /><category term="cyber attack" /><category term="cyber awareness" /><category term="security automation" /><category term="cyber lab" /><category term="cybersecurity lab" /><category term="cybersecurity training" /><category term="cyber education" /><category term="kiber dərsləri" /><category term="hacker dərsləri" /><category term="hacking dərsləri" /><category term="ai dərsləri" /><category term="robototexnika dərsləri" /><category term="savaylov emin" /><summary type="html"><![CDATA[CyberShieldy Casper QR Scan Security Test: naməlum QR kod skan edildikdə APK yükləmə cəhdi aşkarlanır və Casper istifadəçiyə səsli təhlükəsizlik xəbərdarlığı verir. QR phishing, APK təhlükəsizliyi, Android Security, AI Cybersecurity və robototexnika mövzusunda praktiki kibertəhlükəsizlik laboratoriyası.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://cybershieldy.com/assets/images/qr.webp" /><media:content medium="image" url="https://cybershieldy.com/assets/images/qr.webp" xmlns:media="http://search.yahoo.com/mrss/" /></entry></feed>
+<!-- ===== END CYBERSHIELDY POPUP ===== -->]]></content><author><name></name></author><category term="kibertəhlükəsizlik" /><category term="süni intellekt" /><category term="robototexnika" /><category term="ai cybersecurity" /><category term="red team" /><category term="blue team" /><category term="iot" /><category term="cyber education" /><category term="casper ai" /><category term="casper robot" /><category term="cybershieldy" /><category term="cybersecurity" /><category term="cyber security" /><category term="kibertəhlükəsizlik" /><category term="kiber təhlükəsizlik" /><category term="kiber" /><category term="hacker" /><category term="hacking" /><category term="ethical hacking" /><category term="hacker dərsləri" /><category term="hacking dərsləri" /><category term="kiber dərsləri" /><category term="kibertəhlükəsizlik dərsləri" /><category term="kiber hücum" /><category term="cyber attack" /><category term="cyber defense" /><category term="red team" /><category term="blue team" /><category term="purple team" /><category term="penetration testing" /><category term="pentest" /><category term="ai cybersecurity" /><category term="artificial intelligence" /><category term="ai robot" /><category term="cybersecurity robot" /><category term="cyber robot" /><category term="robototexnika" /><category term="robotics" /><category term="esp32" /><category term="esp32 s3" /><category term="iot security" /><category term="security automation" /><category term="soc" /><category term="siem" /><category term="cyber lab" /><category term="cybersecurity lab" /><category term="cybersecurity training" /><category term="cyber education" /><category term="savaylov emin" /><category term="cybershieldy academy" /><summary type="html"><![CDATA[CyberShieldy Casper AI Cybersecurity Robot layihəsinin yeni mərhələsi: robot başının sağ, sol və mərkəz istiqamətində idarə olunması. Savaylov Emin tərəfindən hazırlanmış Casper layihəsində süni intellekt, robototexnika, IoT, kiber təhlükəsizlik, Red Team, Blue Team, hacker dərsləri və təhlükəsizlik avtomatlaşdırması vahid eksperimental platformada birləşdirilir.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://cybershieldy.com/assets/images/casper_robot.webp" /><media:content medium="image" url="https://cybershieldy.com/assets/images/casper_robot.webp" xmlns:media="http://search.yahoo.com/mrss/" /></entry></feed>
