@@ -90,7 +90,8 @@ tags:
   - Bakı
   - Azerbaijan
   - Baku
-description: "Savaylov Eminin CASPER AI SDR laboratoriyasında PlutoSDR ilə mobil rabitə, GSM təhlükəsizliyi, RF siqnalları və zəng aktivliyinin analizi. Azərbaycanda praktiki kibertəhlükəsizlik və IT təlimləri."
+description: "SDR, PlutoSDR, GSM və mobil rabitə təhlükəsizliyi: CASPER AI ilə radio siqnallarının və test zəngi aktivliyinin monitorinqi. Savaylov Eminin Azərbaycanda praktiki kibertəhlükəsizlik və IT təlimləri."
+image: /assets/images/rf-siq.webp
 permalink: /posts/casper-ai-sdr-gsm-mobile-security-savaylov-emin
 canonical: https://cybershieldy.com/posts/casper-ai-sdr-gsm-mobile-security-savaylov-emin
 ---
@@ -295,6 +296,20 @@ CyberShieldy.com saytında kibertəhlükəsizlik, proqramlaşdırma, laboratoriy
 - 🇦🇿 Bakı, Azərbaycan
 
 **Məqsədim Azərbaycanda müasir kibertəhlükəsizlik, IT təhsili, proqramlaşdırma, süni intellekt və elektronika istiqamətlərinin praktiki tədqiqat və təlim ekosistemində inkişafına töhfə verməkdir.**
+
+---
+
+## 🔗 Oxşar məqalələr — CyberShieldy
+
+- [CASPER AI — RF Signal Detection, 433 MHz, ESP32 və CC1101](https://cybershieldy.com/posts/casper-ai-rf-signal-detection-433mhz-wireless-security)
+- [SIM Card Hacking, LTE/5G Security və CASPER AI](https://cybershieldy.com/posts/casper-ai-sim-card-hacking-mobile-security-5g)
+- [CASPER AI — Wireless Security Lab](https://cybershieldy.com/posts/casper-ai-wireless-hacking-tools-pentest)
+- [CASPER AI — RFID Card Cloning, Chameleon Ultra və RFID Security](https://cybershieldy.com/posts/casper-ai-rfid-card-cloning-chameleon-ultra-security)
+- [CASPER AI — Pentest və Cybersecurity Robot](https://cybershieldy.com/posts/casper-ai-pentest-cybersecurity-robot)
+- [EMG əzələ sensoru, ESP32 və CASPER AI](https://cybershieldy.com/posts/emg-ezele-sensoru-telefon-casper-ai-kibertehlukesizlik-robotexnika)
+- [CASPER AI — Rogue AP Detection](https://cybershieldy.com/posts/casper-ai-wifi-security-rogue-ap-detection)
+- [Red Team və Blue Team fərqləri](https://cybershieldy.com/posts/red-team-vs-blue-team)
+- [SIEM nədir?](https://cybershieldy.com/posts/siem-nedir)
 
 ---
 
