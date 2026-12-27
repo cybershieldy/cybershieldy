@@ -91,7 +91,7 @@ tags:
   - Azerbaijan
   - Baku
 description: "SDR, PlutoSDR, GSM və mobil rabitə təhlükəsizliyi: CASPER AI ilə radio siqnallarının və test zəngi aktivliyinin monitorinqi. Savaylov Eminin Azərbaycanda praktiki kibertəhlükəsizlik və IT təlimləri."
-image: /assets/images/rf-siq.webp
+image: /assets/images/sdr-pluto.webp
 permalink: /posts/casper-ai-sdr-gsm-mobile-security-savaylov-emin
 canonical: https://cybershieldy.com/posts/casper-ai-sdr-gsm-mobile-security-savaylov-emin
 ---
