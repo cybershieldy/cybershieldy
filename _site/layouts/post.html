@@ -144,93 +144,82 @@
 
   <link rel="stylesheet" href="/assets/css/custom.css">
 
-<!-- CASPER AI - CHRISTMAS FLIGHT -->
-
 <style>
 #casper-santa {
     position: fixed;
-    top: 15vh;
-    left: 0;
-    pointer-events: none;
-    z-index: 99997;
-    white-space: nowrap;
-    animation: santa-flight 20s linear infinite;
-}
-
-.santa-team {
-    display: flex;
-    align-items: center;
-    gap: 5px;
-    font-size: 75px;
-    filter: drop-shadow(0 0 10px #ffd700);
-    animation: santa-floating 2s ease-in-out infinite;
-}
-
-.santa-body {
-    position: relative;
-    width: 125px;
-    height: 140px;
-}
-
-.santa-person {
-    position: absolute;
     top: 0;
-    left: 20px;
-    font-size: 80px;
-    z-index: 2;
+    right: 5%;
+    width: 230px;
+    z-index: 99997;
+    pointer-events: none;
+    animation: santa-rope-slide 25s ease-in-out infinite;
+    transform: translateY(-115%);
 }
 
-.santa-sleigh {
+.santa-rope {
     position: absolute;
-    bottom: 0;
-    left: 0;
-    font-size: 100px;
+    width: 6px;
+    height: 120vh;
+    bottom: 87%;
+    left: 18%;
+    background: repeating-linear-gradient(
+        45deg,
+        #75491f 0px,
+        #d5a56e 5px,
+        #75491f 10px
+    );
+    border-radius: 5px;
 }
 
-.santa-gifts {
-    font-size: 50px;
-    animation: gift-bounce 1s ease-in-out infinite alternate;
+.santa-picture {
+    display: block;
+    width: 100%;
+    height: auto;
+    transform-origin: 18% 13%;
+    animation: santa-swing 4s ease-in-out infinite;
+    filter: drop-shadow(0 4px 7px #0005);
 }
 
-@keyframes santa-flight {
-    0% {
-        transform: translate(105vw, 0);
-    }
-    25% {
-        transform: translate(70vw, 8vh);
-    }
-    50% {
-        transform: translate(35vw, -5vh);
-    }
-    75% {
-        transform: translate(0, 10vh);
-    }
-    100% {
-        transform: translate(-550px, 0);
-    }
-}
-
-@keyframes santa-floating {
+@keyframes santa-rope-slide {
     0%, 100% {
-        transform: translateY(0) rotate(-3deg);
+        transform: translateY(-115%);
     }
-    50% {
-        transform: translateY(-18px) rotate(3deg);
+
+    18% {
+        transform: translateY(25vh);
+    }
+
+    30% {
+        transform: translateY(38vh);
+    }
+
+    40%, 55% {
+        transform: translateY(30vh);
+    }
+
+    75% {
+        transform: translateY(-115%);
     }
 }
 
-@keyframes gift-bounce {
-    from {
-        transform: translateY(0);
+@keyframes santa-swing {
+    0%, 100% {
+        transform: rotate(-4deg);
     }
-    to {
-        transform: translateY(-10px);
+
+    50% {
+        transform: rotate(4deg);
     }
 }
 
 @media (max-width: 768px) {
-    .santa-team {
-        zoom: 0.55;
+    #casper-santa {
+        width: 130px;
+        right: 3%;
+    }
+
+    .santa-rope {
+        width: 4px;
     }
 }
 
@@ -257,16 +246,13 @@ document.addEventListener("DOMContentLoaded", function () {
     santa.setAttribute("aria-hidden", "true");
 
     santa.innerHTML = `
-        <div class="santa-team">
-            <span>🦌🦌</span>
+        <div class="santa-rope"></div>
 
-            <div class="santa-body">
-                <span class="santa-person">🎅</span>
-                <span class="santa-sleigh">🛷</span>
-            </div>
-
-            <span class="santa-gifts">🎁🎁🎁✨</span>
-        </div>
+        <img
+            class="santa-picture"
+            src="/assets/images/santa.png"
+            alt=""
+        >
     `;
 
     document.body.appendChild(santa);
@@ -1138,93 +1124,82 @@ document.addEventListener("DOMContentLoaded", function () {
 
   <link rel="stylesheet" href="/assets/css/custom.css">
 
-<!-- CASPER AI - CHRISTMAS FLIGHT -->
-
 <style>
 #casper-santa {
     position: fixed;
-    top: 15vh;
-    left: 0;
-    pointer-events: none;
-    z-index: 99997;
-    white-space: nowrap;
-    animation: santa-flight 20s linear infinite;
-}
-
-.santa-team {
-    display: flex;
-    align-items: center;
-    gap: 5px;
-    font-size: 75px;
-    filter: drop-shadow(0 0 10px #ffd700);
-    animation: santa-floating 2s ease-in-out infinite;
-}
-
-.santa-body {
-    position: relative;
-    width: 125px;
-    height: 140px;
-}
-
-.santa-person {
-    position: absolute;
     top: 0;
-    left: 20px;
-    font-size: 80px;
-    z-index: 2;
+    right: 5%;
+    width: 230px;
+    z-index: 99997;
+    pointer-events: none;
+    animation: santa-rope-slide 25s ease-in-out infinite;
+    transform: translateY(-115%);
 }
 
-.santa-sleigh {
+.santa-rope {
     position: absolute;
-    bottom: 0;
-    left: 0;
-    font-size: 100px;
+    width: 6px;
+    height: 120vh;
+    bottom: 87%;
+    left: 18%;
+    background: repeating-linear-gradient(
+        45deg,
+        #75491f 0px,
+        #d5a56e 5px,
+        #75491f 10px
+    );
+    border-radius: 5px;
 }
 
-.santa-gifts {
-    font-size: 50px;
-    animation: gift-bounce 1s ease-in-out infinite alternate;
+.santa-picture {
+    display: block;
+    width: 100%;
+    height: auto;
+    transform-origin: 18% 13%;
+    animation: santa-swing 4s ease-in-out infinite;
+    filter: drop-shadow(0 4px 7px #0005);
 }
 
-@keyframes santa-flight {
-    0% {
-        transform: translate(105vw, 0);
-    }
-    25% {
-        transform: translate(70vw, 8vh);
-    }
-    50% {
-        transform: translate(35vw, -5vh);
-    }
-    75% {
-        transform: translate(0, 10vh);
-    }
-    100% {
-        transform: translate(-550px, 0);
-    }
-}
-
-@keyframes santa-floating {
+@keyframes santa-rope-slide {
     0%, 100% {
-        transform: translateY(0) rotate(-3deg);
+        transform: translateY(-115%);
     }
-    50% {
-        transform: translateY(-18px) rotate(3deg);
+
+    18% {
+        transform: translateY(25vh);
+    }
+
+    30% {
+        transform: translateY(38vh);
+    }
+
+    40%, 55% {
+        transform: translateY(30vh);
+    }
+
+    75% {
+        transform: translateY(-115%);
     }
 }
 
-@keyframes gift-bounce {
-    from {
-        transform: translateY(0);
+@keyframes santa-swing {
+    0%, 100% {
+        transform: rotate(-4deg);
     }
-    to {
-        transform: translateY(-10px);
+
+    50% {
+        transform: rotate(4deg);
     }
 }
 
 @media (max-width: 768px) {
-    .santa-team {
-        zoom: 0.55;
+    #casper-santa {
+        width: 130px;
+        right: 3%;
+    }
+
+    .santa-rope {
+        width: 4px;
     }
 }
 
@@ -1251,16 +1226,13 @@ document.addEventListener("DOMContentLoaded", function () {
     santa.setAttribute("aria-hidden", "true");
 
     santa.innerHTML = `
-        <div class="santa-team">
-            <span>🦌🦌</span>
+        <div class="santa-rope"></div>
 
-            <div class="santa-body">
-                <span class="santa-person">🎅</span>
-                <span class="santa-sleigh">🛷</span>
-            </div>
-
-            <span class="santa-gifts">🎁🎁🎁✨</span>
-        </div>
+        <img
+            class="santa-picture"
+            src="/assets/images/santa.png"
+            alt=""
+        >
     `;
 
     document.body.appendChild(santa);
