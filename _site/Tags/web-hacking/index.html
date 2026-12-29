@@ -171,6 +171,78 @@
   
 
   <link rel="stylesheet" href="/assets/css/custom.css">
+
+<!-- CASPER AI - Santa Animation -->
+
+<style>
+#casper-santa {
+    position: fixed;
+    bottom: 55px;
+    left: 0;
+    font-size: 52px;
+    white-space: nowrap;
+    pointer-events: none;
+    z-index: 99997;
+    animation: santa-travel 22s linear infinite;
+    filter: drop-shadow(0 0 8px #00ff99);
+}
+
+#casper-santa span {
+    display: inline-block;
+    animation: santa-bounce 0.7s ease-in-out infinite alternate;
+}
+
+@keyframes santa-travel {
+    from {
+        transform: translateX(-250px);
+    }
+    to {
+        transform: translateX(calc(100vw + 250px));
+    }
+}
+
+@keyframes santa-bounce {
+    from {
+        transform: translateY(0);
+    }
+    to {
+        transform: translateY(-8px);
+    }
+}
+
+@media (max-width: 768px) {
+    #casper-santa {
+        font-size: 35px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    #casper-santa {
+        display: none;
+    }
+}
+</style>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+    const now = new Date();
+    const month = now.getMonth();
+    const day = now.getDate();
+
+    if (!((month === 11 && day >= 25) ||
+          (month === 0 && day < 8))) return;
+
+    const santa = document.createElement("div");
+
+    santa.id = "casper-santa";
+    santa.setAttribute("aria-hidden", "true");
+    santa.innerHTML = "<span>🎅🛷🦌</span>";
+
+    document.body.appendChild(santa);
+
+});
+</script>
 </head>
 
 
