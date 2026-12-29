@@ -3,4 +3,116 @@
 
 {% include popup.html %}
 <script src="{{ '/assets/js/custom.js' | relative_url }}"></script>
+
+<!-- CASPER AI - Snow Effect -->
+
+<canvas id="snow-effect" aria-hidden="true"></canvas>
+
+<style>
+    #snow-effect {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        pointer-events: none;
+        z-index: 9999;
+    }
+</style>
+
+<script>
+(() => {
+
+    // Avtomatik aktivləşmə: 25 dekabr - 7 yanvar
+    const now = new Date();
+    const month = now.getMonth();
+    const day = now.getDate();
+
+    const snowSeason =
+        (month === 11 && day >= 25) ||
+        (month === 0 && day < 8);
+
+    if (!snowSeason) return;
+
+    if (window.matchMedia(
+        "(prefers-reduced-motion: reduce)"
+    ).matches) return;
+
+    const canvas = document.getElementById("snow-effect");
+    const ctx = canvas.getContext("2d");
+
+    if (!ctx) return;
+
+    let width;
+    let height;
+
+    function resize() {
+        width = canvas.width = window.innerWidth;
+        height = canvas.height = window.innerHeight;
+    }
+
+    resize();
+
+    window.addEventListener("resize", resize);
+
+    // Mobil cihazlar üçün optimizasiya
+    const snowCount = window.innerWidth < 768 ? 45 : 100;
+
+    const flakes = [];
+
+    for (let i = 0; i < snowCount; i++) {
+        flakes.push({
+            x: Math.random() * width,
+            y: Math.random() * height,
+            radius: Math.random() * 2.5 + 0.8,
+            speed: Math.random() * 1.5 + 0.5,
+            drift: Math.random() * 0.8 - 0.4,
+            opacity: Math.random() * 0.6 + 0.4
+        });
+    }
+
+    function snowfall() {
+
+        ctx.clearRect(0, 0, width, height);
+
+        flakes.forEach(flake => {
+
+            ctx.beginPath();
+
+            ctx.fillStyle =
+                `rgba(220, 235, 255, ${flake.opacity})`;
+
+            ctx.arc(
+                flake.x,
+                flake.y,
+                flake.radius,
+                0,
+                Math.PI * 2
+            );
+
+            ctx.fill();
+
+            flake.y += flake.speed;
+            flake.x += flake.drift;
+
+            if (flake.y > height) {
+                flake.y = -10;
+                flake.x = Math.random() * width;
+            }
+
+            if (flake.x > width) flake.x = 0;
+            if (flake.x < 0) flake.x = width;
+
+        });
+
+        requestAnimationFrame(snowfall);
+    }
+
+    snowfall();
+
+})();
+</script>
+
+<!-- CASPER AI - Snow Effect End -->
+
 </body>
