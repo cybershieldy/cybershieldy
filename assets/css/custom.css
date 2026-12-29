@@ -154,3 +154,49 @@
   font-size: 26px;
   cursor: pointer;
 }
+
+
+/* CASPER AI - SNOW EFFECT */
+
+html::before,
+html::after {
+    content: "";
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 99998;
+
+    background-image:
+        radial-gradient(3px 3px at 40px 60px, white 95%, transparent),
+        radial-gradient(2px 2px at 100px 150px, white 95%, transparent),
+        radial-gradient(4px 4px at 180px 250px, white 95%, transparent),
+        radial-gradient(2px 2px at 250px 100px, white 95%, transparent),
+        radial-gradient(3px 3px at 320px 200px, white 95%, transparent);
+
+    background-size: 350px 350px;
+    animation: casper-snow 8s linear infinite;
+    opacity: 0.85;
+    filter: drop-shadow(0 0 2px #839fbb);
+}
+
+html::after {
+    background-size: 230px 230px;
+    animation-duration: 14s;
+    opacity: 0.5;
+}
+
+@keyframes casper-snow {
+    from {
+        background-position: 0 0;
+    }
+    to {
+        background-position: 100px 700px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html::before,
+    html::after {
+        display: none;
+    }
+}
