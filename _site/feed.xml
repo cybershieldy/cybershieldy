@@ -1,4 +1,1198 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator><link href="https://cybershieldy.com/feed.xml" rel="self" type="application/atom+xml" /><link href="https://cybershieldy.com/" rel="alternate" type="text/html" /><updated>2026-12-29T12:58:49+04:00</updated><id>https://cybershieldy.com/feed.xml</id><title type="html">Cybershieldy Academy — Cybersecurity &amp;amp; Web Development Training</title><subtitle>Emin Savaylov-un rəsmi kiber təhlükəsizlik bloqu və təlimlər saytı. Red Team, Blue Team, OSCP hazırlığı, real-world pentest nümunələri və daha çoxu.</subtitle><entry><title type="html">📡 SDR və GSM təhlükəsizliyi: Mobil rabitə siqnallarının real vaxt analizi | CASPER AI — Savaylov Emin</title><link href="https://cybershieldy.com/posts/casper-ai-sdr-gsm-mobile-security-savaylov-emin" rel="alternate" type="text/html" title="📡 SDR və GSM təhlükəsizliyi: Mobil rabitə siqnallarının real vaxt analizi | CASPER AI — Savaylov Emin" /><published>2026-12-27T00:00:00+04:00</published><updated>2026-12-27T13:32:07+04:00</updated><id>https://cybershieldy.com/posts/sdr-gsm-mobil-rabite-radio-siqnal-analizi-plutosdr-casper-ai-savaylov-emin-kibertehlukesizlik</id><content type="html" xml:base="https://cybershieldy.com/posts/casper-ai-sdr-gsm-mobile-security-savaylov-emin"><![CDATA[<h1 id="-sdr-gsm-və-mobil-rabitə-təhlükəsizliyi--görünməyən-siqnallardan-rəqəmsal-kibermüdafiəyə">📡 SDR, GSM və mobil rabitə təhlükəsizliyi — Görünməyən siqnallardan rəqəmsal kibermüdafiəyə</h1>
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator><link href="https://cybershieldy.com/feed.xml" rel="self" type="application/atom+xml" /><link href="https://cybershieldy.com/" rel="alternate" type="text/html" /><updated>2027-01-02T13:09:48+04:00</updated><id>https://cybershieldy.com/feed.xml</id><title type="html">Cybershieldy Academy — Cybersecurity &amp;amp; Web Development Training</title><subtitle>Emin Savaylov-un rəsmi kiber təhlükəsizlik bloqu və təlimlər saytı. Red Team, Blue Team, OSCP hazırlığı, real-world pentest nümunələri və daha çoxu.</subtitle><entry><title type="html">🔬 CH341A Programmer, BIOS və SPI Flash Firmware Security | CASPER AI — Savaylov Emin</title><link href="https://cybershieldy.com/posts/casper-ai-ch341a-spi-flash-firmware-security-savaylov-emin" rel="alternate" type="text/html" title="🔬 CH341A Programmer, BIOS və SPI Flash Firmware Security | CASPER AI — Savaylov Emin" /><published>2027-01-02T00:00:00+04:00</published><updated>2027-01-02T00:00:00+04:00</updated><id>https://cybershieldy.com/posts/ch341a-programmer-bios-spi-flash-eeprom-firmware-hardware-security-casper-ai-savaylov-emin-kibertehlukesizlik</id><content type="html" xml:base="https://cybershieldy.com/posts/casper-ai-ch341a-spi-flash-firmware-security-savaylov-emin"><![CDATA[<h1 id="-ch341a-programmer--mikrosxemlərdən-rəqəmsal-kibermüdafiəyə">🔬 CH341A Programmer — Mikrosxemlərdən rəqəmsal kibermüdafiəyə</h1>
+
+<h3 id="-artificial-intelligence---hardware-security---firmware-analysis--️-cybersecurity">🤖 Artificial Intelligence × 🔬 Hardware Security × 💾 Firmware Analysis × 🛡️ Cybersecurity</h3>
+
+<p><strong>Müəllif: Savaylov Emin | Emin Savaylov</strong><br />
+<strong>CASPER AI Cyber Labs — Azerbaijan 🇦🇿</strong></p>
+
+<hr />
+
+<p>Kibertəhlükəsizlik dedikdə insanların əksəriyyəti kompüter şəbəkələrini, veb saytları, serverləri, zərərli proqramları və informasiya sistemlərini düşünür.</p>
+
+<p>Lakin rəqəmsal təhlükəsizlik yalnız proqram təminatından başlamır.</p>
+
+<p>Kompüterlərin anakartlarında, routerlərdə, IoT cihazlarında, avtomobil elektronikasında və müxtəlif idarəetmə sistemlərində yerləşən kiçik yaddaş mikrosxemləri müasir texnologiyaların fundamental komponentlərindəndir.</p>
+
+<p>Bu mikrosxemlərdə cihazın işləməsi üçün vacib olan firmware, konfiqurasiya məlumatları və sistem parametrləri saxlanıla bilər.</p>
+
+<p>Bəs həmin yaddaş mikrosxemləri necə işləyir? Onlarla proqramlaşdırma interfeysi vasitəsilə necə əlaqə yaradılır? Aparat səviyyəsində kibertəhlükəsizlik necə araşdırılır?</p>
+
+<p>CASPER AI Cyber Labs çərçivəsində hazırladığım <strong>CASPER AI Hardware Security Monitor</strong> layihəsində bu sualları elektronika, proqramlaşdırma, Android, Linux və süni intellekt əsaslı avtomatlaşdırma texnologiyalarını birləşdirərək araşdırıram.</p>
+
+<p><strong>Kibertəhlükəsizlik yalnız ekranda deyil. O, mikrosxemdən başlayır.</strong></p>
+
+<hr />
+
+<h2 id="-casper-ai-hardware-security--laboratoriya-nümayişi">🎬 CASPER AI Hardware Security — Laboratoriya nümayişi</h2>
+
+<table>
+  <tbody>
+    <tr>
+      <td>📲 **[Instagram Reels — Savaylov Emin</td>
+      <td>CH341A Programmer və CASPER AI Hardware Security](https://www.instagram.com/reel/Dhk7N6bhsJK/?bqrl=MXBlYzk0Yjk3ZHM3dA==)**</td>
+    </tr>
+  </tbody>
+</table>
+
+<iframe src="https://www.instagram.com/reel/Dhk7N6bhsJK/embed/" width="100%" height="700" style="border:none;overflow:hidden;border-radius:12px;max-width:540px;" loading="lazy" allowfullscreen="" title="Savaylov Emin — CASPER AI CH341A Programmer, SPI Flash və Firmware Security laboratoriyası"></iframe>
+
+<p>Bu laboratoriya nümayişində CH341A aparat proqramlayıcısı Android mobil cihazına qoşulur. Ubuntu server üzərindən USB hadisələri müşahidə edilir və təhlükəsizlik məlumatları CASPER AI sisteminə ötürülür.</p>
+
+<p>CASPER AI hadisəni müəyyənləşdirir, canlı monitorinq interfeysində göstərir və Azərbaycan dilində səsli bildiriş təqdim edir.</p>
+
+<p>Layihənin əsas məqsədi aparat proqramlaşdırma interfeyslərinin, yaddaş mikrosxemlərinin və firmware təhlükəsizliyinin praktiki şəkildə araşdırılmasıdır.</p>
+
+<hr />
+
+<h2 id="-ch341a-proqramlayıcısı-nədir">🧠 CH341A proqramlayıcısı nədir?</h2>
+
+<p>CH341A Programmer — USB interfeysi vasitəsilə uyğun elektron yaddaş mikrosxemləri ilə əlaqə yaratmağa imkan verən aparat proqramlaşdırma cihazıdır.</p>
+
+<p>Bu cihaz əsasən SPI Flash və I2C EEPROM yaddaş mikrosxemlərinin oxunması, proqramlaşdırılması, ehtiyat nüsxələrinin yaradılması və texniki diaqnostikası üçün istifadə edilir.</p>
+
+<p>Uyğun mikrosxem və proqram təminatı olduqda CH341A aşağıdakı əməliyyatları həyata keçirə bilər:</p>
+
+<ul>
+  <li>Yaddaş mikrosxeminin identifikasiyası;</li>
+  <li>İstehsalçı və model məlumatlarının müəyyənləşdirilməsi;</li>
+  <li>Firmware məlumatlarının oxunması;</li>
+  <li>Binary fayl şəklində ehtiyat nüsxəsinin yaradılması;</li>
+  <li>Yaddaş məlumatlarının müqayisə edilməsi;</li>
+  <li>Dəstəklənən mikrosxemlərin proqramlaşdırılması;</li>
+  <li>Firmware bütövlüyünün yoxlanılması;</li>
+  <li>Elektron cihazların texniki diaqnostikası;</li>
+  <li>Uyğun sistemlərin firmware bərpası.</li>
+</ul>
+
+<p>CH341A bütün elektron cihazları proqramlaşdıran universal cihaz deyil. Onun imkanları yaddaş mikrosxeminin modelindən, rabitə protokolundan, elektrik parametrlərindən və proqram təminatının dəstəyindən asılıdır.</p>
+
+<hr />
+
+<h2 id="-spi-flash-yaddaşı-nədir">💾 SPI Flash yaddaşı nədir?</h2>
+
+<p>SPI — Serial Peripheral Interface sözlərinin qısaldılmış formasıdır.</p>
+
+<p>SPI mikrokontrollerlər, prosessorlar, sensorlar və yaddaş mikrosxemləri arasında məlumat mübadiləsi üçün istifadə edilən sinxron ardıcıl rabitə interfeysidir.</p>
+
+<p>SPI Flash isə bu interfeys vasitəsilə əlaqə qurulan, elektrik enerjisi kəsildikdən sonra da məlumatları saxlaya bilən yaddaş növüdür.</p>
+
+<p>SPI Flash yaddaşlarına müxtəlif cihazlarda rast gəlmək mümkündür:</p>
+
+<ul>
+  <li>Kompüter və noutbuk anakartları;</li>
+  <li>BIOS və UEFI sistemləri;</li>
+  <li>Router və modemlər;</li>
+  <li>Şəbəkə avadanlıqları;</li>
+  <li>IP kameralar;</li>
+  <li>IoT cihazları;</li>
+  <li>Embedded sistemlər;</li>
+  <li>Sənaye idarəetmə qurğuları;</li>
+  <li>Müəyyən avtomobil elektronika modulları;</li>
+  <li>Televizor və məişət elektronika sistemləri;</li>
+  <li>Robotexnika və mikrokontroller layihələri.</li>
+</ul>
+
+<p>Bu yaddaşlar cihazın proqram kodunu, konfiqurasiya parametrlərini və digər sistem məlumatlarını saxlamaq üçün istifadə edilə bilər.</p>
+
+<hr />
+
+<h2 id="️-spi-flash-mikrosxeminin-əsas-siqnalları">⚙️ SPI Flash mikrosxeminin əsas siqnalları</h2>
+
+<p>Standart səkkiz kontaktlı SPI NOR Flash mikrosxemlərində geniş istifadə olunan kontakt konfiqurasiyası aşağıdakı kimidir:</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Pin</th>
+      <th>Siqnal</th>
+      <th>Funksiya</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1</td>
+      <td>CS</td>
+      <td>Mikrosxemin seçilməsi</td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>MISO / DO</td>
+      <td>Məlumatın mikrosxemdən çıxışı</td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>WP</td>
+      <td>Yazmadan qoruma funksiyası</td>
+    </tr>
+    <tr>
+      <td>4</td>
+      <td>GND</td>
+      <td>Ümumi elektrik xətti</td>
+    </tr>
+    <tr>
+      <td>5</td>
+      <td>MOSI / DI</td>
+      <td>Məlumatın mikrosxemə daxil olması</td>
+    </tr>
+    <tr>
+      <td>6</td>
+      <td>CLK</td>
+      <td>Sinxronizasiya siqnalı</td>
+    </tr>
+    <tr>
+      <td>7</td>
+      <td>HOLD</td>
+      <td>Müvəqqəti dayandırma funksiyası</td>
+    </tr>
+    <tr>
+      <td>8</td>
+      <td>VCC</td>
+      <td>Qidalanma gərginliyi</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>Bu kontakt düzülüşü geniş yayılmış nümunədir. Konkret mikrosxemin pinout sxemi və elektrik parametrləri istehsalçının datasheet sənədi əsasında yoxlanılmalıdır.</p>
+
+<p>Gərginlik səviyyəsinin düzgün seçilməsi aparat təhlükəsizliyi və elektronika diaqnostikasının ən vacib mərhələlərindən biridir.</p>
+
+<hr />
+
+<h2 id="-firmware-nədir">💻 Firmware nədir?</h2>
+
+<p>Firmware elektron cihazın aparat komponentlərini idarə edən aşağı səviyyəli proqram təminatıdır.</p>
+
+<p>Əməliyyat sistemindən fərqli olaraq firmware birbaşa cihazın aparat arxitekturası ilə əlaqəli ola bilər.</p>
+
+<p>Məsələn:</p>
+
+<ul>
+  <li>Kompüterdə BIOS və UEFI firmware;</li>
+  <li>Routerdə şəbəkə idarəetmə firmware-i;</li>
+  <li>Avtomobildə elektron idarəetmə modullarının proqram təminatı;</li>
+  <li>IoT cihazlarında embedded firmware;</li>
+  <li>Robotlarda sensor və mühərrik idarəetmə proqramları;</li>
+  <li>Mikrokontrollerlərdə işləyən proqram kodları.</li>
+</ul>
+
+<p>Firmware təhlükəsizliyi cihazın etibarlı şəkildə işləməsi, sistem bütövlüyünün qorunması və təhlükəsizlik risklərinin araşdırılması baxımından mühüm əhəmiyyət daşıyır.</p>
+
+<p><strong>Firmware Security — proqram təminatı ilə aparat təhlükəsizliyinin kəsişdiyi nöqtədir.</strong></p>
+
+<hr />
+
+<h2 id="-bios-uefi-eeprom-və-spi-flash-arasındakı-fərqlər">🔍 BIOS, UEFI, EEPROM və SPI Flash arasındakı fərqlər</h2>
+
+<p>Bu anlayışlar bir-biri ilə əlaqəli olsa da, eyni texnologiya deyil.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Texnologiya</th>
+      <th>Əsas funksiyası</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>BIOS</td>
+      <td>Kompüterin ilkin işə düşmə prosesini idarə edən firmware</td>
+    </tr>
+    <tr>
+      <td>UEFI</td>
+      <td>Müasir sistemlərdə ilkin yükləmə və firmware interfeysi</td>
+    </tr>
+    <tr>
+      <td>SPI</td>
+      <td>Elektron komponentlər arasında rabitə protokolu</td>
+    </tr>
+    <tr>
+      <td>SPI Flash</td>
+      <td>Enerji kəsildikdən sonra məlumatları saxlayan yaddaş</td>
+    </tr>
+    <tr>
+      <td>EEPROM</td>
+      <td>Elektrik vasitəsilə silinə və proqramlaşdırıla bilən daimi yaddaş</td>
+    </tr>
+    <tr>
+      <td>RAM</td>
+      <td>İşləmə zamanı istifadə edilən operativ yaddaş</td>
+    </tr>
+    <tr>
+      <td>Firmware</td>
+      <td>Elektron cihazın idarəedici proqram təminatı</td>
+    </tr>
+    <tr>
+      <td>JEDEC ID</td>
+      <td>Uyğun yaddaş mikrosxemlərinin identifikasiya məlumatı</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>CH341A uyğun SPI Flash mikrosxemində BIOS firmware məlumatlarını oxuya bilər. Lakin bu, bütün SPI Flash mikrosxemlərinin BIOS yaddaşı olması demək deyil.</p>
+
+<p>Eləcə də bəzi RAM modullarındakı SPD EEPROM məlumatlarının oxunması mümkün olsa da, CH341A ilə RAM-ın əsas operativ yaddaş çiplərinin oxunması eyni proses deyil.</p>
+
+<hr />
+
+<h2 id="-winbond-spi-flash--laboratoriya-tədqiqatı">🔬 Winbond SPI Flash — Laboratoriya tədqiqatı</h2>
+
+<p>Laboratoriya sınaqlarında Winbond istehsalçısına aid SPI Flash yaddaş mikrosxemləri üzərində identifikasiya və rabitə yoxlamaları həyata keçirildi.</p>
+
+<p>Araşdırılan modellərdən biri <strong>Winbond W25Q80BV</strong> yaddaş mikrosxemidir.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Parametr</th>
+      <th>Texniki göstərici</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>İstehsalçı</td>
+      <td>Winbond</td>
+    </tr>
+    <tr>
+      <td>Model</td>
+      <td>W25Q80BV</td>
+    </tr>
+    <tr>
+      <td>Yaddaş texnologiyası</td>
+      <td>SPI NOR Flash</td>
+    </tr>
+    <tr>
+      <td>Yaddaş tutumu</td>
+      <td>8 Mbit / 1 MiB</td>
+    </tr>
+    <tr>
+      <td>Qidalanma gərginliyi</td>
+      <td>2.7–3.6 V</td>
+    </tr>
+    <tr>
+      <td>Rabitə interfeysi</td>
+      <td>SPI</td>
+    </tr>
+    <tr>
+      <td>Tipik səhifə ölçüsü</td>
+      <td>256 bayt</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>Bu tip yaddaş mikrosxemləri müxtəlif elektron sistemlərdə proqram təminatı və konfiqurasiya məlumatlarının saxlanılması üçün istifadə edilə bilər.</p>
+
+<p>Laboratoriya prosesində multimetrlə gərginliyin ölçülməsi, kontaktların yoxlanılması və proqramlaşdırma interfeysinin diaqnostikası həyata keçirildi.</p>
+
+<p>Aparat səviyyəsində araşdırmalar zamanı hər uğursuz nəticə də qiymətli texniki məlumatdır. Çünki düzgün diaqnostika problemlərin səbəbini müəyyənləşdirməkdən başlayır.</p>
+
+<hr />
+
+<h2 id="-ch341a-proqramlayıcısının-əlavə-aksesuarları">🧰 CH341A proqramlayıcısının əlavə aksesuarları</h2>
+
+<p>Müxtəlif yaddaş mikrosxemləri ilə işləmək üçün aparat proqramlayıcısına əlavə adapterlər qoşula bilər.</p>
+
+<h3 id="-soic8-test-clip">🔌 SOIC8 Test Clip</h3>
+
+<p>Uyğun səkkiz kontaktlı yaddaş mikrosxemlərinə lövhə üzərindən qoşulmaq üçün istifadə olunan test sıxacıdır.</p>
+
+<p>Bəzi hallarda mikrosxemi anakartdan ayırmadan əlaqə yaratmağa imkan verir. Lakin lövhədəki digər komponentlər rabitəyə və qidalanmaya təsir edə bilər.</p>
+
+<h3 id="-18v-adapter">⚡ 1.8V Adapter</h3>
+
+<p>Aşağı gərginliklə işləyən uyğun yaddaş mikrosxemləri üçün nəzərdə tutulmuş gərginlik və məntiq səviyyəsi adapteridir.</p>
+
+<h3 id="-sop8-socket-adapter">🔬 SOP8 Socket Adapter</h3>
+
+<p>Anakartdan ayrılmış uyğun SMD yaddaş mikrosxemlərinin proqramlayıcıya lehimsiz qoşulması üçün istifadə olunur.</p>
+
+<h3 id="-multimetr">🧪 Multimetr</h3>
+
+<p>Gərginliyin, müqavimətin və elektrik əlaqələrinin yoxlanılması üçün laboratoriyanın əsas diaqnostika alətlərindən biridir.</p>
+
+<h3 id="-usb-otg-adapter">📱 USB OTG Adapter</h3>
+
+<p>CH341A aparat proqramlayıcısının uyğun Android mobil cihazına qoşulmasına imkan verir.</p>
+
+<hr />
+
+<h2 id="️-casper-ai-hardware-security-laboratoriyasının-texnoloji-arxitekturası">⚙️ CASPER AI Hardware Security laboratoriyasının texnoloji arxitekturası</h2>
+
+<p>CASPER AI Hardware Security Monitor layihəsində bir neçə müstəqil texnologiya vahid laboratoriya konseptində birləşdirildi.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Komponent</th>
+      <th>Layihədə rolu</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>CH341A Programmer</td>
+      <td>Yaddaş mikrosxemləri ilə aparat rabitəsi</td>
+    </tr>
+    <tr>
+      <td>Winbond SPI Flash</td>
+      <td>Firmware yaddaşının tədqiqi</td>
+    </tr>
+    <tr>
+      <td>Samsung Android</td>
+      <td>Mobil USB Host</td>
+    </tr>
+    <tr>
+      <td>USB OTG</td>
+      <td>Aparat bağlantısı</td>
+    </tr>
+    <tr>
+      <td>AndroProgX</td>
+      <td>SPI və EEPROM proqramlaşdırma interfeysi</td>
+    </tr>
+    <tr>
+      <td>Termux</td>
+      <td>Android üzərində Linux terminal mühiti</td>
+    </tr>
+    <tr>
+      <td>Ubuntu</td>
+      <td>Mərkəzi monitorinq sistemi</td>
+    </tr>
+    <tr>
+      <td>Python</td>
+      <td>Hadisələrin avtomatik emalı</td>
+    </tr>
+    <tr>
+      <td>ADB</td>
+      <td>Android USB məlumatlarının monitorinqi</td>
+    </tr>
+    <tr>
+      <td>SSH</td>
+      <td>Sistemlərarası məlumat ötürülməsi</td>
+    </tr>
+    <tr>
+      <td>TCP/IP</td>
+      <td>Proqramlaşdırma körpüsü</td>
+    </tr>
+    <tr>
+      <td>JSON</td>
+      <td>Strukturlaşdırılmış hadisə məlumatları</td>
+    </tr>
+    <tr>
+      <td>CASPER AI</td>
+      <td>Avtomatlaşdırma və səsli bildirişlər</td>
+    </tr>
+    <tr>
+      <td>Samsung Galaxy A57</td>
+      <td>CASPER AI səsli interfeysi</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>Layihədə mobil telefon sadəcə ekran rolunu oynamır. Android cihazı aparat proqramlayıcısı ilə Linux monitorinq sistemi arasında əlaqə yaradan mobil texnoloji platformaya çevrilir.</p>
+
+<hr />
+
+<h2 id="-android-linux-və-ch341a-inteqrasiyası">📡 Android, Linux və CH341A inteqrasiyası</h2>
+
+<p>Ənənəvi proqramlayıcıların istifadəsində əsasən fərdi kompüter və xüsusi proqram təminatından istifadə edilir.</p>
+
+<p>CASPER AI laboratoriyasında isə fərqli arxitektura sınaqdan keçirildi.</p>
+
+<p>Aparat proqramlayıcısı Android mobil cihazına USB OTG vasitəsilə qoşulur. Android üzərində işləyən proqramlaşdırma interfeysi USB bağlantısını idarə edir.</p>
+
+<p>Ubuntu sistemi isə Android cihazındakı USB hadisələrini monitorinq edir və uyğun TCP körpüsü vasitəsilə SPI identifikasiya sorğuları göndərə bilir.</p>
+
+<p>Məlumat axınının ümumi arxitekturası:</p>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+</pre></td><td class="rouge-code"><pre>┌─────────────────────────────┐
+│      SPI FLASH MEMORY       │
+│        Firmware Chip        │
+└──────────────┬──────────────┘
+               │
+          SPI Interface
+               │
+┌──────────────▼──────────────┐
+│      CH341A PROGRAMMER      │
+└──────────────┬──────────────┘
+               │
+             USB OTG
+               │
+┌──────────────▼──────────────┐
+│       ANDROID DEVICE        │
+│     AndroProgX / Termux     │
+└──────────────┬──────────────┘
+               │
+          TCP / ADB / SSH
+               │
+┌──────────────▼──────────────┐
+│      UBUNTU CYBER LAB       │
+│    Python Event Monitor     │
+└──────────────┬──────────────┘
+               │
+          Event / API
+               │
+┌──────────────▼──────────────┐
+│         CASPER AI           │
+│    Hardware Security AI     │
+│    Voice Alert &amp; Monitor    │
+└─────────────────────────────┘
+</pre></td></tr></tbody></table></code></pre></div></div>
+
+<p>Bu arxitektura aparat hadisələrini mərkəzləşdirilmiş təhlükəsizlik monitorinqi ilə əlaqələndirməyə imkan verir.</p>
+
+<p><strong>Hardware + Android + Linux + Networking + Python + AI.</strong></p>
+
+<hr />
+
+<h2 id="-casper-ai--aparat-hadisələrindən-təhlükəsizlik-telemetriyasına">🤖 CASPER AI — Aparat hadisələrindən təhlükəsizlik telemetriyasına</h2>
+
+<p>CASPER AI Hardware Security Monitor sisteminin əsas funksiyalarından biri xarici aparat cihazının qoşulmasını avtomatik müəyyənləşdirməkdir.</p>
+
+<p>CH341A USB proqramlayıcısı qoşulduqda sistem cihazın USB identifikasiya parametrlərini müşahidə edir.</p>
+
+<p>Laboratoriyada müəyyən edilən USB identifikatorları:</p>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
+2
+3
+4
+</pre></td><td class="rouge-code"><pre>Device: CH341A Programmer
+Vendor ID: 1A86
+Product ID: 5512
+USB Detection: Successful
+</pre></td></tr></tbody></table></code></pre></div></div>
+
+<p>Python əsaslı monitorinq proqramı hadisəni qeydə alır və CASPER AI səsli bildiriş interfeysinə ötürür.</p>
+
+<p>Android üzərində Termux terminalı vasitəsilə canlı hadisə axını təqdim edilir.</p>
+
+<h3 id="️-casper-ai-live-hardware-monitor">🖥️ CASPER AI Live Hardware Monitor</h3>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+</pre></td><td class="rouge-code"><pre>========================================
+          C A S P E R   A I
+      HARDWARE SECURITY CENTER
+========================================
+
+SYSTEM      : ONLINE
+USB         : DETECTED
+PROGRAMMER  : CH341A
+VID         : 1A86
+PID         : 5512
+INTERFACE   : SPI / USB
+MONITORING  : ACTIVE
+JEDEC       : PENDING
+
+========================================
+           LIVE EVENT STREAM
+========================================
+
+[SYSTEM] Monitoring activated
+[USB] CH341A programmer detected
+[SPI] Identification requested
+[AI] Voice notification triggered
+
+========================================
+         CASPER CYBER LABS
+         BY EMIN SAVAYLOV
+========================================
+</pre></td></tr></tbody></table></code></pre></div></div>
+
+<p>Bu interfeys aparat səviyyəsində baş verən hadisələrin daha aydın və strukturlaşdırılmış şəkildə təqdim olunmasına xidmət edir.</p>
+
+<hr />
+
+<h2 id="-azərbaycan-dilində-avtomatik-səsli-bildirişlər">🔊 Azərbaycan dilində avtomatik səsli bildirişlər</h2>
+
+<p>CASPER AI sistemində aparat proqramlayıcısının aşkarlanması səsli bildiriş mexanizmi ilə inteqrasiya edilib.</p>
+
+<p>USB hadisəsi qeydə alındıqda sistem Azərbaycan dilində aşağıdakı məzmunda məlumat təqdim edir:</p>
+
+<blockquote>
+  <p>Diqqət! CH341A aparat proqramlaşdırma interfeysi uğurla aşkarlandı. USB identifikasiya parametrləri təsdiqləndi. SPI rabitə kanalına firmware identifikasiya sorğusu göndərilir. CASPER AI Hardware Security Monitor, versiya bir nöqtə sıfır. Real vaxt rejimində aparat təhlükəsizliyi monitorinqi aktivdir.</p>
+</blockquote>
+
+<p>Səsli bildirişlər laboratoriya nümayişində texniki hadisələrin istifadəçi üçün daha anlaşıqlı olmasını təmin edir.</p>
+
+<p>Sistemin demo ssenarilərində simulyasiya edilən nəticələr real ölçmə və təsdiqlənmiş oxuma nəticələrindən ayrı qiymətləndirilir.</p>
+
+<hr />
+
+<h2 id="-real-laboratoriya-nəticələri">📊 Real laboratoriya nəticələri</h2>
+
+<p>Aparılan ilkin sınaqlarda aşağıdakı nəticələr əldə edildi:</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Test</th>
+      <th>Nəticə</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Android USB OTG bağlantısı</td>
+      <td>Uğurlu</td>
+    </tr>
+    <tr>
+      <td>CH341A USB identifikasiyası</td>
+      <td>Uğurlu</td>
+    </tr>
+    <tr>
+      <td>Ubuntu üzərindən Android monitorinqi</td>
+      <td>Uğurlu</td>
+    </tr>
+    <tr>
+      <td>Termux canlı hadisə interfeysi</td>
+      <td>Uğurlu</td>
+    </tr>
+    <tr>
+      <td>TCP SPI körpüsü ilə əlaqə</td>
+      <td>Uğurlu</td>
+    </tr>
+    <tr>
+      <td>CASPER AI inteqrasiyası</td>
+      <td>Uğurlu</td>
+    </tr>
+    <tr>
+      <td>Azərbaycan dilində səsli bildiriş</td>
+      <td>Uğurlu</td>
+    </tr>
+    <tr>
+      <td>JEDEC ID yoxlanılması</td>
+      <td>Əlavə diaqnostika tələb edir</td>
+    </tr>
+    <tr>
+      <td>Tam firmware dump</td>
+      <td>Hələ təsdiqlənməyib</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>İlkin SPI identifikasiya sorğularında yaddaş mikrosxemindən etibarlı JEDEC cavabı alınmadı.</p>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
+2
+</pre></td><td class="rouge-code"><pre>SPI Response: FF FF FF
+Chip Identification: Unconfirmed
+</pre></td></tr></tbody></table></code></pre></div></div>
+
+<p>Bu nəticə kontakt, elektrik qidalanması, rabitə siqnalları və ya anakart üzərindəki digər komponentlərin təsiri ilə əlaqəli ola bilər.</p>
+
+<p>Proqramlayıcının USB səviyyəsində aşkarlanması ilə yaddaş mikrosxeminin uğurla identifikasiya edilməsi fərqli texniki mərhələlərdir.</p>
+
+<p>Layihənin növbəti mərhələsi etibarlı firmware ehtiyat nüsxəsinin yaradılması və oxunan məlumatların bütövlüyünün yoxlanılmasıdır.</p>
+
+<hr />
+
+<h2 id="️-hardware-security-nədir">🛡️ Hardware Security nədir?</h2>
+
+<p>Hardware Security — elektron cihazların və aparat komponentlərinin təhlükəsizliyini araşdıran kibertəhlükəsizlik istiqamətidir.</p>
+
+<p>Bu sahə ənənəvi şəbəkə təhlükəsizliyindən fərqli olaraq fiziki cihazların, yaddaş mikrosxemlərinin, prosessorların, sensorların və embedded sistemlərin təhlükəsizlik xüsusiyyətlərini öyrənir.</p>
+
+<p>Əsas tədqiqat istiqamətləri:</p>
+
+<ul>
+  <li>Embedded Systems Security;</li>
+  <li>Firmware Security;</li>
+  <li>BIOS və UEFI Security;</li>
+  <li>USB Device Security;</li>
+  <li>IoT Security;</li>
+  <li>Hardware Reverse Engineering;</li>
+  <li>Secure Boot;</li>
+  <li>Firmware Integrity;</li>
+  <li>PCB və elektron komponentlərin analizi;</li>
+  <li>Aparat səviyyəsində təhlükəsizlik monitorinqi.</li>
+</ul>
+
+<p>Hardware Security müasir kibertəhlükəsizlik mütəxəssisləri üçün proqram təminatı ilə aparat təminatı arasındakı əlaqəni anlamağa kömək edir.</p>
+
+<hr />
+
+<h2 id="-hardware-security-və-red-team">🔴 Hardware Security və Red Team</h2>
+
+<p>Red Team mütəxəssisləri təşkilatların və sistemlərin təhlükəsizlik səviyyəsini icazəli testlər vasitəsilə qiymətləndirirlər.</p>
+
+<p>Hardware Security Red Team istiqamətində fiziki cihazların və embedded sistemlərin təhlükəsizlik arxitekturasının araşdırılmasına imkan verir.</p>
+
+<p>Bu istiqamətdə öyrənilən mövzular:</p>
+
+<ul>
+  <li>Aparat interfeyslərinin təhlükəsizlik qiymətləndirilməsi;</li>
+  <li>Firmware arxitekturasının analizi;</li>
+  <li>Embedded sistemlərin təhlükəsizlik mexanizmləri;</li>
+  <li>Fiziki giriş riskləri;</li>
+  <li>IoT cihazlarının təhlükəsizlik testləri;</li>
+  <li>Təhlükəsiz yükləmə mexanizmləri;</li>
+  <li>Firmware konfiqurasiyasının qiymətləndirilməsi.</li>
+</ul>
+
+<p>Bütün praktiki testlər yalnız şəxsi laboratoriya cihazları və ya sahibinin açıq icazə verdiyi sistemlər üzərində həyata keçirilməlidir.</p>
+
+<hr />
+
+<h2 id="-hardware-security-və-blue-team">🔵 Hardware Security və Blue Team</h2>
+
+<p>Blue Team istiqamətində əsas məqsəd sistemlərin qorunması, təhlükəsizlik hadisələrinin aşkarlanması və risklərin azaldılmasıdır.</p>
+
+<p>Aparat təhlükəsizliyi Blue Team üçün aşağıdakı mövzularda əhəmiyyətlidir:</p>
+
+<ul>
+  <li>Xarici USB cihazlarının aşkarlanması;</li>
+  <li>İcazəsiz aparat dəyişikliklərinin müəyyənləşdirilməsi;</li>
+  <li>Firmware bütövlüyünün monitorinqi;</li>
+  <li>Təhlükəsizlik hadisələrinin qeydə alınması;</li>
+  <li>Mərkəzləşdirilmiş monitorinq;</li>
+  <li>Təhlükəsizlik xəbərdarlıqlarının avtomatlaşdırılması;</li>
+  <li>Digital Forensics;</li>
+  <li>Incident Response;</li>
+  <li>Təhlükəsizlik telemetriyasının analizi.</li>
+</ul>
+
+<p>CASPER AI Hardware Security Monitor bu yanaşmada USB və aparat hadisələrinin real vaxt monitorinqinə fokuslanır.</p>
+
+<p>Gələcək inkişaf mərhələlərində bu məlumatlar SIEM, SOC və SOAR sistemləri ilə əlaqələndirilə bilər.</p>
+
+<p><strong>Detect. Analyze. Respond. Defend.</strong></p>
+
+<hr />
+
+<h2 id="-web-penetration-testing-və-hardware-pentesting-arasındakı-fərq">🌐 Web Penetration Testing və Hardware Pentesting arasındakı fərq</h2>
+
+<p>Kibertəhlükəsizlik müxtəlif texnoloji istiqamətləri özündə birləşdirən geniş sahədir.</p>
+
+<p>Web Penetration Testing veb tətbiqlərin, API sistemlərinin, serverlərin və veb arxitekturaların təhlükəsizliyinin qiymətləndirilməsinə fokuslanır.</p>
+
+<p>Hardware Pentesting isə fiziki cihazların, firmware proqram təminatının, elektron interfeyslərin və embedded sistemlərin təhlükəsizlik xüsusiyyətlərini araşdırır.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Web Penetration Testing</th>
+      <th>Hardware Security</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Veb tətbiqlər</td>
+      <td>Elektron cihazlar</td>
+    </tr>
+    <tr>
+      <td>HTTP və HTTPS</td>
+      <td>SPI, I2C və UART</td>
+    </tr>
+    <tr>
+      <td>API Security</td>
+      <td>Firmware Security</td>
+    </tr>
+    <tr>
+      <td>Web Authentication</td>
+      <td>Hardware Authentication</td>
+    </tr>
+    <tr>
+      <td>Veb zəifliklərinin analizi</td>
+      <td>Aparat təhlükəsizliyinin analizi</td>
+    </tr>
+    <tr>
+      <td>Server təhlükəsizliyi</td>
+      <td>Embedded Systems Security</td>
+    </tr>
+    <tr>
+      <td>Application Security</td>
+      <td>Physical Device Security</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>CH341A birbaşa veb saytların təhlükəsizlik testini həyata keçirən cihaz deyil. O, uyğun yaddaş mikrosxemləri ilə işləmək üçün aparat proqramlaşdırma interfeysidir.</p>
+
+<p>Lakin peşəkar kibertəhlükəsizlik mütəxəssisinin həm proqram təminatı, həm şəbəkə, həm də aparat təhlükəsizliyi haqqında biliklərə sahib olması mühüm üstünlükdür.</p>
+
+<hr />
+
+<h2 id="-avtomobil-elektronikası-və-firmware-təhlükəsizliyi">🚗 Avtomobil elektronikası və firmware təhlükəsizliyi</h2>
+
+<p>Müasir avtomobillərdə müxtəlif funksiyaları idarə edən elektron idarəetmə modulları mövcuddur.</p>
+
+<p>Bu sistemlərdə mikrokontrollerlər, yaddaş mikrosxemləri, sensorlar və firmware proqram təminatı istifadə edilir.</p>
+
+<p>Automotive Cybersecurity sahəsində aşağıdakı istiqamətlər araşdırılır:</p>
+
+<ul>
+  <li>Electronic Control Unit — ECU;</li>
+  <li>Embedded Systems Security;</li>
+  <li>Automotive Firmware Security;</li>
+  <li>Sensor məlumatlarının təhlükəsizliyi;</li>
+  <li>CAN Bus təhlükəsizlik arxitekturası;</li>
+  <li>Elektron idarəetmə sistemlərinin bütövlüyü;</li>
+  <li>Təhlükəsiz proqram yeniləmələri;</li>
+  <li>Avtomobil şəbəkələrinin müdafiəsi.</li>
+</ul>
+
+<p>CH341A müəyyən avtomobil elektronika modullarında istifadə olunan uyğun SPI Flash və EEPROM mikrosxemləri ilə işləyə bilər.</p>
+
+<p>Lakin bütün ECU sistemləri bu proqramlayıcı tərəfindən dəstəklənmir. Avtomobilin təhlükəsizlik baxımından kritik modullarına müdaxilə xüsusi avadanlıq, texniki bilik və müvafiq icazə tələb edir.</p>
+
+<hr />
+
+<h2 id="-robotexnika-elektronika-və-süni-intellekt">🤖 Robotexnika, elektronika və süni intellekt</h2>
+
+<p>CASPER AI Cyber Labs layihəsinin əsas ideyası müxtəlif mühəndislik istiqamətlərini vahid texnoloji ekosistemdə birləşdirməkdir.</p>
+
+<p>Bu istiqamətlərə aşağıdakılar daxildir:</p>
+
+<ul>
+  <li>Artificial Intelligence;</li>
+  <li>Cybersecurity;</li>
+  <li>Robotics;</li>
+  <li>Elektronika;</li>
+  <li>Embedded Systems;</li>
+  <li>IoT;</li>
+  <li>ESP32;</li>
+  <li>Mikrokontrollerlər;</li>
+  <li>RF Security;</li>
+  <li>SDR texnologiyaları;</li>
+  <li>Linux və Python;</li>
+  <li>Şəbəkə təhlükəsizliyi;</li>
+  <li>API inteqrasiyaları;</li>
+  <li>Təhlükəsizlik avtomatlaşdırması.</li>
+</ul>
+
+<p>Robotexnika və kibertəhlükəsizlik müasir texnologiyalarda getdikcə daha çox əlaqələnən iki sahədir.</p>
+
+<p>Robotun sensorları, idarəetmə proqramı, rabitə interfeysləri və yaddaş sistemləri onun texnoloji arxitekturasının bir hissəsidir. Həmin komponentlərin təhlükəsizliyi də sistemin ümumi etibarlılığına təsir edir.</p>
+
+<p>CASPER AI bu texnologiyaların praktiki laboratoriya şəraitində birləşdirilməsi məqsədilə inkişaf etdirilir.</p>
+
+<hr />
+
+<h2 id="-azərbaycanda-kibertəhlükəsizlik-kursları-və-praktiki-it-təlimləri">🇦🇿 Azərbaycanda kibertəhlükəsizlik kursları və praktiki IT təlimləri</h2>
+
+<p>Azərbaycanda kibertəhlükəsizlik, Ethical Hacking, proqramlaşdırma, süni intellekt və robotexnika sahələrinin öyrənilməsi müasir texnoloji inkişaf baxımından mühüm əhəmiyyət daşıyır.</p>
+
+<p>CyberShieldy və CASPER AI Cyber Labs çərçivəsində nəzəri biliklərin praktiki laboratoriya təcrübəsi ilə birləşdirilməsinə xüsusi diqqət yetirilir.</p>
+
+<p>Tədris və tədqiqat istiqamətləri:</p>
+
+<h3 id="-red-team-və-ethical-hacking">🔴 Red Team və Ethical Hacking</h3>
+
+<ul>
+  <li>Ethical Hacking;</li>
+  <li>Web Penetration Testing;</li>
+  <li>Network Penetration Testing;</li>
+  <li>Linux Security;</li>
+  <li>Kali Linux;</li>
+  <li>Web Application Security;</li>
+  <li>API Security;</li>
+  <li>Hardware Security;</li>
+  <li>Wireless Security;</li>
+  <li>IoT Security.</li>
+</ul>
+
+<h3 id="-blue-team-və-kibermüdafiə">🔵 Blue Team və kibermüdafiə</h3>
+
+<ul>
+  <li>SOC Analyst;</li>
+  <li>SIEM sistemləri;</li>
+  <li>Wazuh;</li>
+  <li>Security Monitoring;</li>
+  <li>Incident Response;</li>
+  <li>Threat Hunting;</li>
+  <li>Digital Forensics;</li>
+  <li>Malware Analysis;</li>
+  <li>Network Defense;</li>
+  <li>Security Automation.</li>
+</ul>
+
+<h3 id="-proqramlaşdırma-və-süni-intellekt">🤖 Proqramlaşdırma və süni intellekt</h3>
+
+<ul>
+  <li>Python proqramlaşdırma;</li>
+  <li>Linux sistemləri;</li>
+  <li>API inteqrasiyaları;</li>
+  <li>AI Automation;</li>
+  <li>Süni intellekt əsaslı təhlükəsizlik sistemləri;</li>
+  <li>Robotexnika;</li>
+  <li>Elektronika;</li>
+  <li>ESP32 və IoT layihələri;</li>
+  <li>Hardware və Embedded Systems.</li>
+</ul>
+
+<p>Azərbaycanda və Bakıda kibertəhlükəsizlik dərsləri, praktiki IT təlimləri, Red Team, Blue Team və Ethical Hacking sahələri ilə maraqlanan şəxslər CyberShieldy platformasından layihələr və tədris istiqamətləri haqqında məlumat əldə edə bilərlər.</p>
+
+<p>🌐 <strong><a href="https://cybershieldy.com">CyberShieldy — Kibertəhlükəsizlik və IT təlimləri</a></strong></p>
+
+<hr />
+
+<h2 id="-tez-tez-verilən-suallar--ch341a-və-firmware-security">❓ Tez-tez verilən suallar — CH341A və Firmware Security</h2>
+
+<h3 id="ch341a-programmer-nə-üçün-istifadə-olunur">CH341A Programmer nə üçün istifadə olunur?</h3>
+
+<p>CH341A uyğun SPI Flash və I2C EEPROM yaddaş mikrosxemlərinin oxunması, proqramlaşdırılması, ehtiyat nüsxələrinin yaradılması və texniki diaqnostikası üçün istifadə edilir.</p>
+
+<h3 id="ch341a-ilə-bios-oxumaq-mümkündürmü">CH341A ilə BIOS oxumaq mümkündürmü?</h3>
+
+<p>Bəli. BIOS firmware-i uyğun və dəstəklənən SPI Flash mikrosxemində saxlanılırsa, düzgün elektrik parametrləri və proqramlaşdırma interfeysi vasitəsilə oxuna bilər.</p>
+
+<h3 id="spi-flash-nədir">SPI Flash nədir?</h3>
+
+<p>SPI Flash — məlumatları enerji kəsildikdən sonra da saxlayan və SPI rabitə interfeysi vasitəsilə əlaqə qurulan yaddaş texnologiyasıdır.</p>
+
+<h3 id="firmware-nə-deməkdir">Firmware nə deməkdir?</h3>
+
+<p>Firmware elektron cihazın aparat komponentlərinin işləməsini təmin edən aşağı səviyyəli proqram təminatıdır.</p>
+
+<h3 id="eeprom-və-spi-flash-eyni-yaddaş-növüdürmü">EEPROM və SPI Flash eyni yaddaş növüdürmü?</h3>
+
+<p>Hər ikisi daimi yaddaş texnologiyasıdır. Lakin onların yaddaş arxitekturası, silinmə və proqramlaşdırma xüsusiyyətləri fərqlənə bilər.</p>
+
+<h3 id="ch341a-android-telefona-qoşula-bilərmi">CH341A Android telefona qoşula bilərmi?</h3>
+
+<p>Bəli. USB Host və OTG funksiyasını dəstəkləyən uyğun Android cihazında müvafiq proqram təminatı vasitəsilə CH341A ilə əlaqə yaratmaq mümkündür.</p>
+
+<h3 id="ch341a-ilə-avtomobil-beynini-proqramlaşdırmaq-mümkündürmü">CH341A ilə avtomobil beynini proqramlaşdırmaq mümkündürmü?</h3>
+
+<p>Bəzi avtomobil elektronika modullarındakı uyğun yaddaş mikrosxemləri ilə işləmək mümkündür. Lakin CH341A bütün ECU sistemləri üçün universal proqramlayıcı deyil.</p>
+
+<h3 id="jedec-id-nədir">JEDEC ID nədir?</h3>
+
+<p>JEDEC ID uyğun yaddaş mikrosxemlərinin istehsalçısını və cihaz identifikasiyasını müəyyənləşdirməyə kömək edən məlumatdır.</p>
+
+<h3 id="hardware-hacking-nədir">Hardware Hacking nədir?</h3>
+
+<p>Hardware Hacking elektron cihazların aparat arxitekturasının, interfeyslərinin və işləmə prinsiplərinin araşdırılmasını əhatə edən texniki istiqamətdir. Təhlükəsizlik testləri icazəli laboratoriya şəraitində həyata keçirilməlidir.</p>
+
+<h3 id="hardware-security-öyrənmək-üçün-elektronika-bilmək-lazımdırmı">Hardware Security öyrənmək üçün elektronika bilmək lazımdırmı?</h3>
+
+<p>Elektronika, elektrik ölçmələri, rəqəmsal məntiq, rabitə protokolları, Linux və proqramlaşdırma bilikləri bu sahənin öyrənilməsində mühüm üstünlükdür.</p>
+
+<h3 id="casper-ai-layihəsinin-müəllifi-kimdir">CASPER AI layihəsinin müəllifi kimdir?</h3>
+
+<p>CASPER AI Cyber Labs layihəsinin müəllifi Savaylov Emindir. Layihə kibertəhlükəsizlik, süni intellekt, elektronika, robotexnika və təhlükəsizlik avtomatlaşdırması istiqamətlərini birləşdirir.</p>
+
+<h3 id="azərbaycanda-kibertəhlükəsizlik-təlimləri-haqqında-haradan-məlumat-almaq-olar">Azərbaycanda kibertəhlükəsizlik təlimləri haqqında haradan məlumat almaq olar?</h3>
+
+<p>CyberShieldy.com platformasında kibertəhlükəsizlik, Red Team, Blue Team, Ethical Hacking, proqramlaşdırma və praktiki laboratoriya layihələri haqqında məlumat əldə etmək mümkündür.</p>
+
+<hr />
+
+<h2 id="-müəllif-haqqında--savaylov-emin--emin-savaylov">👨‍💻 Müəllif haqqında — Savaylov Emin | Emin Savaylov</h2>
+
+<p>🇦🇿 <strong>Savaylov Emin — Azərbaycan</strong></p>
+
+<ul>
+  <li>🛡️ Kibertəhlükəsizlik mütəxəssisi</li>
+  <li>🔴 Red Team üzrə təlimçi</li>
+  <li>🔵 Blue Team üzrə təlimçi</li>
+  <li>🌐 Web Penetration Testing</li>
+  <li>🔬 Hardware Security Research</li>
+  <li>💻 Software Development</li>
+  <li>🧠 Artificial Intelligence</li>
+  <li>🤖 Robotexnika və elektronika</li>
+  <li>⚙️ Cybersecurity Automation</li>
+  <li>🚀 CASPER AI Cyber Labs layihəsinin müəllifi</li>
+  <li>🌍 CyberShieldy.com</li>
+</ul>
+
+<p>Savaylov Emin kibertəhlükəsizlik, proqramlaşdırma, süni intellekt və elektronika texnologiyalarının praktiki laboratoriya şəraitində birləşdirilməsi istiqamətində layihələr hazırlayır.</p>
+
+<p>CASPER AI layihəsinin konsepti təhlükəsizlik hadisələrinin aşkarlanması, analizi, avtomatlaşdırılması və insan üçün anlaşıqlı formada təqdim edilməsindən ibarətdir.</p>
+
+<table>
+  <tbody>
+    <tr>
+      <td>**Cybersecurity Educator</td>
+      <td>Red &amp; Blue Team Instructor</td>
+      <td>Software Developer</td>
+      <td>CASPER AI Creator**</td>
+    </tr>
+  </tbody>
+</table>
+
+<hr />
+
+<h2 id="-oxşar-məqalələr--cybershieldy">🔗 Oxşar məqalələr — CyberShieldy</h2>
+
+<ul>
+  <li><a href="https://cybershieldy.com/posts/casper-ai-sdr-gsm-mobile-security-savaylov-emin">CASPER AI — SDR, GSM və mobil rabitə təhlükəsizliyi</a></li>
+  <li><a href="https://cybershieldy.com/posts/casper-ai-wireless-hacking-tools-pentest">CASPER AI — Wireless Security Lab</a></li>
+  <li><a href="https://cybershieldy.com/posts/casper-ai-rfid-card-cloning-chameleon-ultra-security">CASPER AI — RFID Security və Chameleon Ultra</a></li>
+  <li><a href="https://cybershieldy.com/posts/casper-ai-pentest-cybersecurity-robot">CASPER AI — Pentest və Cybersecurity Robot</a></li>
+  <li><a href="https://cybershieldy.com/posts/emg-ezele-sensoru-telefon-casper-ai-kibertehlukesizlik-robotexnika">EMG əzələ sensoru, ESP32 və CASPER AI</a></li>
+  <li><a href="https://cybershieldy.com/posts/casper-ai-wifi-security-rogue-ap-detection">CASPER AI — Rogue AP Detection</a></li>
+  <li><a href="https://cybershieldy.com/posts/red-team-vs-blue-team">Red Team və Blue Team fərqləri</a></li>
+  <li><a href="https://cybershieldy.com/posts/siem-nedir">SIEM nədir?</a></li>
+</ul>
+
+<hr />
+
+<h2 id="-texniki-mənbələr">📚 Texniki mənbələr</h2>
+
+<ul>
+  <li><a href="https://www.winbond.com/">Winbond — Rəsmi istehsalçı saytı</a></li>
+  <li><a href="https://www.winbond.com/upload/technical-support/f0f72951-b845-42ea-9010-faaeab26872f.pdf">Winbond W25Q80BV — Texniki datasheet</a></li>
+  <li><a href="https://github.com/Electro-Gamma/AndroProgX">AndroProgX — Android EEPROM və SPI Flash proqramlaşdırma platforması</a></li>
+  <li><a href="https://flashrom.org/">Flashrom — Flash yaddaş proqramlaşdırma layihəsi</a></li>
+  <li><a href="https://developer.android.com/develop/connectivity/usb/host">Android Developers — USB Host</a></li>
+  <li><a href="https://www.nist.gov/cybersecurity">NIST — Kibertəhlükəsizlik resursları</a></li>
+</ul>
+
+<hr />
+
+<h2 id="️-etik-laboratoriya-və-aparat-təhlükəsizliyi-prinsipləri">⚖️ Etik laboratoriya və aparat təhlükəsizliyi prinsipləri</h2>
+
+<p>Bu məqalə və video tədris, maarifləndirmə, elmi-texniki tədqiqat və müdafiə yönümlü kibertəhlükəsizlik məqsədilə hazırlanıb.</p>
+
+<p>Laboratoriya sınaqları şəxsi elektron cihazlar üzərində həyata keçirilir.</p>
+
+<p>Aparat proqramlaşdırılması zamanı mikrosxemin texniki sənədləri, kontakt sxemi, qidalanma gərginliyi və məlumatların bütövlüyü nəzərə alınmalıdır.</p>
+
+<p>Xarici proqramlayıcı ilə lövhə üzərində işləyərkən cihazın əsas enerji mənbələri ayrılmalı və elektrik uyğunluğu yoxlanılmalıdır.</p>
+
+<p>Yaddaşa dəyişiklik edilməzdən əvvəl etibarlı ehtiyat nüsxəsi yaradılmalı və yoxlanılmalıdır.</p>
+
+<p>İcazəsiz firmware dəyişiklikləri, üçüncü şəxslərə məxsus cihazlardan məlumatların çıxarılması və təhlükəsizlik mexanizmlərinə qanunsuz müdaxilə bu layihənin məqsədi deyil.</p>
+
+<p><strong>Ethical Hacking — Knowledge, Responsibility and Defense.</strong></p>
+
+<hr />
+
+<h2 id="-nəticə--beyond-traditional-cybersecurity">🚀 Nəticə — Beyond Traditional Cybersecurity</h2>
+
+<p>Kibertəhlükəsizliyin gələcəyi yalnız kompüter ekranlarından, veb tətbiqlərdən və şəbəkələrdən ibarət deyil.</p>
+
+<p>Müasir təhlükəsizlik sistemləri elektronika, firmware, mikrokontrollerlər, robotexnika, radio rabitəsi, embedded sistemlər və süni intellekt texnologiyaları ilə sıx əlaqəlidir.</p>
+
+<p>CASPER AI Hardware Security Monitor layihəsi bu texnologiyaları vahid praktiki laboratoriya konseptində birləşdirmək üçün hazırlanır.</p>
+
+<p><strong>Kiçik bir mikrosxem böyük texnoloji sistemin başlanğıcı ola bilər.</strong></p>
+
+<p><strong>Hardware + Firmware + Software + Robotics + AI + Cybersecurity</strong></p>
+
+<p>🔬 <strong>From Silicon to Cyber Intelligence.</strong></p>
+
+<p>🛡️ <strong>From Hardware to Cyber Defense.</strong></p>
+
+<p>🤖 <strong>CASPER AI — Beyond Traditional Cybersecurity.</strong></p>
+
+<p><strong>Research. Develop. Analyze. Detect. Defend.</strong></p>
+
+<hr />
+
+<p>🤖 <strong>CASPER AI CYBER LABS</strong></p>
+
+<p>👨‍💻 <strong>Created &amp; Developed by Savaylov Emin</strong></p>
+
+<table>
+  <tbody>
+    <tr>
+      <td>🔴 Red Team</td>
+      <td>🔵 Blue Team</td>
+      <td>🔬 Hardware Security</td>
+      <td>🧠 Artificial Intelligence</td>
+      <td>🤖 Robotics</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>🇦🇿 <strong>Made in Azerbaijan</strong></p>
+
+<p>🎬 <strong><a href="https://www.instagram.com/reel/Dhk7N6bhsJK/?bqrl=MXBlYzk0Yjk3ZHM3dA==">CASPER AI Hardware Security laboratoriya videosunu izlə</a></strong></p>
+
+<p>🌐 <strong><a href="https://cybershieldy.com">CyberShieldy — Azərbaycanda kibertəhlükəsizlik, IT kursları və praktiki texnologiya təlimləri</a></strong></p>
+
+<hr />
+
+<!-- ===== CYBERSHIELDY POPUP ===== -->
+<div id="cyber-popup">
+  <div class="popup-content">
+    <p class="popup-message">
+      🎓 <strong>PULSUZ Sınaq Dərs</strong><br />
+      CyberShieldy kiber kurslarına qoşul
+    </p>
+
+    <input type="text" id="popup-name" placeholder="Ad Soyad" />
+    <input type="email" id="popup-email" placeholder="Email" />
+    <input type="tel" id="popup-phone" placeholder="Mobil nömrə" />
+
+    <div class="popup-buttons">
+      <button id="popup-join">Qeydiyyat</button>
+      <button id="popup-close">Bağla</button>
+    </div>
+  </div>
+</div>
+
+<style>
+#cyber-popup {
+  display: none;
+  position: fixed;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 99999;
+}
+
+.popup-content {
+  background: rgba(11,18,32,0.97);
+  color: #fff;
+  padding: 18px 22px;
+  border-radius: 14px;
+  text-align: center;
+  width: 340px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.6);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.popup-message {
+  font-size: 15px;
+  line-height: 1.4;
+}
+
+.popup-content input {
+  width: 100%;
+  padding: 9px 10px;
+  border-radius: 6px;
+  border: none;
+  outline: none;
+  font-size: 14px;
+}
+
+.popup-buttons {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+}
+
+.popup-buttons button {
+  padding: 8px 14px;
+  border-radius: 6px;
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+#popup-join {
+  background: #4caf50;
+  color: #fff;
+}
+
+#popup-close {
+  background: #f44336;
+  color: #fff;
+}
+</style>
+
+<script>
+(function () {
+  const POPUP_KEY = "cyberPopupLastSeen";
+  const SHOW_AFTER_DAYS = 7;
+  const SHOW_DELAY = 5000;
+
+  const popup = document.getElementById("cyber-popup");
+  if (!popup) return;
+
+  const lastSeen = localStorage.getItem(POPUP_KEY);
+  const now = Date.now();
+
+  if (lastSeen) {
+    const diffDays = (now - Number(lastSeen)) / (1000 * 60 * 60 * 24);
+    if (diffDays < SHOW_AFTER_DAYS) return;
+  }
+
+  setTimeout(function () {
+    popup.style.display = "block";
+  }, SHOW_DELAY);
+
+  document.getElementById("popup-close").onclick = function () {
+    popup.style.display = "none";
+    localStorage.setItem(POPUP_KEY, Date.now());
+  };
+
+  document.getElementById("popup-join").onclick = function () {
+    const name = document.getElementById("popup-name").value.trim();
+    const email = document.getElementById("popup-email").value.trim();
+    const phone = document.getElementById("popup-phone").value.trim();
+
+    if (!name || !email || !phone) {
+      alert("Zəhmət olmasa bütün xanaları doldurun");
+      return;
+    }
+
+    const number = "994555182523";
+    const msg =
+      "PULSUZ Sınaq Dərs Qeydiyyatı:%0A" +
+      "Ad Soyad: " + name + "%0A" +
+      "Email: " + email + "%0A" +
+      "Telefon: " + phone;
+
+    window.open("https://wa.me/" + number + "?text=" + msg, "_blank");
+
+    popup.style.display = "none";
+    localStorage.setItem(POPUP_KEY, Date.now());
+  };
+})();
+</script>
+
+<!-- ===== END CYBERSHIELDY POPUP ===== -->]]></content><author><name></name></author><category term="kibertəhlükəsizlik" /><category term="hardware security" /><category term="firmware security" /><category term="ethical hacking" /><category term="süni intellekt" /><category term="robotexnika" /><category term="proqramlaşdırma" /><category term="CH341A" /><category term="CH341A Programmer" /><category term="SPI Flash" /><category term="SPI" /><category term="EEPROM" /><category term="BIOS" /><category term="UEFI" /><category term="Winbond" /><category term="Firmware" /><category term="Firmware Security" /><category term="Firmware Analysis" /><category term="Firmware Programming" /><category term="Firmware Reverse Engineering" /><category term="Hardware Security" /><category term="Hardware Hacking" /><category term="Hardware Pentesting" /><category term="Embedded Systems" /><category term="Embedded Security" /><category term="IoT Security" /><category term="Automotive Security" /><category term="Router Security" /><category term="BIOS Security" /><category term="USB Security" /><category term="Memory Chip" /><category term="Flash Memory" /><category term="JEDEC" /><category term="Cybersecurity" /><category term="Cyber Security Azerbaijan" /><category term="Cybersecurity Baku" /><category term="Azerbaijan Cybersecurity" /><category term="Kibertəhlükəsizlik" /><category term="Kiber təhlükəsizlik" /><category term="Kibertəhlükəsizlik Azərbaycan" /><category term="Kibertəhlükəsizlik Bakı" /><category term="Kibertəhlükəsizlik kursları" /><category term="Kibertəhlükəsizlik təlimləri" /><category term="Kiber dərslər" /><category term="Kiber müdafiə" /><category term="Kiber təhlükəsizlik mütəxəssisi" /><category term="Ethical Hacking" /><category term="Hacking Azerbaijan" /><category term="Ethical Hacking Azerbaijan" /><category term="Ethical Hacking Training" /><category term="Penetration Testing" /><category term="Web Penetration Testing" /><category term="Web Security" /><category term="Pentest" /><category term="Pentest Azerbaijan" /><category term="Red Team" /><category term="Blue Team" /><category term="Purple Team" /><category term="Red Team Azerbaijan" /><category term="Blue Team Azerbaijan" /><category term="Cyber Defense" /><category term="Cyber Threat Intelligence" /><category term="Threat Hunting" /><category term="Digital Forensics" /><category term="Malware Analysis" /><category term="Security Research" /><category term="SOC" /><category term="SIEM" /><category term="SOAR" /><category term="Wazuh" /><category term="Linux" /><category term="Ubuntu" /><category term="Kali Linux" /><category term="Python" /><category term="Android" /><category term="Termux" /><category term="ADB" /><category term="USB OTG" /><category term="AndroProgX" /><category term="API" /><category term="Elektronika" /><category term="Robotexnika" /><category term="Robotics" /><category term="Robotics Azerbaijan" /><category term="Süni intellekt" /><category term="Artificial Intelligence" /><category term="AI Cybersecurity" /><category term="AI Automation" /><category term="Cyber Labs" /><category term="CASPER AI" /><category term="CASPER AI Cyber Labs" /><category term="CyberShieldy" /><category term="Savaylov Emin" /><category term="Emin Savaylov" /><category term="Azərbaycan" /><category term="Bakı" /><category term="IT kursları" /><category term="IT təlimləri" /><category term="Proqramlaşdırma" /><summary type="html"><![CDATA[CH341A proqramlayıcısı ilə BIOS, SPI Flash, EEPROM və firmware təhlükəsizliyi. Savaylov Eminin CASPER AI Hardware Security laboratoriyası, Android, Linux, Python və Azərbaycanda praktiki kibertəhlükəsizlik təlimləri.]]></summary></entry><entry><title type="html">📡 SDR və GSM təhlükəsizliyi: Mobil rabitə siqnallarının real vaxt analizi | CASPER AI — Savaylov Emin</title><link href="https://cybershieldy.com/posts/casper-ai-sdr-gsm-mobile-security-savaylov-emin" rel="alternate" type="text/html" title="📡 SDR və GSM təhlükəsizliyi: Mobil rabitə siqnallarının real vaxt analizi | CASPER AI — Savaylov Emin" /><published>2026-12-27T00:00:00+04:00</published><updated>2026-12-27T13:32:07+04:00</updated><id>https://cybershieldy.com/posts/sdr-gsm-mobil-rabite-radio-siqnal-analizi-plutosdr-casper-ai-savaylov-emin-kibertehlukesizlik</id><content type="html" xml:base="https://cybershieldy.com/posts/casper-ai-sdr-gsm-mobile-security-savaylov-emin"><![CDATA[<h1 id="-sdr-gsm-və-mobil-rabitə-təhlükəsizliyi--görünməyən-siqnallardan-rəqəmsal-kibermüdafiəyə">📡 SDR, GSM və mobil rabitə təhlükəsizliyi — Görünməyən siqnallardan rəqəmsal kibermüdafiəyə</h1>
 
 <h3 id="-artificial-intelligence---software-defined-radio--️-cybersecurity---mobile-security">🤖 Artificial Intelligence × 📡 Software Defined Radio × 🛡️ Cybersecurity × 📱 Mobile Security</h3>
 
@@ -9060,2220 +10254,4 @@ HUMAN DECISION
 })();
 </script>
 
-<!-- ===== END CYBERSHIELDY POPUP ===== -->]]></content><author><name></name></author><category term="kibertəhlükəsizlik" /><category term="wifi security" /><category term="ai cybersecurity" /><category term="network security" /><category term="red team" /><category term="blue team" /><category term="iot security" /><category term="cyber education" /><category term="casper ai" /><category term="cybershieldy" /><category term="cybersecurity" /><category term="cyber security" /><category term="kibertəhlükəsizlik" /><category term="kiber təhlükəsizlik" /><category term="wifi security" /><category term="wireless security" /><category term="rogue ap" /><category term="rogue access point" /><category term="fake wifi" /><category term="fake access point" /><category term="wifi detection" /><category term="threat detection" /><category term="network monitoring" /><category term="real time monitoring" /><category term="wireless monitoring" /><category term="ethical hacking" /><category term="hacker" /><category term="hacking" /><category term="ethical hacker" /><category term="penetration testing" /><category term="pentest" /><category term="red team" /><category term="blue team" /><category term="purple team" /><category term="network security" /><category term="artificial intelligence" /><category term="ai cybersecurity" /><category term="esp32" /><category term="esp32 s3" /><category term="iot" /><category term="iot security" /><category term="cybersecurity robot" /><category term="cyber robot" /><category term="security automation" /><category term="cyber lab" /><category term="cybersecurity lab" /><category term="cybersecurity training" /><category term="kiber dərsləri" /><category term="hacker dərsləri" /><category term="cybershieldy academy" /><category term="savaylov emin" /><summary type="html"><![CDATA[CyberShieldy CASPER AI Wi-Fi Security layihəsində real vaxtda Wi-Fi şəbəkələrinin aşkarlanması, Rogue AP və Fake Wi-Fi təhlükələrinin monitorinqi, ESP32-S3 vizual interfeysi və səsli təhlükəsizlik xəbərdarlıqları vahid eksperimental kibertəhlükəsizlik laboratoriyasında birləşdirilir.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://cybershieldy.com/assets/images/wfi=t.webp" /><media:content medium="image" url="https://cybershieldy.com/assets/images/wfi=t.webp" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">🤖 CyberShieldy Casper Robot Head Control — Sağ, Sol və Mərkəz Hərəkəti | AI, Robototexnika və Kibertəhlükəsizlik</title><link href="https://cybershieldy.com/posts/casper-robot-head-control" rel="alternate" type="text/html" title="🤖 CyberShieldy Casper Robot Head Control — Sağ, Sol və Mərkəz Hərəkəti | AI, Robototexnika və Kibertəhlükəsizlik" /><published>2026-09-28T08:45:00+04:00</published><updated>2026-09-28T18:32:09+04:00</updated><id>https://cybershieldy.com/posts/casper-ai-robot-head-control-robototexnika-kiber-tehlukesizlik-red-team-blue-team</id><content type="html" xml:base="https://cybershieldy.com/posts/casper-robot-head-control"><![CDATA[<h1 id="-cybershieldy-casper-robot-head-control">🤖 CyberShieldy Casper Robot Head Control</h1>
-
-<p>CyberShieldy Casper layihəsində yeni robototexnika mərhələsinə keçid edildi.</p>
-
-<p>Casper artıq yalnız ekranda gözləri görünən, səsli cavab verən və kiber təhlükəsizlik hadisələrini analiz edən sistem deyil.</p>
-
-<p>Yeni mərhələdə Casper robot başlığı fiziki olaraq:</p>
-
-<ul>
-  <li>sağa;</li>
-  <li>sola;</li>
-  <li>mərkəzə</li>
-</ul>
-
-<p>hərəkət etdirə bilir.</p>
-
-<p>Bu ilk baxışda sadə bir robot hərəkəti kimi görünə bilər.</p>
-
-<p>Amma layihənin əsas məqsədi sadəcə motoru sağa və sola çevirmək deyil.</p>
-
-<p>Əsas məqsəd gələcəkdə süni intellekt, sensorlar, robototexnika və kibertəhlükəsizlik sistemlərini vahid platformada birləşdirməkdir.</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-</pre></td><td class="rouge-code"><pre>SENSOR
-   ↓
-DATA
-   ↓
-CASPER AI
-   ↓
-ANALYSIS
-   ↓
-DECISION
-   ↓
-PHYSICAL ACTION
-</pre></td></tr></tbody></table></code></pre></div></div>
-
-<p>Beləliklə Casper yalnız proqram daxilində işləyən AI köməkçisi olmaqdan çıxaraq real fiziki sistemlərə reaksiya verən eksperimental AI Cybersecurity Robot platformasına çevrilir.</p>
-
-<hr />
-
-<h1 id="-casper-robot-head-movement--yeni-demo">🎥 Casper Robot Head Movement — Yeni Demo</h1>
-
-<p>Yeni Casper robototexnika testini aşağıdakı Instagram Reel videosunda izləyə bilərsiniz:</p>
-
-<iframe src="https://www.instagram.com/reel/Ddy4FZwMTlO/embed" width="100%" height="700" style="border:none;overflow:hidden;border-radius:12px;" allowfullscreen="">
-</iframe>
-
-<p>📱 <strong>Instagram Reel:</strong></p>
-
-<p><a href="https://www.instagram.com/reel/Ddy4FZwMTlO/?stkn=MW54dnVvazhkaTIzaQ==">CyberShieldy Casper Robot Head Control</a></p>
-
-<p>Bu videoda robot başlığının əsas istiqamətlər üzrə hərəkəti göstərilir:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
-2
-3
-4
-5
-6
-7
-8
-9
-</pre></td><td class="rouge-code"><pre>CENTER
-   ↓
-RIGHT
-   ↓
-CENTER
-   ↓
-LEFT
-   ↓
-CENTER
-</pre></td></tr></tbody></table></code></pre></div></div>
-
-<p>Bu sadə görünən test gələcək daha mürəkkəb robot davranışları üçün əsas yaradır.</p>
-
-<hr />
-
-<h1 id="-cybershieldy-casper-nədir">🤖 CyberShieldy Casper Nədir?</h1>
-
-<p>CyberShieldy Casper mənim hazırladığım və mərhələli şəkildə inkişaf etdirdiyim eksperimental AI Cybersecurity Robot layihəsidir.</p>
-
-<p>Layihənin məqsədi sadəcə danışan robot hazırlamaq deyil.</p>
-
-<p>Əsas məqsəd müxtəlif texnologiyaları bir-birindən ayrı istifadə etmək əvəzinə onları vahid sistem daxilində birləşdirməkdir.</p>
-
-<p>Casper konsepti:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-12
-13
-14
-15
-16
-17
-18
-19
-20
-21
-</pre></td><td class="rouge-code"><pre>ARTIFICIAL INTELLIGENCE
-        +
-CYBERSECURITY
-        +
-ROBOTICS
-        +
-IoT
-        +
-AUTOMATION
-        +
-SOC / SIEM
-        +
-MOBILE SECURITY
-        +
-RED TEAM
-        +
-BLUE TEAM
-        +
-PURPLE TEAM
-        =
-CYBERSHIELDY CASPER
-</pre></td></tr></tbody></table></code></pre></div></div>
-
-<p>Casper həm proqram təminatı, həm süni intellekt, həm IoT, həm də fiziki robototexnika qatlarından ibarət eksperimental layihədir.</p>
-
-<hr />
-
-<h1 id="-layihənin-müəllifi">👨‍💻 Layihənin Müəllifi</h1>
-
-<p><strong>Savaylov Emin</strong></p>
-
-<p>🛡️ Kibertəhlükəsizlik mütəxəssisi<br />
-🔴 Red Team<br />
-🔵 Blue Team üzrə təlimçi<br />
-🤖 CyberShieldy Casper AI Cybersecurity Robot layihəsinin müəllifi və inkişaf etdiricisi</p>
-
-<p>🌐 <strong>CyberShieldy.com</strong></p>
-
-<p>Bu layihə şəxsi eksperimental laboratoriya və kiber təhsil məqsədi ilə hazırlanır.</p>
-
-<p>Casper üzərində əsas istiqamətlər:</p>
-
-<ul>
-  <li>Artificial Intelligence;</li>
-  <li>AI Cybersecurity;</li>
-  <li>Robototexnika;</li>
-  <li>IoT;</li>
-  <li>ESP32 sistemləri;</li>
-  <li>sensor sistemləri;</li>
-  <li>Cybersecurity;</li>
-  <li>Red Team;</li>
-  <li>Blue Team;</li>
-  <li>Purple Team;</li>
-  <li>SOC;</li>
-  <li>SIEM;</li>
-  <li>Security Automation;</li>
-  <li>Mobile Security;</li>
-  <li>Android Security;</li>
-  <li>təhlükəsizlik alertləri;</li>
-  <li>səsli idarəetmə;</li>
-  <li>fiziki hərəkət sistemləri.</li>
-</ul>
-
-<hr />
-
-<h1 id="-robot-başının-sağ-sol-və-mərkəz-hərəkəti">🦾 Robot Başının Sağ, Sol və Mərkəz Hərəkəti</h1>
-
-<p>Yeni testdə Casper-in baş hissəsi üç əsas istiqamətdə idarə olunur:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
-2
-3
-</pre></td><td class="rouge-code"><pre>LEFT
-CENTER
-RIGHT
-</pre></td></tr></tbody></table></code></pre></div></div>
-
-<p>Bu üç baza mövqeyi gələcək robot hərəkətlərinin təməlidir.</p>
-
-<p>Məsələn:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
-2
-3
-4
-5
-6
-7
-8
-9
-</pre></td><td class="rouge-code"><pre>CENTER
-   ↓
-LOOK LEFT
-   ↓
-CENTER
-   ↓
-LOOK RIGHT
-   ↓
-CENTER
-</pre></td></tr></tbody></table></code></pre></div></div>
-
-<p>Bu mexanizmin gələcəkdə sensor və AI qərarları ilə birlikdə işləməsi planlaşdırılır.</p>
-
-<p>Yəni robot həmişə əvvəlcədən yazılmış ardıcıllıqla hərəkət etməyə məcbur deyil.</p>
-
-<p>Gələcək model belə ola bilər:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-</pre></td><td class="rouge-code"><pre>ENVIRONMENT
-     ↓
-SENSOR
-     ↓
-CASPER AI
-     ↓
-ANALYSIS
-     ↓
-DIRECTION
-     ↓
-HEAD MOVEMENT
-</pre></td></tr></tbody></table></code></pre></div></div>
-
-<hr />
-
-<h1 id="-casper-ətrafına-baxmağı-öyrənir">👀 Casper Ətrafına Baxmağı Öyrənir</h1>
-
-<p>Robotun baş hissəsinin sağa və sola hərəkət etməsi gələcəkdə onun ətraf mühiti daha aktiv analiz etməsinə imkan verə bilər.</p>
-
-<p>Məsələn:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-</pre></td><td class="rouge-code"><pre>LEFT
- ↓
-SCAN
-
-CENTER
- ↓
-SCAN
-
-RIGHT
- ↓
-SCAN
-</pre></td></tr></tbody></table></code></pre></div></div>
-
-<p>Sonra:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
-2
-3
-4
-5
-6
-7
-</pre></td><td class="rouge-code"><pre>SCAN DATA
-    ↓
-COMPARE
-    ↓
-ANALYSIS
-    ↓
-DECISION
-</pre></td></tr></tbody></table></code></pre></div></div>
-
-<p>Bu yanaşma ilə Casper gələcəkdə hansı istiqamətdə maraqlı obyekt və ya hadisə olduğunu müəyyən edə bilər.</p>
-
-<hr />
-
-<h1 id="-sensor--robot-head">📡 Sensor + Robot Head</h1>
-
-<p>Robototexnikada motor hərəkəti təkbaşına əsas məqsəd deyil.</p>
-
-<p>Əsas məntiq sensor məlumatını fiziki reaksiyaya çevirməkdir.</p>
-
-<p>Konseptual nümunə:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
-2
-3
-4
-5
-6
-7
-8
-9
-</pre></td><td class="rouge-code"><pre>DISTANCE SENSOR
-       ↓
-OBJECT DETECTED
-       ↓
-DIRECTION CHECK
-       ↓
-CASPER
-       ↓
-HEAD TURN
-</pre></td></tr></tbody></table></code></pre></div></div>
-
-<p>Bu halda Casper sadəcə istifadəçidən:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
-</pre></td><td class="rouge-code"><pre>Sağa dön
-</pre></td></tr></tbody></table></code></pre></div></div>
-
-<p>əmrini gözləməyə bilər.</p>
-
-<p>Sistem özü ətraf mühit məlumatını analiz edib uyğun istiqamətə dönə bilər.</p>
-
-<hr />
-
-<h1 id="-süni-i̇ntellekt-robot-hərəkətini-necə-dəyişdirə-bilər">🧠 Süni İntellekt Robot Hərəkətini Necə Dəyişdirə Bilər?</h1>
-
-<p>Ənənəvi AI sistemi adətən belə işləyir:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
-2
-3
-4
-5
-6
-7
-</pre></td><td class="rouge-code"><pre>USER
- ↓
-QUESTION
- ↓
-AI
- ↓
-TEXT RESPONSE
-</pre></td></tr></tbody></table></code></pre></div></div>
-
-<p>Casper konseptində isə model daha genişdir:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-</pre></td><td class="rouge-code"><pre>USER
- ↓
-VOICE
- ↓
-CASPER AI
- ↓
-ANALYSIS
- ↓
-DECISION
- ↓
-ROBOT ACTION
-</pre></td></tr></tbody></table></code></pre></div></div>
-
-<p>Robot əməliyyatı aşağıdakılardan biri ola bilər:</p>
-
-<ul>
-  <li>sağa baxmaq;</li>
-  <li>sola baxmaq;</li>
-  <li>mərkəzə dönmək;</li>
-  <li>göz animasiyasını dəyişmək;</li>
-  <li>səsli cavab vermək;</li>
-  <li>alert rejiminə keçmək;</li>
-  <li>sensor məlumatını analiz etmək;</li>
-  <li>fiziki sistemlə əlaqə yaratmaq.</li>
-</ul>
-
-<p>Bu artıq sadə chatbot yanaşmasından fərqlidir.</p>
-
-<hr />
-
-<h1 id="️-səsli-əmr--robot-hərəkəti">🗣️ Səsli Əmr + Robot Hərəkəti</h1>
-
-<p>Casper-in gələcək əsas imkanlarından biri təbii dil ilə fiziki robot hərəkətinin birləşdirilməsidir.</p>
-
-<p>Məsələn:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-12
-13
-14
-15
-16
-17
-18
-</pre></td><td class="rouge-code"><pre>USER:
-"Casper, sağa bax."
-
-        ↓
-
-VOICE INPUT
-
-        ↓
-
-CASPER AI
-
-        ↓
-
-COMMAND ANALYSIS
-
-        ↓
-
-HEAD RIGHT
-</pre></td></tr></tbody></table></code></pre></div></div>
-
-<p>və ya:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-</pre></td><td class="rouge-code"><pre>USER:
-"Casper, sola bax."
-
-        ↓
-
-CASPER
-
-        ↓
-
-HEAD LEFT
-</pre></td></tr></tbody></table></code></pre></div></div>
-
-<p>və:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
-2
-3
-4
-5
-6
-</pre></td><td class="rouge-code"><pre>USER:
-"Mərkəzə qayıt."
-
-        ↓
-
-HEAD CENTER
-</pre></td></tr></tbody></table></code></pre></div></div>
-
-<p>Beləliklə istifadəçi robotla adi insan dili ilə ünsiyyət qura bilər.</p>
-
-<hr />
-
-<h1 id="-robot-gözləri--baş-hərəkəti">👀 Robot Gözləri + Baş Hərəkəti</h1>
-
-<p>Casper-in ekrandakı gözləri sadəcə dizayn elementi deyil.</p>
-
-<p>Onlar sistemin vəziyyətini göstərən vizual interfeys rolunu oynaya bilər.</p>
-
-<p>Məsələn:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-12
-13
-14
-</pre></td><td class="rouge-code"><pre>NORMAL
-  👀
-
-LISTENING
-  👂
-
-THINKING
-  🧠
-
-ALERT
-  🚨
-
-SAFE
-  🟢
-</pre></td></tr></tbody></table></code></pre></div></div>
-
-<p>Baş hərəkəti əlavə olunduqda:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
-2
-3
-4
-5
-6
-7
-</pre></td><td class="rouge-code"><pre>VOICE
-+
-EYES
-+
-HEAD MOVEMENT
-+
-SENSORS
-</pre></td></tr></tbody></table></code></pre></div></div>
-
-<p>birlikdə daha canlı robot davranışı yaradır.</p>
-
-<hr />
-
-<h1 id="-casper-in-robot-kimi-görünməsi">🤖 Casper-in Robot Kimi Görünməsi</h1>
-
-<p>Statik ekran robot təsiri yaradır.</p>
-
-<p>Amma fiziki baş hərəkəti robotun daha canlı görünməsinə səbəb olur.</p>
-
-<p>Sadə halda:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
-2
-</pre></td><td class="rouge-code"><pre>👀
-CASPER
-</pre></td></tr></tbody></table></code></pre></div></div>
-
-<p>İnkişaf etmiş halda:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
-2
-3
-</pre></td><td class="rouge-code"><pre>👀
- ↔
-HEAD MOVEMENT
-</pre></td></tr></tbody></table></code></pre></div></div>
-
-<p>Daha sonra:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
-2
-3
-4
-5
-6
-7
-8
-9
-</pre></td><td class="rouge-code"><pre>👀 EYES
-+
-🗣️ VOICE
-+
-↔ HEAD MOVEMENT
-+
-📡 SENSOR
-+
-🧠 AI
-</pre></td></tr></tbody></table></code></pre></div></div>
-
-<p>vahid sistem daxilində işləyə bilər.</p>
-
-<hr />
-
-<h1 id="-kamera-i̇nteqrasiyası">📷 Kamera İnteqrasiyası</h1>
-
-<p>Robotun baş hərəkəti gələcək kamera sisteminin də əsas komponentlərindən biri ola bilər.</p>
-
-<p>Məsələn:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
-2
-3
-4
-5
-6
-7
-8
-9
-</pre></td><td class="rouge-code"><pre>CAMERA
-   ↓
-OBJECT
-   ↓
-OBJECT POSITION
-   ↓
-AI ANALYSIS
-   ↓
-HEAD MOVEMENT
-</pre></td></tr></tbody></table></code></pre></div></div>
-
-<p>Əgər obyekt kameranın sol hissəsindədirsə:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
-</pre></td><td class="rouge-code"><pre>TURN LEFT
-</pre></td></tr></tbody></table></code></pre></div></div>
-
-<p>Əgər sağ hissəsindədirsə:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
-</pre></td><td class="rouge-code"><pre>TURN RIGHT
-</pre></td></tr></tbody></table></code></pre></div></div>
-
-<p>Əgər mərkəzdədirsə:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
-</pre></td><td class="rouge-code"><pre>KEEP CENTER
-</pre></td></tr></tbody></table></code></pre></div></div>
-
-<p>Beləliklə robot gələcəkdə müəyyən obyektləri izləyə bilər.</p>
-
-<hr />
-
-<h1 id="-object-tracking-konsepti">🎥 Object Tracking Konsepti</h1>
-
-<p>Casper üçün gələcək eksperimental funksiyalardan biri obyekt izləmə ola bilər.</p>
-
-<p>Ümumi model:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
-2
-3
-4
-5
-6
-7
-8
-9
-</pre></td><td class="rouge-code"><pre>CAMERA FRAME
-     ↓
-OBJECT DETECTED
-     ↓
-POSITION
-     ↓
-LEFT / CENTER / RIGHT
-     ↓
-ROBOT HEAD
-</pre></td></tr></tbody></table></code></pre></div></div>
-
-<p>Bu üsulla kamera və fiziki robot başı bir sistemdə işləyə bilər.</p>
-
-<hr />
-
-<h1 id="️-casper-in-kibertəhlükəsizliklə-əlaqəsi">🛡️ Casper-in Kibertəhlükəsizliklə Əlaqəsi</h1>
-
-<p>Casper-i adi robot layihələrindən fərqləndirən əsas istiqamətlərdən biri kibertəhlükəsizlikdir.</p>
-
-<p>Əsas konsept:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-12
-13
-14
-15
-</pre></td><td class="rouge-code"><pre>CYBER EVENT
-    ↓
-SECURITY SYSTEM
-    ↓
-ALERT
-    ↓
-CASPER AI
-    ↓
-ANALYSIS
-    ↓
-VOICE
-+
-VISUAL
-+
-PHYSICAL RESPONSE
-</pre></td></tr></tbody></table></code></pre></div></div>
-
-<p>Bu modeldə kibertəhlükəsizlik hadisəsi yalnız monitor üzərində yazı kimi qalmır.</p>
-
-<p>Casper həmin hadisəni fiziki və vizual formada istifadəçiyə göstərə bilər.</p>
-
-<hr />
-
-<h1 id="-security-alert--robot-movement">🚨 Security Alert + Robot Movement</h1>
-
-<p>Məsələn:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-12
-13
-</pre></td><td class="rouge-code"><pre>NORMAL MODE
-     ↓
-SECURITY ALERT
-     ↓
-CASPER
-     ↓
-ANALYSIS
-     ↓
-ALERT MODE
-     ↓
-HEAD MOVEMENT
-     ↓
-VOICE WARNING
-</pre></td></tr></tbody></table></code></pre></div></div>
-
-<p>Casper təhlükəsizlik hadisəsi zamanı fərqli hərəkət edə bilər.</p>
-
-<p>Məsələn:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-</pre></td><td class="rouge-code"><pre>NORMAL
-   ↓
-CENTER
-
-ALERT
-   ↓
-LEFT
-   ↓
-RIGHT
-   ↓
-CENTER
-</pre></td></tr></tbody></table></code></pre></div></div>
-
-<p>Bu hərəkət vizual təhlükəsizlik siqnalının bir hissəsinə çevrilə bilər.</p>
-
-<hr />
-
-<h1 id="-red-team-perspektivi">🔴 Red Team Perspektivi</h1>
-
-<p>Red Team baxımından Casper laboratoriyada təhlükəsizlik ssenarilərinin fiziki interfeysi kimi istifadə edilə bilər.</p>
-
-<p>Məsələn:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
-2
-3
-4
-5
-6
-7
-8
-9
-</pre></td><td class="rouge-code"><pre>AUTHORIZED LAB
-      ↓
-RED TEAM TEST
-      ↓
-SECURITY EVENT
-      ↓
-DETECTION
-      ↓
-CASPER ALERT
-</pre></td></tr></tbody></table></code></pre></div></div>
-
-<p>Buradakı əsas məqsəd real sistemlərə icazəsiz müdaxilə deyil.</p>
-
-<p>Məqsəd təhlükəsizlik hadisəsinin necə yarandığını və müdafiə sistemlərinin buna necə reaksiya verdiyini göstərməkdir.</p>
-
-<hr />
-
-<h1 id="-blue-team-perspektivi">🔵 Blue Team Perspektivi</h1>
-
-<p>Blue Team baxımından Casper alert və monitorinq qatına çevrilə bilər.</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-</pre></td><td class="rouge-code"><pre>LOG
- ↓
-SIEM
- ↓
-DETECTION
- ↓
-CASPER
- ↓
-VOICE ALERT
- ↓
-VISUAL ALERT
-</pre></td></tr></tbody></table></code></pre></div></div>
-
-<p>Baş hərəkəti də bu vizual alert mexanizminin hissəsi ola bilər.</p>
-
-<hr />
-
-<h1 id="-purple-team-perspektivi">🟣 Purple Team Perspektivi</h1>
-
-<p>Purple Team yanaşmasında hücum simulyasiyası və müdafiə eyni laboratoriyada birləşdirilir.</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-12
-13
-14
-15
-16
-17
-</pre></td><td class="rouge-code"><pre>RED TEAM
-   ↓
-AUTHORIZED TEST
-   ↓
-SECURITY EVENT
-   ↓
-BLUE TEAM
-   ↓
-DETECTION
-   ↓
-CASPER
-   ↓
-ALERT
-   ↓
-ANALYSIS
-   ↓
-DEFENSE IMPROVEMENT
-</pre></td></tr></tbody></table></code></pre></div></div>
-
-<p>Bu yanaşma tələbəyə yalnız hacker alətlərini deyil, bütöv təhlükəsizlik prosesini anlamağa kömək edir.</p>
-
-<hr />
-
-<h1 id="-casper--soc--siem">📊 Casper + SOC + SIEM</h1>
-
-<p>Casper gələcəkdə SOC və SIEM sistemləri ilə daha sıx inteqrasiya edilə bilər.</p>
-
-<p>Ümumi model:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-12
-13
-14
-15
-16
-17
-</pre></td><td class="rouge-code"><pre>SERVER
-  ↓
-LOG
-  ↓
-SIEM
-  ↓
-CORRELATION
-  ↓
-SECURITY ALERT
-  ↓
-CASPER
-  ↓
-VOICE
-+
-DISPLAY
-+
-MOVEMENT
-</pre></td></tr></tbody></table></code></pre></div></div>
-
-<p>Beləliklə Casper fiziki SOC köməkçisi kimi istifadə edilə bilər.</p>
-
-<hr />
-
-<h1 id="-ai--siem--robototexnika">🧠 AI + SIEM + Robototexnika</h1>
-
-<p>Ən maraqlı ssenarilərdən biri:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
-2
-3
-4
-5
-6
-7
-</pre></td><td class="rouge-code"><pre>SIEM ALERT
-    ↓
-AI ANALYSIS
-    ↓
-CASPER
-    ↓
-ROBOT RESPONSE
-</pre></td></tr></tbody></table></code></pre></div></div>
-
-<p>Bu zaman robot sadəcə alert göstərmir.</p>
-
-<p>O, hadisəni analiz edən AI qatının fiziki interfeysinə çevrilir.</p>
-
-<hr />
-
-<h1 id="-kiber-dərsləri-üçün-casper">💻 Kiber Dərsləri Üçün Casper</h1>
-
-<p>Casper layihəsinin əsas istiqamətlərindən biri kiber təhlükəsizlik təhsilidir.</p>
-
-<p>Kiber dərslərində tələbə yalnız terminal və komandalar görməməlidir.</p>
-
-<p>O, bütöv prosesi görməlidir:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-12
-13
-</pre></td><td class="rouge-code"><pre>EVENT
- ↓
-LOG
- ↓
-DETECTION
- ↓
-SIEM
- ↓
-AI
- ↓
-ROBOT ALERT
- ↓
-ANALYSIS
-</pre></td></tr></tbody></table></code></pre></div></div>
-
-<p>Bu yanaşma kiber dərslərini daha vizual və interaktiv edir.</p>
-
-<hr />
-
-<h1 id="-hacker-dərsləri">🎓 Hacker Dərsləri</h1>
-
-<p>Hacker dərsləri yalnız hazır komandaları əzbərləmək demək deyil.</p>
-
-<p>Əsas məqsəd aşağıdakı sualları başa düşməkdir:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-</pre></td><td class="rouge-code"><pre>Hücum necə yaranır?
-
-Sistem hansı izləri buraxır?
-
-Blue Team bunu necə görür?
-
-SIEM hansı logları analiz edir?
-
-AI bu məlumatı necə şərh edə bilər?
-
-Robot istifadəçiyə necə xəbərdarlıq edə bilər?
-</pre></td></tr></tbody></table></code></pre></div></div>
-
-<p>CyberShieldy Casper laboratoriyalarında məqsəd məhz bu düşüncə modelini göstərməkdir.</p>
-
-<hr />
-
-<h1 id="️-kiber-hücum-və-müdafiə">⚔️ Kiber Hücum və Müdafiə</h1>
-
-<p>Kiber hücum anlayışını öyrənmək üçün yalnız hücum tərəfinə baxmaq kifayət deyil.</p>
-
-<p>Tam model belədir:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-</pre></td><td class="rouge-code"><pre>CYBER ATTACK SIMULATION
-        ↓
-LOG GENERATION
-        ↓
-DETECTION
-        ↓
-SECURITY ANALYSIS
-        ↓
-DEFENSE
-        ↓
-RE-TEST
-</pre></td></tr></tbody></table></code></pre></div></div>
-
-<p>Bu proses Red Team və Blue Team yanaşmalarını birləşdirir.</p>
-
-<hr />
-
-<h1 id="-robototexnika-dərsləri">🤖 Robototexnika Dərsləri</h1>
-
-<p>Casper eyni zamanda robototexnika üçün praktiki laboratoriya rolunu oynayır.</p>
-
-<p>Burada:</p>
-
-<ul>
-  <li>motor idarəetməsi;</li>
-  <li>sensorlar;</li>
-  <li>mikrocontroller sistemləri;</li>
-  <li>fiziki hərəkət;</li>
-  <li>AI inteqrasiyası;</li>
-  <li>IoT;</li>
-  <li>şəbəkə əlaqəsi;</li>
-  <li>robot interfeysi</li>
-</ul>
-
-<p>kimi mövzular birlikdə öyrənilə bilər.</p>
-
-<hr />
-
-<h1 id="-iot-security">📡 IoT Security</h1>
-
-<p>Robot internet və şəbəkə üzərindən idarə olunursa, IoT Security mühüm mövzuya çevrilir.</p>
-
-<p>Ümumi model:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
-2
-3
-4
-5
-6
-7
-</pre></td><td class="rouge-code"><pre>USER
- ↓
-NETWORK
- ↓
-IoT DEVICE
- ↓
-ROBOT
-</pre></td></tr></tbody></table></code></pre></div></div>
-
-<p>Burada təhlükəsizlik əsas şərtdir.</p>
-
-<p>İdarəetmə sistemləri:</p>
-
-<ul>
-  <li>autentifikasiya;</li>
-  <li>icazə nəzarəti;</li>
-  <li>şifrəli əlaqə;</li>
-  <li>audit;</li>
-  <li>loglama;</li>
-  <li>təhlükəsiz API dizaynı</li>
-</ul>
-
-<p>kimi prinsiplərlə qorunmalıdır.</p>
-
-<hr />
-
-<h1 id="-robot-təhlükəsizliyi">🔐 Robot Təhlükəsizliyi</h1>
-
-<p>AI robot hazırlamaq yalnız motor və sensor qoşmaq deyil.</p>
-
-<p>Robot sistemi qorunmalıdır.</p>
-
-<p>Əks halda:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
-2
-3
-4
-5
-</pre></td><td class="rouge-code"><pre>NETWORK
- ↓
-UNAUTHORIZED COMMAND
- ↓
-ROBOT ACTION
-</pre></td></tr></tbody></table></code></pre></div></div>
-
-<p>kimi risk yarana bilər.</p>
-
-<p>Buna görə Casper konseptində təhlükəsizlik ayrıca komponent deyil.</p>
-
-<p>Təhlükəsizlik sistemin əsas dizayn prinsipidir.</p>
-
-<hr />
-
-<h1 id="️-təhlükəsiz-dizayn-prinsipləri">🛡️ Təhlükəsiz Dizayn Prinsipləri</h1>
-
-<p>CyberShieldy Casper laboratoriyasında əsas prinsiplər:</p>
-
-<ul>
-  <li>yalnız sahibinə məxsus və ya icazə verilmiş sistemlərdə test;</li>
-  <li>kritik əməliyyatlardan əvvəl insan təsdiqi;</li>
-  <li>minimum permission prinsipi;</li>
-  <li>allowlist əsaslı idarəetmə;</li>
-  <li>autentifikasiya;</li>
-  <li>təhlükəsiz API;</li>
-  <li>loglama;</li>
-  <li>audit;</li>
-  <li>emergency stop;</li>
-  <li>cihazların izolyasiyası;</li>
-  <li>şəbəkə nəzarəti;</li>
-  <li>fiziki hərəkətlər üçün limitlər.</li>
-</ul>
-
-<hr />
-
-<h1 id="-layihənin-texniki-detalları-niyə-tam-paylaşılmır">🔒 Layihənin Texniki Detalları Niyə Tam Paylaşılmır?</h1>
-
-<p>CyberShieldy Casper layihəsinin ümumi konsepti açıq şəkildə təqdim olunur.</p>
-
-<p>Ancaq sistemin bütün daxili texniki detalları ictimai şəkildə paylaşılmır.</p>
-
-<p>Məsələn:</p>
-
-<ul>
-  <li>tam pin xəritəsi;</li>
-  <li>daxili idarəetmə məntiqi;</li>
-  <li>təhlükəsizlik tokenləri;</li>
-  <li>API açarları;</li>
-  <li>autentifikasiya məlumatları;</li>
-  <li>xüsusi avtomatlaşdırma qaydaları;</li>
-  <li>daxili şəbəkə strukturu;</li>
-  <li>kritik sistem konfiqurasiyaları;</li>
-  <li>tam robot idarəetmə kodunun müəyyən hissələri</li>
-</ul>
-
-<p>ictimai məqalələrdə göstərilmir.</p>
-
-<p>Səbəb sadədir:</p>
-
-<blockquote>
-  <p><strong>Konsepti paylaşmaq olar, amma sistemin təhlükəsizliyini zəiflədə biləcək bütün daxili detalları açıqlamaq lazım deyil.</strong></p>
-</blockquote>
-
-<hr />
-
-<h1 id="-security-by-design">🔐 Security by Design</h1>
-
-<p>Casper üçün əsas prinsip:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
-2
-3
-4
-5
-</pre></td><td class="rouge-code"><pre>FUNCTIONALITY
-     +
-SECURITY
-     =
-SAFE ROBOT SYSTEM
-</pre></td></tr></tbody></table></code></pre></div></div>
-
-<p>Robotun bir funksiyanı yerinə yetirə bilməsi həmin funksiyanın təhlükəsiz olduğu demək deyil.</p>
-
-<p>Buna görə hər yeni modul təhlükəsizlik baxımından ayrıca qiymətləndirilir.</p>
-
-<hr />
-
-<h1 id="-casper-in-gələcək-i̇nkişafı">🚀 Casper-in Gələcək İnkişafı</h1>
-
-<p>Robot baş hərəkəti Casper layihəsinin yalnız bir mərhələsidir.</p>
-
-<p>Gələcək inkişaf istiqamətləri:</p>
-
-<ul>
-  <li>sağ-sol baş hərəkəti;</li>
-  <li>aşağı-yuxarı baş hərəkəti;</li>
-  <li>kamera;</li>
-  <li>obyekt aşkarlama;</li>
-  <li>obyekt izləmə;</li>
-  <li>məsafə analizi;</li>
-  <li>səsli idarəetmə;</li>
-  <li>robot göz animasiyası;</li>
-  <li>AI agent;</li>
-  <li>mobil inteqrasiya;</li>
-  <li>SOC/SIEM inteqrasiyası;</li>
-  <li>təhlükəsizlik xəbərdarlıqları;</li>
-  <li>IoT idarəetməsi;</li>
-  <li>robot hərəkəti;</li>
-  <li>fiziki təhlükəsizlik sistemləri;</li>
-  <li>multimodal AI.</li>
-</ul>
-
-<hr />
-
-<h1 id="-multimodal-casper">🧠 Multimodal Casper</h1>
-
-<p>Gələcək Casper yalnız mətnlə işləyən sistem olmaya bilər.</p>
-
-<p>Konsept:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-12
-13
-</pre></td><td class="rouge-code"><pre>VISION
-  +
-VOICE
-  +
-TEXT
-  +
-SENSORS
-  +
-CYBERSECURITY DATA
-  +
-ROBOTICS
-  =
-MULTIMODAL CASPER
-</pre></td></tr></tbody></table></code></pre></div></div>
-
-<p>Bu zaman Casper:</p>
-
-<ul>
-  <li>görə;</li>
-  <li>eşidə;</li>
-  <li>danışa;</li>
-  <li>analiz edə;</li>
-  <li>hərəkət edə;</li>
-  <li>təhlükəsizlik hadisələrini müşahidə edə;</li>
-  <li>istifadəçiyə xəbərdarlıq verə bilər.</li>
-</ul>
-
-<hr />
-
-<h1 id="-eşidən-casper">👂 Eşidən Casper</h1>
-
-<p>Səsli sistem əlavə edildikdə:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
-2
-3
-4
-5
-6
-7
-8
-9
-</pre></td><td class="rouge-code"><pre>USER VOICE
-     ↓
-SPEECH
-     ↓
-AI
-     ↓
-INTENT
-     ↓
-ROBOT ACTION
-</pre></td></tr></tbody></table></code></pre></div></div>
-
-<p>modeli istifadə edilə bilər.</p>
-
-<p>İstifadəçi:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
-</pre></td><td class="rouge-code"><pre>Casper, sağa bax.
-</pre></td></tr></tbody></table></code></pre></div></div>
-
-<p>deyə bilər.</p>
-
-<p>Robot bunu fiziki hərəkətə çevirə bilər.</p>
-
-<hr />
-
-<h1 id="️-görən-casper">👁️ Görən Casper</h1>
-
-<p>Kamera əlavə edildikdə:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
-2
-3
-4
-5
-6
-7
-8
-9
-</pre></td><td class="rouge-code"><pre>CAMERA
- ↓
-VISION AI
- ↓
-OBJECT
- ↓
-POSITION
- ↓
-HEAD MOVEMENT
-</pre></td></tr></tbody></table></code></pre></div></div>
-
-<p>modeli qurula bilər.</p>
-
-<p>Bu, robotun ətraf mühitlə qarşılıqlı əlaqəsini daha təbii edir.</p>
-
-<hr />
-
-<h1 id="️-danışan-casper">🗣️ Danışan Casper</h1>
-
-<p>Robot yalnız hərəkət etməməlidir.</p>
-
-<p>O, istifadəçi ilə danışa da bilməlidir.</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
-2
-3
-4
-5
-</pre></td><td class="rouge-code"><pre>EVENT
- ↓
-AI ANALYSIS
- ↓
-VOICE RESPONSE
-</pre></td></tr></tbody></table></code></pre></div></div>
-
-<p>Məsələn təhlükəsizlik hadisəsində:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
-2
-3
-4
-5
-</pre></td><td class="rouge-code"><pre>Diqqət.
-
-Şübhəli təhlükəsizlik hadisəsi aşkarlandı.
-
-Hadisə analiz edilir.
-</pre></td></tr></tbody></table></code></pre></div></div>
-
-<p>kimi səsli cavab verilə bilər.</p>
-
-<hr />
-
-<h1 id="-fiziki-cybersecurity-alert">🚨 Fiziki Cybersecurity Alert</h1>
-
-<p>Casper-in maraqlı tərəflərindən biri kiber hadisəni fiziki dünyaya çıxarmaqdır.</p>
-
-<p>Ənənəvi sistem:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
-2
-3
-</pre></td><td class="rouge-code"><pre>ALERT
- ↓
-SCREEN
-</pre></td></tr></tbody></table></code></pre></div></div>
-
-<p>Casper modeli:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-</pre></td><td class="rouge-code"><pre>ALERT
- ↓
-AI
- ↓
-ROBOT
- ↓
-VOICE
-+
-EYES
-+
-HEAD MOVEMENT
-</pre></td></tr></tbody></table></code></pre></div></div>
-
-<p>Bu, cybersecurity alert anlayışına yeni vizual və fiziki yanaşmadır.</p>
-
-<hr />
-
-<h1 id="-ai-cybersecurity-robot">🔥 AI Cybersecurity Robot</h1>
-
-<p>CyberShieldy Casper-in əsas məqsədi sadəcə:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
-</pre></td><td class="rouge-code"><pre>robot düzəltmək
-</pre></td></tr></tbody></table></code></pre></div></div>
-
-<p>deyil.</p>
-
-<p>Əsas məqsəd:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
-2
-3
-4
-5
-6
-7
-8
-9
-</pre></td><td class="rouge-code"><pre>AI
-+
-CYBERSECURITY
-+
-ROBOTICS
-+
-IoT
-+
-AUTOMATION
-</pre></td></tr></tbody></table></code></pre></div></div>
-
-<p>texnologiyalarını eyni laboratoriyada birləşdirməkdir.</p>
-
-<hr />
-
-<h1 id="-gələcəyin-kiber-təhlükəsizlik-laboratoriyası">🌍 Gələcəyin Kiber Təhlükəsizlik Laboratoriyası</h1>
-
-<p>Gələcək kiber təhlükəsizlik laboratoriyası yalnız monitor və terminaldan ibarət olmaya bilər.</p>
-
-<p>Məsələn:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-</pre></td><td class="rouge-code"><pre>NETWORK
-    ↓
-SECURITY EVENT
-    ↓
-SIEM
-    ↓
-AI
-    ↓
-ROBOT
-    ↓
-HUMAN
-</pre></td></tr></tbody></table></code></pre></div></div>
-
-<p>Bu modeldə insan, AI və robot eyni təhlükəsizlik workflow-su daxilində işləyir.</p>
-
-<hr />
-
-<h1 id="-cybershieldy-casper-in-rolu">🎯 CyberShieldy Casper-in Rolu</h1>
-
-<p>Casper-in məqsədi insanı əvəz etmək deyil.</p>
-
-<p>Casper-in rolu:</p>
-
-<ul>
-  <li>məlumat toplamaq;</li>
-  <li>hadisəni göstərmək;</li>
-  <li>təhlükəsizlik məlumatını analiz etmək;</li>
-  <li>istifadəçiyə xəbərdarlıq etmək;</li>
-  <li>fiziki və vizual reaksiya vermək;</li>
-  <li>təhlükəsizlik operatoruna yardım etməkdir.</li>
-</ul>
-
-<p>Son qərar kritik sistemlərdə insan tərəfindən verilməlidir.</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
-2
-3
-4
-5
-</pre></td><td class="rouge-code"><pre>AI ANALYSIS
-    ↓
-RECOMMENDATION
-    ↓
-HUMAN DECISION
-</pre></td></tr></tbody></table></code></pre></div></div>
-
-<hr />
-
-<h1 id="-eksperimental-kiber-laboratoriya">🧪 Eksperimental Kiber Laboratoriya</h1>
-
-<p>CyberShieldy Casper kommersiya məqsədli hazır robot məhsulundan daha çox eksperimental araşdırma platformasıdır.</p>
-
-<p>Layihədə müxtəlif texnologiyaların bir-biri ilə necə işləyə biləcəyi test edilir.</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-</pre></td><td class="rouge-code"><pre>ROBOTICS
-+
-CYBERSECURITY
-+
-AI
-+
-NETWORKING
-+
-IoT
-+
-AUTOMATION
-</pre></td></tr></tbody></table></code></pre></div></div>
-
-<p>Bu səbəbdən hər yeni mərhələ ayrıca laboratoriya testidir.</p>
-
-<hr />
-
-<h1 id="-bugünkü-testin-məqsədi">🔬 Bugünkü Testin Məqsədi</h1>
-
-<p>Bugünkü robot baş testinin məqsədi:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
-2
-3
-</pre></td><td class="rouge-code"><pre>RIGHT
-LEFT
-CENTER
-</pre></td></tr></tbody></table></code></pre></div></div>
-
-<p>əsas fiziki idarəetmə mexanizminin işləməsini yoxlamaqdır.</p>
-
-<p>Bu funksiya gələcəkdə:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
-2
-3
-4
-5
-</pre></td><td class="rouge-code"><pre>SENSOR
- ↓
-AI
- ↓
-MOVEMENT
-</pre></td></tr></tbody></table></code></pre></div></div>
-
-<p>sisteminin bir hissəsinə çevrilə bilər.</p>
-
-<hr />
-
-<h1 id="-kiber-dərsləri--robototexnika">📚 Kiber Dərsləri + Robototexnika</h1>
-
-<p>Casper layihəsi kiber dərslərində müxtəlif mövzuları eyni demo daxilində göstərmək üçün istifadə edilə bilər.</p>
-
-<p>Məsələn:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-</pre></td><td class="rouge-code"><pre>ESP32
- ↓
-NETWORK
- ↓
-API
- ↓
-AI
- ↓
-ROBOT
- ↓
-SIEM
-</pre></td></tr></tbody></table></code></pre></div></div>
-
-<p>Beləliklə tələbə bir layihə daxilində:</p>
-
-<ul>
-  <li>proqramlaşdırma;</li>
-  <li>şəbəkə;</li>
-  <li>IoT;</li>
-  <li>kibertəhlükəsizlik;</li>
-  <li>süni intellekt;</li>
-  <li>robototexnika;</li>
-  <li>avtomatlaşdırma</li>
-</ul>
-
-<p>mövzularını görə bilir.</p>
-
-<hr />
-
-<h1 id="-cybersecurity-təhsili">🎓 Cybersecurity Təhsili</h1>
-
-<p>Kiber təhlükəsizlik yalnız nəzəriyyə ilə öyrənilmir.</p>
-
-<p>Praktiki laboratoriyalar çox vacibdir.</p>
-
-<p>Tələbə aşağıdakı zənciri real şəkildə görməlidir:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-12
-13
-</pre></td><td class="rouge-code"><pre>ACTION
- ↓
-EVENT
- ↓
-LOG
- ↓
-DETECTION
- ↓
-ALERT
- ↓
-ANALYSIS
- ↓
-RESPONSE
-</pre></td></tr></tbody></table></code></pre></div></div>
-
-<p>Casper bu prosesin vizual və fiziki interfeysinə çevrilə bilər.</p>
-
-<hr />
-
-<h1 id="-seo-mövzuları">🔎 SEO Mövzuları</h1>
-
-<p>Bu layihə aşağıdakı mövzularla birbaşa əlaqəlidir:</p>
-
-<p><strong>Kiber təhlükəsizlik</strong></p>
-
-<p><strong>Kiber təhlükəsizlik dərsləri</strong></p>
-
-<p><strong>Kiber dərsləri</strong></p>
-
-<p><strong>Hacker dərsləri</strong></p>
-
-<p><strong>Ethical Hacking</strong></p>
-
-<p><strong>Hacking dərsləri</strong></p>
-
-<p><strong>Kiber hücum</strong></p>
-
-<p><strong>Kiber müdafiə</strong></p>
-
-<p><strong>Cybersecurity</strong></p>
-
-<p><strong>Cyber Security</strong></p>
-
-<p><strong>Red Team</strong></p>
-
-<p><strong>Blue Team</strong></p>
-
-<p><strong>Purple Team</strong></p>
-
-<p><strong>SOC</strong></p>
-
-<p><strong>SIEM</strong></p>
-
-<p><strong>Artificial Intelligence</strong></p>
-
-<p><strong>AI Cybersecurity</strong></p>
-
-<p><strong>Robototexnika</strong></p>
-
-<p><strong>Robotics</strong></p>
-
-<p><strong>IoT Security</strong></p>
-
-<p><strong>ESP32</strong></p>
-
-<p><strong>Security Automation</strong></p>
-
-<p><strong>AI Robot</strong></p>
-
-<p><strong>Cybersecurity Robot</strong></p>
-
-<p><strong>Cyber Robot</strong></p>
-
-<p><strong>Cybersecurity Training</strong></p>
-
-<p><strong>Cybersecurity Lab</strong></p>
-
-<hr />
-
-<h1 id="-red-team---blue-team---casper">🔴 Red Team + 🔵 Blue Team + 🤖 Casper</h1>
-
-<p>Casper-in gələcək təhlükəsizlik workflow-su belə təsəvvür edilə bilər:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-12
-13
-14
-15
-16
-17
-18
-19
-20
-21
-</pre></td><td class="rouge-code"><pre>🔴 RED TEAM
-     ↓
-AUTHORIZED ATTACK SIMULATION
-     ↓
-SECURITY EVENT
-     ↓
-🔵 BLUE TEAM
-     ↓
-SIEM DETECTION
-     ↓
-🤖 CASPER AI
-     ↓
-ANALYSIS
-     ↓
-VOICE ALERT
-     ↓
-VISUAL ALERT
-     ↓
-ROBOT MOVEMENT
-     ↓
-👨‍💻 HUMAN DECISION
-</pre></td></tr></tbody></table></code></pre></div></div>
-
-<p>Bu model kiber təhlükəsizliyin müxtəlif sahələrini vahid laboratoriyada birləşdirir.</p>
-
-<hr />
-
-<h1 id="-casper-in-fəlsəfəsi">🤖 Casper-in Fəlsəfəsi</h1>
-
-<p>Casper layihəsində əsas fikir budur:</p>
-
-<blockquote>
-  <p><strong>AI yalnız danışmamalıdır.</strong></p>
-</blockquote>
-
-<blockquote>
-  <p><strong>AI ətraf mühiti anlamalıdır.</strong></p>
-</blockquote>
-
-<blockquote>
-  <p><strong>Təhlükəsizlik hadisələrini analiz etməlidir.</strong></p>
-</blockquote>
-
-<blockquote>
-  <p><strong>İstifadəçiyə kömək etməlidir.</strong></p>
-</blockquote>
-
-<blockquote>
-  <p><strong>İcazəli və təhlükəsiz çərçivədə fiziki sistemlərlə işləyə bilməlidir.</strong></p>
-</blockquote>
-
-<hr />
-
-<h1 id="-cybershieldy">🌐 CyberShieldy</h1>
-
-<p>CyberShieldy platformasının əsas istiqaməti praktiki kibertəhlükəsizlik, Red Team, Blue Team, AI, IoT və robototexnika laboratoriyalarını bir araya gətirməkdir.</p>
-
-<p>Burada məqsəd yalnız hazır alətlərin istifadəsini göstərmək deyil.</p>
-
-<p>Əsas məqsəd müxtəlif texnologiyalar arasında əlaqəni anlamaqdır.</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
-2
-3
-4
-5
-6
-7
-</pre></td><td class="rouge-code"><pre>CYBERSECURITY
-     +
-AI
-     +
-ROBOTICS
-     =
-NEW LAB EXPERIENCE
-</pre></td></tr></tbody></table></code></pre></div></div>
-
-<hr />
-
-<h1 id="-nəticə">📢 Nəticə</h1>
-
-<p>CyberShieldy Casper-in başını sağa, sola və mərkəzə hərəkət etdirməsi kiçik bir robototexnika testi kimi görünə bilər.</p>
-
-<p>Amma bu test daha böyük konseptin başlanğıcıdır.</p>
-
-<p>Bugünkü model:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
-2
-3
-4
-5
-</pre></td><td class="rouge-code"><pre>COMMAND
- ↓
-ROBOT HEAD
- ↓
-RIGHT / LEFT / CENTER
-</pre></td></tr></tbody></table></code></pre></div></div>
-
-<p>Gələcək model:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-12
-13
-14
-15
-</pre></td><td class="rouge-code"><pre>ENVIRONMENT
-     ↓
-SENSORS
-     ↓
-AI
-     ↓
-CYBERSECURITY DATA
-     ↓
-ANALYSIS
-     ↓
-DECISION
-     ↓
-ROBOT MOVEMENT
-     ↓
-VOICE / VISUAL RESPONSE
-</pre></td></tr></tbody></table></code></pre></div></div>
-
-<p>CyberShieldy Casper layihəsinin məqsədi AI, robototexnika, IoT və kibertəhlükəsizliyi vahid eksperimental platformada birləşdirməkdir.</p>
-
-<p>Casper-in baş hərəkəti bu yolun növbəti addımlarından biridir.</p>
-
-<hr />
-
-<h1 id="-texniki-qeyd">🔐 Texniki Qeyd</h1>
-
-<p>CyberShieldy Casper layihəsinin təqdim olunan materialları təhsil və eksperimental laboratoriya məqsədi daşıyır.</p>
-
-<p>Layihənin təhlükəsizliyinə təsir edə biləcək daxili texniki məlumatların hamısı ictimai paylaşılmır.</p>
-
-<p>Tam:</p>
-
-<ul>
-  <li>idarəetmə məntiqi;</li>
-  <li>daxili API məlumatları;</li>
-  <li>təhlükəsizlik konfiqurasiyaları;</li>
-  <li>autentifikasiya məlumatları;</li>
-  <li>şəbəkə detalları;</li>
-  <li>xüsusi kod hissələri;</li>
-  <li>kritik qoşulma məlumatları</li>
-</ul>
-
-<p>məxfi saxlanılır.</p>
-
-<blockquote>
-  <p><strong>Konsept paylaşılır, kritik texniki sirlər paylaşılmır.</strong></p>
-</blockquote>
-
-<hr />
-
-<h1 id="-cybershieldy-casper">🚀 CyberShieldy Casper</h1>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-12
-13
-14
-15
-16
-17
-</pre></td><td class="rouge-code"><pre>AI
-+
-CYBERSECURITY
-+
-ROBOTICS
-+
-IoT
-+
-RED TEAM
-+
-BLUE TEAM
-+
-SOC / SIEM
-+
-AUTOMATION
-=
-CYBERSHIELDY CASPER
-</pre></td></tr></tbody></table></code></pre></div></div>
-
-<p>🤖 AI Cybersecurity Robot<br />
-🛡️ Cyber Defense<br />
-🔴 Red Team<br />
-🔵 Blue Team<br />
-🟣 Purple Team<br />
-📊 SOC / SIEM<br />
-📡 IoT<br />
-🦾 Robototexnika<br />
-🧠 Artificial Intelligence<br />
-⚡ Security Automation</p>
-
-<hr />
-<h1 id="-oxşar-mövzular">🔗 Oxşar Mövzular</h1>
-
-<ul>
-  <li>
-    <p>📊🛡️ <a href="https://cybershieldy.com/posts/siem-nedir">SIEM nədir və necə işləyir?</a></p>
-  </li>
-  <li>
-    <p>🔴🔵 <a href="https://cybershieldy.com/posts/red-team-vs-blue-team">Red Team və Blue Team arasındakı fərqlər</a></p>
-  </li>
-  <li>
-    <p>🤖🛡️ <a href="https://cybershieldy.com/posts/ai-siem-integration">SIEM və Süni İntellekt inteqrasiyası</a></p>
-  </li>
-  <li>
-    <p>🤖📡 <a href="https://cybershieldy.com/posts/robotexnika-kiber-gelecek">IoT Security və ağıllı sistemlər</a></p>
-  </li>
-  <li>
-    <p>⚡🛡️ <a href="https://cybershieldy.com/posts/ideaspark-esp32-siem-ssh-brute-force">ESP32 ilə SIEM inteqrasiyası</a></p>
-  </li>
-  <li>
-    <p>🤖⚡ <a href="https://cybershieldy.com/posts/ai-cybersecurity-assistant">CyberShieldy Casper: AI kibertəhlükəsizlik köməkçisi</a></p>
-  </li>
-  <li>
-    <p>🤖📱 <a href="https://cybershieldy.com/posts/casper-ai-mobile-usb-security-lab">CyberShieldy Casper: Səsli Mobil İdarəetmə və USB Təhlükəsizlik Laboratoriyası</a></p>
-  </li>
-  <li>
-    <p>🤖⚔️ <a href="https://cybershieldy.com/posts/casper-ai-pentest-cybersecurity-robot">CyberShieldy Casper: Gələcəyin AI Pentest Robotu</a></p>
-  </li>
-</ul>
-
-<hr />
-
-<h1 id="-casper-qr-security-demo">🎥 Casper QR Security Demo</h1>
-
-<h1 id="-casper-robot-head-control-demo">🎥 Casper Robot Head Control Demo</h1>
-
-<p>📱 <strong>Instagram Reel</strong></p>
-
-<p>https://www.instagram.com/reel/Ddy4FZwMTlO/?stkn=MW54dnVvazhkaTIzaQ==</p>
-
-<hr />
-
-<h1 id="-müəllif">👨‍💻 Müəllif</h1>
-
-<p><strong>Savaylov Emin</strong></p>
-
-<p>🛡️ <strong>Kibertəhlükəsizlik mütəxəssisi</strong></p>
-
-<p>🔴 <strong>Red Team</strong></p>
-
-<p>🔵 <strong>Blue Team üzrə təlimçi</strong></p>
-
-<p>🤖 <strong>CyberShieldy Casper AI Cybersecurity Robot layihəsinin müəllifi və inkişaf etdiricisi</strong></p>
-
-<p>🌐 <strong>https://cybershieldy.com</strong></p>
-
-<hr />
-
-<blockquote>
-  <p><strong>“CyberShieldy Casper — süni intellekt, kibertəhlükəsizlik, IoT və robototexnikanın eyni laboratoriyada birləşdiyi eksperimental AI Cybersecurity Robot platformasıdır.”</strong></p>
-</blockquote>
-
-<blockquote>
-  <p><strong>“Kiber təhlükəsizlik yalnız hücumu görmək deyil — hadisəni analiz etmək, doğru reaksiyanı yaratmaq və müdafiəni gücləndirməkdir.”</strong></p>
-</blockquote>
-
-<blockquote>
-  <p><strong>“Bugün Casper sağa, sola və mərkəzə baxır. Məqsəd isə gələcəkdə ətraf mühiti anlayan, təhlükəsizlik hadisələrini analiz edən və fiziki şəkildə reaksiya verən AI robot yaratmaqdır.”</strong></p>
-</blockquote>
-
-<!-- ===== CYBERSHIELDY POPUP ===== -->
-<div id="cyber-popup">
-  <div class="popup-content">
-    <p class="popup-message">
-      🎓 <strong>PULSUZ Sınaq Dərs</strong><br />
-      CyberShieldy kiber kurslarına qoşul
-    </p>
-
-    <input type="text" id="popup-name" placeholder="Ad Soyad" />
-    <input type="email" id="popup-email" placeholder="Email" />
-    <input type="tel" id="popup-phone" placeholder="Mobil nömrə" />
-
-    <div class="popup-buttons">
-      <button id="popup-join">Qeydiyyat</button>
-      <button id="popup-close">Bağla</button>
-    </div>
-  </div>
-</div>
-
-<style>
-#cyber-popup {
-  display: none;
-  position: fixed;
-  bottom: 20px;
-  left: 50%;
-  transform: translateX(-50%);
-  z-index: 99999;
-}
-
-.popup-content {
-  background: rgba(11,18,32,0.97);
-  color: #fff;
-  padding: 18px 22px;
-  border-radius: 14px;
-  text-align: center;
-  width: 340px;
-  box-shadow: 0 8px 25px rgba(0,0,0,0.6);
-  display: flex;
-  flex-direction: column;
-  gap: 10px;
-}
-
-.popup-message {
-  font-size: 15px;
-  line-height: 1.4;
-}
-
-.popup-content input {
-  width: 100%;
-  padding: 9px 10px;
-  border-radius: 6px;
-  border: none;
-  outline: none;
-  font-size: 14px;
-}
-
-.popup-buttons {
-  display: flex;
-  gap: 10px;
-  justify-content: center;
-}
-
-.popup-buttons button {
-  padding: 8px 14px;
-  border-radius: 6px;
-  border: none;
-  font-weight: bold;
-  cursor: pointer;
-}
-
-#popup-join {
-  background: #4caf50;
-  color: #fff;
-}
-
-#popup-close {
-  background: #f44336;
-  color: #fff;
-}
-</style>
-
-<script>
-(function () {
-  const POPUP_KEY = "cyberPopupLastSeen";
-  const SHOW_AFTER_DAYS = 7;
-  const SHOW_DELAY = 5000;
-
-  const popup = document.getElementById("cyber-popup");
-  if (!popup) return;
-
-  const lastSeen = localStorage.getItem(POPUP_KEY);
-  const now = Date.now();
-
-  if (lastSeen) {
-    const diffDays = (now - Number(lastSeen)) / (1000 * 60 * 60 * 24);
-    if (diffDays < SHOW_AFTER_DAYS) return;
-  }
-
-  setTimeout(function () {
-    popup.style.display = "block";
-  }, SHOW_DELAY);
-
-  document.getElementById("popup-close").onclick = function () {
-    popup.style.display = "none";
-    localStorage.setItem(POPUP_KEY, Date.now());
-  };
-
-  document.getElementById("popup-join").onclick = function () {
-    const name = document.getElementById("popup-name").value.trim();
-    const email = document.getElementById("popup-email").value.trim();
-    const phone = document.getElementById("popup-phone").value.trim();
-
-    if (!name || !email || !phone) {
-      alert("Zəhmət olmasa bütün xanaları doldurun");
-      return;
-    }
-
-    const number = "994555182523";
-    const msg =
-      "PULSUZ Sınaq Dərs Qeydiyyatı:%0A" +
-      "Ad Soyad: " + name + "%0A" +
-      "Email: " + email + "%0A" +
-      "Telefon: " + phone;
-
-    window.open("https://wa.me/" + number + "?text=" + msg, "_blank");
-
-    popup.style.display = "none";
-    localStorage.setItem(POPUP_KEY, Date.now());
-  };
-})();
-</script>
-
-<!-- ===== END CYBERSHIELDY POPUP ===== -->]]></content><author><name></name></author><category term="kibertəhlükəsizlik" /><category term="süni intellekt" /><category term="robototexnika" /><category term="ai cybersecurity" /><category term="red team" /><category term="blue team" /><category term="iot" /><category term="cyber education" /><category term="casper ai" /><category term="casper robot" /><category term="cybershieldy" /><category term="cybersecurity" /><category term="cyber security" /><category term="kibertəhlükəsizlik" /><category term="kiber təhlükəsizlik" /><category term="kiber" /><category term="hacker" /><category term="hacking" /><category term="ethical hacking" /><category term="hacker dərsləri" /><category term="hacking dərsləri" /><category term="kiber dərsləri" /><category term="kibertəhlükəsizlik dərsləri" /><category term="kiber hücum" /><category term="cyber attack" /><category term="cyber defense" /><category term="red team" /><category term="blue team" /><category term="purple team" /><category term="penetration testing" /><category term="pentest" /><category term="ai cybersecurity" /><category term="artificial intelligence" /><category term="ai robot" /><category term="cybersecurity robot" /><category term="cyber robot" /><category term="robototexnika" /><category term="robotics" /><category term="esp32" /><category term="esp32 s3" /><category term="iot security" /><category term="security automation" /><category term="soc" /><category term="siem" /><category term="cyber lab" /><category term="cybersecurity lab" /><category term="cybersecurity training" /><category term="cyber education" /><category term="savaylov emin" /><category term="cybershieldy academy" /><summary type="html"><![CDATA[CyberShieldy Casper AI Cybersecurity Robot layihəsinin yeni mərhələsi: robot başının sağ, sol və mərkəz istiqamətində idarə olunması. Savaylov Emin tərəfindən hazırlanmış Casper layihəsində süni intellekt, robototexnika, IoT, kiber təhlükəsizlik, Red Team, Blue Team, hacker dərsləri və təhlükəsizlik avtomatlaşdırması vahid eksperimental platformada birləşdirilir.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://cybershieldy.com/assets/images/casper_robot.webp" /><media:content medium="image" url="https://cybershieldy.com/assets/images/casper_robot.webp" xmlns:media="http://search.yahoo.com/mrss/" /></entry></feed>
+<!-- ===== END CYBERSHIELDY POPUP ===== -->]]></content><author><name></name></author><category term="kibertəhlükəsizlik" /><category term="wifi security" /><category term="ai cybersecurity" /><category term="network security" /><category term="red team" /><category term="blue team" /><category term="iot security" /><category term="cyber education" /><category term="casper ai" /><category term="cybershieldy" /><category term="cybersecurity" /><category term="cyber security" /><category term="kibertəhlükəsizlik" /><category term="kiber təhlükəsizlik" /><category term="wifi security" /><category term="wireless security" /><category term="rogue ap" /><category term="rogue access point" /><category term="fake wifi" /><category term="fake access point" /><category term="wifi detection" /><category term="threat detection" /><category term="network monitoring" /><category term="real time monitoring" /><category term="wireless monitoring" /><category term="ethical hacking" /><category term="hacker" /><category term="hacking" /><category term="ethical hacker" /><category term="penetration testing" /><category term="pentest" /><category term="red team" /><category term="blue team" /><category term="purple team" /><category term="network security" /><category term="artificial intelligence" /><category term="ai cybersecurity" /><category term="esp32" /><category term="esp32 s3" /><category term="iot" /><category term="iot security" /><category term="cybersecurity robot" /><category term="cyber robot" /><category term="security automation" /><category term="cyber lab" /><category term="cybersecurity lab" /><category term="cybersecurity training" /><category term="kiber dərsləri" /><category term="hacker dərsləri" /><category term="cybershieldy academy" /><category term="savaylov emin" /><summary type="html"><![CDATA[CyberShieldy CASPER AI Wi-Fi Security layihəsində real vaxtda Wi-Fi şəbəkələrinin aşkarlanması, Rogue AP və Fake Wi-Fi təhlükələrinin monitorinqi, ESP32-S3 vizual interfeysi və səsli təhlükəsizlik xəbərdarlıqları vahid eksperimental kibertəhlükəsizlik laboratoriyasında birləşdirilir.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://cybershieldy.com/assets/images/wfi=t.webp" /><media:content medium="image" url="https://cybershieldy.com/assets/images/wfi=t.webp" xmlns:media="http://search.yahoo.com/mrss/" /></entry></feed>

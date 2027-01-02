@@ -1,6 +1,15 @@
 [
   
   {
+    "title": "🔬 CH341A Programmer, BIOS və SPI Flash Firmware Security | CASPER AI — Savaylov Emin",
+    "url": "/posts/casper-ai-ch341a-spi-flash-firmware-security-savaylov-emin",
+    "categories": "kibertəhlükəsizlik, hardware security, firmware security, ethical hacking, süni intellekt, robotexnika, proqramlaşdırma",
+    "tags": "CH341A, CH341A Programmer, SPI Flash, SPI, EEPROM, BIOS, UEFI, Winbond, Firmware, Firmware Security, Firmware Analysis, Firmware Programming, Firmware Reverse Engineering, Hardware Security, Hardware Hacking, Hardware Pentesting, Embedded Systems, Embedded Security, IoT Security, Automotive Security, Router Security, BIOS Security, USB Security, Memory Chip, Flash Memory, JEDEC, Cybersecurity, Cyber Security Azerbaijan, Cybersecurity Baku, Azerbaijan Cybersecurity, Kibertəhlükəsizlik, Kiber təhlükəsizlik, Kibertəhlükəsizlik Azərbaycan, Kibertəhlükəsizlik Bakı, Kibertəhlükəsizlik kursları, Kibertəhlükəsizlik təlimləri, Kiber dərslər, Kiber müdafiə, Kiber təhlükəsizlik mütəxəssisi, Ethical Hacking, Hacking Azerbaijan, Ethical Hacking Azerbaijan, Ethical Hacking Training, Penetration Testing, Web Penetration Testing, Web Security, Pentest, Pentest Azerbaijan, Red Team, Blue Team, Purple Team, Red Team Azerbaijan, Blue Team Azerbaijan, Cyber Defense, Cyber Threat Intelligence, Threat Hunting, Digital Forensics, Malware Analysis, Security Research, SOC, SIEM, SOAR, Wazuh, Linux, Ubuntu, Kali Linux, Python, Android, Termux, ADB, USB OTG, AndroProgX, API, Elektronika, Robotexnika, Robotics, Robotics Azerbaijan, Süni intellekt, Artificial Intelligence, AI Cybersecurity, AI Automation, Cyber Labs, CASPER AI, CASPER AI Cyber Labs, CyberShieldy, Savaylov Emin, Emin Savaylov, Azərbaycan, Bakı, IT kursları, IT təlimləri, Proqramlaşdırma",
+    "date": "2027-01-02 00:00:00 +0400",
+    "content": "CH341A proqramlayıcısı ilə BIOS, SPI Flash, EEPROM və firmware təhlükəsizliyi. Savaylov Eminin CASPER AI Hardware Security laboratoriyası, Android, Linux, Python və Azərbaycanda praktiki kibertəhlükəsizlik təlimləri."
+  },
+  
+  {
     "title": "📡 SDR və GSM təhlükəsizliyi: Mobil rabitə siqnallarının real vaxt analizi | CASPER AI — Savaylov Emin",
     "url": "/posts/casper-ai-sdr-gsm-mobile-security-savaylov-emin",
     "categories": "kibertəhlükəsizlik, wireless security, RF security, mobile security, hardware security, süni intellekt, proqramlaşdırma",
