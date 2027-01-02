@@ -98,7 +98,7 @@ tags:
   - IT təlimləri
   - Proqramlaşdırma
 description: "CH341A proqramlayıcısı ilə BIOS, SPI Flash, EEPROM və firmware təhlükəsizliyi. Savaylov Eminin CASPER AI Hardware Security laboratoriyası, Android, Linux, Python və Azərbaycanda praktiki kibertəhlükəsizlik təlimləri."
-# image: /assets/images/ch341a-programmer.webp
+image: /assets/images/programat.webp
 permalink: /posts/casper-ai-ch341a-spi-flash-firmware-security-savaylov-emin
 canonical: https://cybershieldy.com/posts/casper-ai-ch341a-spi-flash-firmware-security-savaylov-emin
 ---
